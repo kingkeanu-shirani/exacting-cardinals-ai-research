@@ -72,13 +72,15 @@ The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldbe
 - **The right target:** Steel's conjecture UBH-nn (at most one cofinal wellfounded branch for countable normal nice trees on V).
 - **The exact relation:** (U) ⟺ UBH-nn ∧ RW, where RW says realizable branches are wellfounded in the copied tree. Uniqueness of the copy-wellfounded branch alone is equivalent to UBH-nn. This was proved in Round 1 and repaired by the referees.
 
-### 6. Normal trees to stacks: already in Steel's 2022 book
+### 6. Normal trees to stacks: in Steel's 2022 book, with one addition
 
-**Status:** the attack claims a complete proof; unrefereed. Source: `results/wave2/attack_stacks-from-normal.json`.
+**Status:** checked by two independent referee agents; both redid every step and found the theorems correct. Source: `results/wave2/attack_stacks-from-normal.json`; reports `referee-proof_stacks-from-normal.json` and `referee-lit_stacks-from-normal.json`.
 
-- **What was found:** Steel's guess that UBH for normal nice trees implies UBH for finite stacks, with no coherence assumption, is Lemma 7.3.2 of his April 2022 book.
-- **What the attack adds:** a full proof for the 2019 notion of nice, plus explicit wellfoundedness of the normalized trees.
-- **What it isolates:** the only use of the non-measurability clause is cof^V(lh E) > ω. Woodin's two-stack example violates exactly that.
+- **Already known:** Steel's guess that UBH for normal nice trees implies UBH for finite stacks, with no coherence assumption, is Lemma 7.3.2 of his 2022 book (*A comparison process for mouse pairs*), for his revised notion of nice. The referees confirmed the citation.
+- **Apparently new, rated minor (ZFC):** for every finite stack of normal trees on V whose extenders are short, with lh(E) = strength(E) strongly inaccessible, lh(E) < i_E(crit E) and cof^V(lh E) > ω, the embedding normalization exists with *all* its models wellfounded, and is a normal tree of the same class on V with the same last model and embedding. The book takes that wellfoundedness for granted.
+- **What it isolates:** the only use of the non-measurability clause is cof^V(lh E) > ω. The Neeman–Steel and Woodin stacks violate exactly that.
+- **Small erratum to the 2019 draft:** an extender can satisfy the 2019 definition of nice while its length is measurable in its own ultrapower, so one sentence of the 2019 proof does not follow; the 2022 definition avoids this.
+- **Defect the referees found:** the corollary on iterability for finite stacks (given UBH for normal trees) omitted successor steps in later rounds; it holds with the Martin–Steel branch theorem and is essentially Steel's Lemma 7.3.5.
 
 ### 7. Smaller refereed results
 
