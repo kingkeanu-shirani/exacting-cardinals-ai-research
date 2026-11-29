@@ -54,7 +54,7 @@ You already had every ingredient: ground-model definability from a small paramet
 
 The same experiment also produced a sketch of a positive answer to Question 9. The idea is to force a wellorder of P(λ) over your symmetric model by an ordinal-definable, weakly homogeneous poset, so that exactness passes up by homogeneity. That sketch is longer and has not been independently checked, and I can send it if it would be of interest.
 
-The full write-up, including all the AI attempts and referee reports, is at https://github.com/kingkeanu-shirani/hi/tree/main/research.
+The full write-up, including all the AI attempts and referee reports, is at https://github.com/kingkeanu-shirani/exacting-cardinals-ai-research/tree/main/research.
 
 Thank you very much for your time, and for the paper.
 
