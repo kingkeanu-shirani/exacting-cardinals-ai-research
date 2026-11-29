@@ -1,0 +1,145 @@
+{
+ "verdicts": [
+  {
+   "id": "PHI-1",
+   "status": "confirmed",
+   "evidence": "Checked from my own expert knowledge only: this session had no web access (search budget already exhausted, zero searches ran; fetches to arxiv.org and math.berkeley.edu failed because those hosts are outside the allowed network domains). The statements and directions of implication are right: Con(ZF) implies Con(ZFC+GCH) (Goedel, via L) and Con(ZF) implies Con(ZFC+not-CH) (Cohen). Levy-Solovay: forcing of size below kappa neither creates nor destroys measurability, and the argument adapts to the other standard large cardinals. Citations match my memory: Goedel PNAS 24 (1938) 556-557 and Annals Studies 3 (1940); Cohen PNAS 50 (1963) 1143-1148 and 51 (1964) 105-110; Levy-Solovay, Israel J. Math. 5 (1967) 234-248; Jech 3rd ed. ch. 13-15 and 21 (Theorem 21.2). Nit: 'no large cardinal axiom decides CH' is the standard informal generalisation of Levy-Solovay, not a single theorem."
+  },
+  {
+   "id": "PHI-2",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Hypotheses are exact: infinitely many Woodin cardinals give PD (Martin-Steel: n Woodins with a measurable above give Pi^1_{n+1} determinacy); omega Woodins with a measurable above give AD in L(R) (Woodin); a proper class of Woodins makes Th(L(R)) invariant under set forcing. Under AD in L(R) every set of reals in L(R) has the perfect set property. CH is Sigma^2_1 (existence of a set of reals coding an omega_1-wellordering of R). Martin-Steel, JAMS 2 (1989) 71-125 is correct; both Koellner SEP entries were first published in 2013; SEP CH section 2 is the definable-versions section; Kanamori chapter 6 is 'Determinacy'."
+  },
+  {
+   "id": "PHI-3",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Amer. Math. Monthly 54 (1947) 515-525 and the 1964 Benacerraf-Putnam revision are correct. The 'well-determined reality in which Cantor's conjecture must be either true or false' passage, the appeal to new (large cardinal) axioms, the criterion of 'success', and the conjecture that CH is false are all in the paper. Nit: 'intrinsic/extrinsic' are later labels for Goedel's 'intrinsic necessity' versus 'success'. Not mentioned: Goedel's 1970 manuscripts arguing for 2^aleph_0 = aleph_2."
+  },
+  {
+   "id": "PHI-4",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. The quotation ('A point of view which the author feels may eventually come to be accepted is that CH is obviously false'), its location (p. 151, concluding section) and the reasoning (aleph_1 from a limited generating process; the continuum given by the Power Set Axiom and not approachable 'by any piecemeal process of construction') match the text as I remember it. Cohen's 'Comments on the foundations of set theory', Proc. Sympos. Pure Math. XIII Part I (1971) 9-15, does opt for formalism. Kanamori, BSL 14 (2008) 351-378 is correct."
+  },
+  {
+   "id": "PHI-5",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. The statement closely tracks Hamkins's abstract (many concepts of set; CH 'is settled on the multiverse view by our extensive knowledge about how it behaves in the multiverse, and as a result it can no longer be settled in the manner formerly hoped for'). Review of Symbolic Logic 5(3) (2012) 416-449 and arXiv:1108.4223 match my memory. It is correctly labelled a philosophical thesis."
+  },
+  {
+   "id": "PHI-6",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. The NDJFL 56(1) (2015) 135-145 citation, DOI and arXiv:1203.4026 match memory, as does the two-step dream-solution template and the argument that step 2 undermines step 1. The 2024 paper (Journal for the Philosophy of Mathematics vol. 1, DOI 10.36253/jpm-2936, arXiv:2407.02463) and its thought experiment match memory. Mathematical gloss the report should keep in mind: every countably saturated real-closed field has size at least continuum; under CH there is exactly one of size continuum up to isomorphism (it is saturated), and this uniqueness fails without CH. 'Smallest' therefore means least cardinality. Exact wording of Hamkins's theorem not re-read."
+  },
+  {
+   "id": "PHI-7",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Feferman's EFI draft and later preprint titles are right. Rathjen, JSL 81(2) (2016) 742-754, DOI 10.1017/jsl.2015.55, arXiv:1405.4481 matches memory; the result is that T does not prove the disjunction (CH or not-CH), with T = SCS + 'P(omega) exists' (equivalently, R is a set), and SCS as listed (IKP, Delta_0-LEM, MP, BOS, AC_Set). The proof method (realizability over relativised constructible hierarchies plus forcing) matches my recollection of the paper. The exact axiom list of SCS is from memory. The closing caveat (a theorem about T, relevant only if one accepts Feferman's criterion) is right."
+  },
+  {
+   "id": "PHI-8",
+   "status": "corrected",
+   "evidence": "Own knowledge, no web. Bibliographic data match memory: Koellner's chapter in Jaeger-Sieg (eds.), Feferman on Foundations (Springer 2017) 491-523; the EFI commentary 'Feferman on the indefiniteness of CH'; Rathjen, Indag. Math. 30(3) (2019) 500-525. Two problems. (1) The summary of Koellner's argument is off: per the chapter abstract as I recall it, he critiques Feferman's four central arguments for the indefiniteness of analysis and set theory generally (not only CH), and concludes the case rests on the brute intuition that the concept of subsets of natural numbers is not 'clear enough to secure definiteness', a notion he says is itself vague. Feferman treats only first-order number theory as fully definite, so 'lower-type statements Feferman accepts as definite' misdescribes the dialectic. (2) I cannot confirm that Rathjen 2019 reports Koellner-Woodin results; what I recall is that the paper proves Feferman's second conjecture (definiteness corresponds to Delta_1 complexity).",
+   "corrected_statement": "Koellner replied to Feferman in an EFI commentary and in 'Feferman on Set Theory: Infinity up on Trial' (2017, pp. 491-523). He critiques Feferman's four central arguments that analysis and set theory (including CH) are inherently vague and indefinite while first-order number theory is definite, and argues that the case reduces to the intuition that the concept of arbitrary subset is not 'clear enough to secure definiteness', which is itself too vague to carry the argument. Rathjen (2019) proves Feferman's second conjecture relating definiteness in the semi-intuitionistic theories to Delta_1 complexity; the claim that it reports related Koellner-Woodin results is unverified."
+  },
+  {
+   "id": "PHI-9",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. This is the theorem as stated in Koellner's SEP entry section 3 (Woodin): assuming ZFC, a proper class of Woodin cardinals and the Strong Omega Conjecture, (1) some axiom A makes ZFC + A Omega-satisfiable and Omega-complete for H(omega_2), and (2) any such A Omega-implies that H(omega_2) satisfies not-CH. (*) is the canonical instance and gives 2^aleph_0 = aleph_2. Notices AMS 48 (2001) 567-576 and 681-690, and the de Gruyter book (1999, 2nd ed. 2010) are correct. The report correctly states it is conditional and not a proof of not-CH."
+  },
+  {
+   "id": "PHI-10",
+   "status": "corrected",
+   "evidence": "Own knowledge, no web. Mathematics and citation (JSL 74(4) (2009) 1155-1170) match the paper's abstract as I recall it. One attribution slip: the abstract presents both the 1985 Sigma^2_1 absoluteness theorem and the uniqueness of CH among Sigma^2_1 statements as background due to Woodin ('Moreover, CH is the unique Sigma^2_1-statement with this feature...'). The paper's new result is the non-uniqueness for third-order arithmetic and for specifiable V_lambda. DOI not checked.",
+   "corrected_statement": "Woodin (1985): given a proper class of measurable Woodin cardinals, ZFC + CH is Omega-complete for Sigma^2_1, and (also Woodin, recalled as background in the 2009 paper) CH is the unique Sigma^2_1 statement with this property up to Omega-equivalence over ZFC. Koellner and Woodin (2009) proved the new result: if some recursively enumerable A makes ZFC + A Omega-complete (relative to large cardinals) for third-order arithmetic or a larger specifiable V_lambda and Omega-implies CH, then another such theory Omega-implies not-CH."
+  },
+  {
+   "id": "PHI-11",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Matches Woodin's paper and SEP section 4: with a proper class of Woodin cardinals, a Pi_2 sentence is a generic-multiverse truth iff it is Omega-valid; with the Omega Conjecture, the set of Pi_2 multiverse truths is recursive in the multiverse truths of H(delta_0^+) and definable in H(delta_0^+); the Strong Omega Conjecture improves this to H(c^+). Woodin's 'brand of formalism' conclusion and the conditionality on the open Omega Conjecture are correctly reported. Lecture Notes in Logic 36 (CUP 2011) pp. 13-42 matches memory."
+  },
+  {
+   "id": "PHI-12",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Steel's MV language and axioms (worlds model ZFC plus large cardinals; closure under generic extensions and grounds; amalgamation) and the role of a core are as in 'Goedel's program' (Kennedy ed., CUP 2014, pp. 153-179). Usuba: JML 17 (2017) proves strong DDG and that a hyper-huge cardinal makes the mantle a ground; Arch. Math. Logic 58 (2019) 71-75 weakens this to an extendible. Maddy-Meadows, BSL 26 (2020) 118-169 is correct. Nuance on the last clause: 'no large cardinal hypothesis determines whether CH holds in the core' is not in the cited sources and is not a Levy-Solovay consequence (set forcing does not change the mantle). It is justified by class-forcing coding arguments giving the Ground Axiom together with large cardinals and either CH or not-CH (Reitz; Brooke-Taylor). As I recall, Steel himself notes that a Woodin-style axiom (Axiom H / V = Ultimate-L) holding in the core would give CH there. arXiv:1803.03944 not checked."
+  },
+  {
+   "id": "PHI-13",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. JSL 53 (1988) 481-511 and 736-764; Naturalism in Mathematics (OUP 1997) with MAXIMIZE and UNIFY used against V = L; Defending the Axioms (OUP 2011) with Thin Realism and Arealism as equally accurate descriptions. All match."
+  },
+  {
+   "id": "PHI-14",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Magidor's EFI paper is an unpublished 2012 draft arguing against pluralism and presenting forcing axioms (with the convergence of evidence on aleph_2) as a favoured candidate, as I recall it. Foreman-Magidor-Shelah, Annals of Math. 127 (1988) 1-47 is correct and MM implies 2^aleph_0 = aleph_2. The specific logic.harvard.edu URL was not checked."
+  },
+  {
+   "id": "PHI-15",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. BAMS 40 (2003) 203-228, arXiv:math/0211398; the quoted sentence ('My mental picture is that we have many possible set theories, all conforming to ZFC') is in the paper as I recall it, in the passage rejecting the 'pure Platonic view'. The pcf bound (aleph_omega strong limit implies 2^aleph_omega < aleph_{omega_4}) and the revised GCH (for lambda >= beth_omega, lambda^[kappa] = lambda for all sufficiently large regular kappa < beth_omega; Israel J. Math. 116 (2000) 285-321) are stated correctly and are ZFC theorems."
+  },
+  {
+   "id": "PHI-16",
+   "status": "confirmed",
+   "evidence": "Own knowledge plus direct reasoning, no web. Citations (BSL 12 (2006) 591-600; JSL 73 (2008) 391-400; BSL 19(1) (2013) 77-96) match. IMH refutes inaccessibles in V and is consistent relative to large cardinals (Friedman-Welch-Woodin: roughly a Woodin cardinal with an inaccessible above). SIMH implies not-CH by a short argument: add kappa^+ Cohen reals preserving cardinals, then pull 'there is an injection of kappa^+ into the reals' back to an inner model for any absolute parameter kappa. The same argument shows the continuum cannot be an absolutely definable cardinal. Consistency of SIMH is open as far as I know. Framing caveat: because IMH contradicts large cardinals in V, later versions (IMH#) were introduced; the report does not say this. arXiv:0711.0680 not checked."
+  },
+  {
+   "id": "PHI-17",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. MM++ holds in the standard Foreman-Magidor-Shelah model from a supercompact and implies 2^aleph_0 = aleph_2. Aspero-Schindler, Annals of Math. 193(3) (2021) 793-835, arXiv:1906.10213 proves MM++ implies (*). V = Ultimate-L implies CH; compatibility with all large cardinals hinges on the open Ultimate-L Conjecture. Woodin, BSL 23 (2017) 1-109 and Wolchover, Quanta, 15 July 2021 (including Woodin's shift of view) match. The report correctly avoids claiming either result settles CH. It does not state the asymmetry that MM++ is already known to be compatible with large cardinals whereas V = Ultimate-L is not (see omissions)."
+  },
+  {
+   "id": "PHI-18",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Zermelo 1930 (Fund. Math. 16, 29-47): full models of second-order ZFC are, up to isomorphism, the V_kappa with kappa inaccessible; all contain V_{omega+2} and so agree on CH (Kreisel 1967, pp. 138-171). NBG is finitely axiomatised and conservative over ZFC for set statements. Vaananen-Wang NDJFL 56 (2015) 121-134 and Button-Walsh (OUP 2018) are correct. The Maddy-Vaananen Element's conclusion (categoricity arguments more effective for internal mathematical matters than for pre-theoretic metaphysics) is fairly paraphrased. Exact online date and arXiv:2204.13754 not checked."
+  },
+  {
+   "id": "PHI-19",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Tierney, LNM 274 (1972) 13-42; Mac Lane-Moerdijk ch. VI (Cohen topos: double-negation sheaves on the Cohen poset, Boolean, satisfies AC, CH fails); HoTT book ch. 10 (h-sets with LEM and AC model ETCS); Han-van Doorn CPP 2020 (Lean 3); Gunther-Pagano-Sanchez Terraf-Steinberg (Isabelle/ZF, AFP 'Independence_CH'); Kirst-Rech CPP 2021 and the HoTT adaptation. All match. The independence argument via the simplicial-set model (h-sets interpreted as ambient sets, so CH in HoTT with LEM and AC tracks CH in the ambient ZFC universe with inaccessibles) is sound. arXiv:2102.02901 not checked."
+  },
+  {
+   "id": "PHI-20",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Under realizability with Church's Thesis (McCarty's model of IZF) N^N and the reals are subcountable while still not countable; the diagonal map is only defined on the indexing subset, so no contradiction arises, whereas P(N) can never be subcountable. Classically equivalent forms of CH separate intuitionistically and cardinal comparability fails. 'Sharpest published indefiniteness result' is the report's opinion, not a checkable fact."
+  },
+  {
+   "id": "PHI-21",
+   "status": "corrected",
+   "evidence": "Own knowledge, no web. All mathematical content is right: Shelah 1974 (V = L gives every Whitehead group of size aleph_1 free; MA + not-CH gives a non-free one); Shelah 1977/1980 (non-free Whitehead group consistent with GCH); Suslin's Hypothesis fails in L (Jensen), holds under MA + not-CH (Solovay-Tennenbaum, Annals 94 (1971) 201-245), and is consistent with GCH (Jensen, in Devlin-Johnsbraten LNM 405). Only a minor bibliographic fix: to my recollection Shelah's 'Whitehead groups may be not free, even assuming CH, I' is Israel J. Math. 28 (1977) 193-204, not 193-203 (part II: Israel J. Math. 35 (1980) 257-285).",
+   "corrected_statement": "Same statement, with the citation Shelah, 'Whitehead groups may be not free, even assuming CH, I', Israel J. Math. 28 (1977) 193-204, and part II, Israel J. Math. 35 (1980) 257-285."
+  },
+  {
+   "id": "PHI-22",
+   "status": "confirmed",
+   "evidence": "Own knowledge, no web. Dales (Amer. J. Math. 101 (1979) 647-734) and Esterle (Proc. LMS 36 (1978) 59-85) under CH; Solovay and Woodin for consistency of automatic continuity; Woodin's discontinuous homomorphism with continuum aleph_2 (J. London Math. Soc. 1993); Dumas, JSL 2024, for continuum above aleph_2; Phillips-Weaver, Duke Math. J. 139(1) (2007) 185-202; Farah, Annals of Math. 173 (2011) 619-661 (OCA, a consequence of PFA). All match. The CH-gives-non-rigidity versus forcing-axioms-give-rigidity pattern is a fair summary."
+  },
+  {
+   "id": "PHI-23",
+   "status": "unverifiable",
+   "evidence": "No web access in this session, so I could not open or search for any of the five listed deposits (Preprints.org 202508.1304 and 202504.0726, the Cambridge Open Engage post, Zenodo 18485224 and 20282174), and I have no independent memory of them. The general negative claim agrees with my knowledge up to my training cutoff (about mid-2026): no proof, disproof or community-accepted resolution of CH existed, and none is possible from ZFC. I cannot vouch for June to November 2026. The report's own caveat (fringe classification by venue and search snippets, manuscripts unread) is appropriate; the identifiers should be treated as unverified."
+  },
+  {
+   "id": "PHI-24",
+   "status": "unverifiable",
+   "evidence": "No web access; split by what I can recall. Matches my memory: Aguilera-Bagaria-Luecke, arXiv:2411.11568 (November 2024); the abstract says exacting cardinals imply V is not HOD, ultraexacting cardinals are consistent relative to I0, consistency of ZFC plus an exacting cardinal above an extendible refutes the HOD and Ultimate-L Conjectures, and that consistency is derived from the consistency of ZF with certain choiceless large cardinals. The Quanta article 'Is Mathematics Mostly Chaos or Mostly Order?' (20 June 2025) also matches. Not verifiable: the 2025 sequel's exact results (ultraexacting equiconsistent with I0; exacting strictly between I3 and I2), arXiv:2509.10254, the v4 date, the Blue-Goldberg 2026 cover-exacting results (consistent relative to I2, impossible above an extendible), the slides URL, and arXiv:2611.20299, which postdates my knowledge. 'Neither conjecture proved or refuted' agrees with my knowledge to mid-2026. Note the refutation claim only makes sense with the HOD Conjecture read as a provability statement (see omissions)."
+  },
+  {
+   "id": "PHI-25",
+   "status": "unverifiable",
+   "evidence": "No web access; split by part. (b) matches memory: Venturi-Viale, 'What model companionship can say about the continuum problem', Review of Symbolic Logic 17(2) (2024); the abstract singles out 2^aleph_0 = aleph_2 as the unique solution of the continuum problem that can belong to a model companion of set theory enriched with large cardinals. Viale's Bourbaki expose on Aspero-Schindler (2023) exists; the number 1207 and arXiv IDs were not checked. (c) matches memory: Mueller-Sargsyan, 'Goedel's Program in Set Theory' (arXiv December 2024) surveys V = Ultimate-L versus Sealing; journal and DOI not checked. (a) Unverifiable: I cannot confirm the title, the DOI 10.1137/25M180295X, or that the ICM 2026 paper is published. (d) Unverifiable and post-cutoff. The question is real (Woodin: if kappa is strongly compact and GCH holds below kappa, must GCH hold everywhere?). It was open in ZFC to my knowledge; Solovay gives SCH above kappa and measurability gives GCH at kappa, so only regular cardinals above kappa are at issue. A ZFC proof would be a major result, so an uninspected, unrefereed preprint should not be reported as more than a claim. The report is right that it does not bear on CH."
+  }
+ ],
+ "missed_errors_or_omissions": [
+  "Limits of this fact-check: no live sources could be consulted. The shared web-search budget was already exhausted (zero searches ran) and fetches to arxiv.org and math.berkeley.edu failed because those hosts are outside the session's allowed network domains; they would have to be allowed in the session's network settings. Every 'confirmed' verdict therefore rests on my own knowledge (cutoff about mid-2026), not on re-reading the sources. Everything dated after mid-2026 is unverified.",
+  "Open problems list misstates the HOD Conjecture. What it gives ('there is a proper class of regular uncountable cardinals that are not omega-strongly measurable in HOD') is the HOD Hypothesis. The HOD Conjecture is the claim that ZFC plus a supercompact (or extendible) cardinal proves the HOD Hypothesis. The distinction matters: the Aguilera-Bagaria-Luecke result in PHI-24, that mere consistency of an exacting cardinal above an extendible refutes the conjecture, only makes sense for the provability formulation.",
+  "Summary wording 'Rathjen's 2016 theorem (T does not prove CH or not-CH)' is ambiguous. The theorem is that T does not prove the disjunction (CH or not-CH), i.e. the instance of excluded middle. Read as 'T proves neither CH nor not-CH' it would be trivial and would miss Feferman's point.",
+  "Recent-developments list presents unconfirmed items alongside established ones. arXiv:2611.20299, arXiv:2610.07537, arXiv:2609.22797, the PNAS DOI 10.1073/pnas.2528175123, the Zenodo and Preprints.org records, and the ICM 2026 proceedings paper labelled 'Accepted (published survey)' rest on search snippets and could not be checked by the report or by me. They should be marked unverified or dropped. The strongly-compact GCH preprint has CH among its hypotheses and is not a development on CH; listing it adds an unverified claim of a major ZFC theorem for no gain.",
+  "The two universist candidates are presented as symmetric, but they are not. MM++ can be forced over any universe with a supercompact cardinal and is known to be compatible with large cardinals. V = Ultimate-L additionally implies V = HOD, the Omega Conjecture and that V has no nontrivial grounds, and its compatibility with large cardinals is only conjectural. From an Ultimate-L standpoint MM++ holds in a forcing extension. This asymmetry is central to the Woodin versus forcing-axiom debate and is missing.",
+  "The open problem about extending the forcing-axiom picture beyond H(omega_2) omits the known obstacle. As I recall from the same 2021 Quanta article (not re-read), Woodin announced that a natural strengthening of (*) to all sets of reals, (*)+, conflicts with Martin's Maximum. Also omitted are competing canonical P_max-style theories of H(omega_2), such as Woodin's Q_max / 'NS_{omega_1} is omega_1-dense', which qualify any claim that (*) is the unique canonical theory at that level.",
+  "Omitted recent work bearing on the same programs: Goldberg's Ultrapower Axiom (expected in canonical inner models; yields GCH above a supercompact but does not decide CH) and his 'Usuba's theorem is optimal' (relevant to PHI-12's core); the Sargsyan-Trang Sealing results, mentioned only via the Mueller-Sargsyan survey; and, as I recall, Blue-Larson-Sargsyan's Nairian models (2025), which bear on the inner model program underlying Ultimate-L. Calling exacting cardinals 'the main' recent development is a judgement, not an established fact; their relevance is doubly conditional (consistency above an extendible, derived only from choiceless large cardinals whose own consistency is speculative).",
+  "PHI-12 final clause ('no large cardinal hypothesis determines whether CH holds in the core') is given without a source and cannot be justified by Levy-Solovay, since set forcing does not change the mantle. It needs the class-forcing/Ground Axiom coding arguments (Reitz; Brooke-Taylor), and should note that candidate axioms for the core, such as V = Ultimate-L, would give CH there.",
+  "The discussion of how CH fragments in other settings covers constructive theories but omits the classical choiceless case. Under ZF + AD every set of reals is countable or contains a perfect set, so the 'no intermediate cardinality' form of CH holds, while aleph_1 and 2^aleph_0 are incomparable and the aleph form fails. This is directly relevant to the report's 'definable CH' theme.",
+  "Minor attribution and bibliographic slips: PHI-10 credits Koellner-Woodin 2009 with the uniqueness of CH among Sigma^2_1 statements, which the paper cites as Woodin's earlier background; PHI-21's page range for Shelah 1977 should be 193-204; PHI-8 mischaracterises the target of Koellner's reply. Also unmentioned: Goedel's 1970 arguments for 2^aleph_0 = aleph_2, and Cohen's own inclination that the continuum is very large, which together with Friedman's SIMH make 'a large continuum' a third option beside aleph_1 and aleph_2.",
+  "No claim in the report asserts that CH has been proved or refuted, and the Aspero-Schindler and Ultimate-L results are not overstated in the claims themselves. The report's overall verdict, that the request to 'resolve' CH cannot be met by a proof or disproof from accepted axioms and that no accepted resolution exists, agrees with my knowledge to mid-2026."
+ ]
+}

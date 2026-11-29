@@ -1,0 +1,118 @@
+{
+ "step_verdicts": [
+  {
+   "id": "K",
+   "verdict": "sound",
+   "note": "Citations checked against the primary texts. ABL (L1) Prop 2.2 (λ⁺ ⊄ X and [λ]^ω ⊄ X for 1-exact embeddings), Lemma 2.3(iii) and Thm 2.10 are as used. Goldberg, Uniqueness of elementary embeddings (scratchpad copy B5_uniqueness/uniq.txt): Thm 4.3, Thm 4.9, Prop 4.10, Thm 4.13 say what the author says (4.3, 4.9, 4.10 need only strong compactness). LP1 Thm 1.6 is as quoted, with hypothesis '1 forces λ exacting' and ℙ ∈ H(λ). Erdős–Hajnal and 'extendible ⇒ limit of supercompacts' are standard. One point matters later: ABL only say that X 'can be assumed' to have size λ (remark after Def 2.4). Nothing bounds |X| for an arbitrary exacting pair; see T3."
+  },
+  {
+   "id": "A0",
+   "verdict": "sound",
+   "note": "Redone. (i) holds because ω < crit(j) and an enumeration lies in X. (ii) The inequality j(β) ≥ β is only justified for β < λ (X is not transitive, so it can fail above λ in general), but the argument needs only order preservation: β ≥ κ_0 gives j(β) ≥ j(κ_0) > κ_0. (iii) fine. (iv) 'x ∈ HOD_{Y}' and the canonical wellorder are Σ_2 and ζ ∈ C^(2), so they are computed correctly in V_ζ; elementarity of j: X → V_ζ together with X ≺ V_ζ gives the transfer. (v) is ABL Thm 2.10 / LP2 Prop 2.5 with a fixed parameter; correct. HOD_{Y} with a single parameter Y is a ZFC model, as T1 needs."
+  },
+  {
+   "id": "T1",
+   "verdict": "sound",
+   "note": "Verified line by line. Elementarity is used in (V_ζ, ∈) with parameters Y, λ, f, t, all in X. The set t = j⁻¹[s] lies in V_λ ⊆ X only because s is bounded, and that is exactly where regularity of λ in HOD_{Y} (A0(v)) enters; an unbounded countable t need not be in X (ABL Prop 2.2). Choice is used only inside HOD_{Y} (Erdős–Hajnal). The variant for non-fixed Y with λ regular in HOD_{Y} is also correct. Two caveats. (1) The computation j(f(t)) = j(f)(j(t)) = κ_0 is the one in ABL Thm 3.19 (definable ω-Jónssonness for ultraexact embeddings); T1 is its relativisation to HOD_{Y}. An equivalent general form: if c ∈ X, j(c) = c and dom(c) consists of bounded countable subsets of λ, then c(b) ∈ ran(j) for every b ∈ dom(c) with b ⊆ ran(j). (2) The sentence 'CONF is refuted as soon as one triple is produced' is empty: T1 says no such triple exists at any exacting cardinal, with or without an extendible."
+  },
+  {
+   "id": "T2a",
+   "verdict": "sound",
+   "note": "Known (Woodin; Woodin–Davis–Rodríguez, The HOD Dichotomy, Lemma 10, fetched and read). The re-derivation is correct: the branch of each α through the splitting tree is in HOD because the whole tree is; fewer than ρ sets cover R, so a full branch of length γ is stationary and its γ siblings give the forbidden partition. Atoms are dense, fewer than γ of them, and every stationary piece of a HOD partition contains an atom modulo NS injectively. U_i is a normal HOD-measure by ρ-completeness of NS and Fodor in V."
+  },
+  {
+   "id": "T2b",
+   "verdict": "sound",
+   "note": "Known: this is the Remark after Thm 14 and the Claim in the proof of Thm 19 of Woodin–Davis–Rodríguez. Redone: i[S_α] is stationary in ν = sup i[ρ]; for β ∉ i[γ], T_β misses the ω-closed unbounded set i[ρ ∩ cof(ω)] and T_β ⊆ cof(ω), so T_β ∩ ν is nonstationary; stationarity in ν is absolute to M by closure under ρ-sequences; hence i[γ] ∈ HOD^M and the derived fine ultrafilter concentrates on HOD."
+  },
+  {
+   "id": "T2c",
+   "verdict": "sound",
+   "note": "Correct. Cover a cofinal ω-sequence in some α ∈ A_0^θ (α > δ', regular in HOD, cofinality ω in V) by τ ∈ HOD of size < δ'; then τ ∩ α singularises α in HOD. This is a short corollary of T2b and is the same mechanism that propagates the dichotomy between cardinals in Woodin–Davis–Rodríguez and in Goldberg's strongly compact version; dropping the requirement (2^θ)^HOD < ρ is the only difference."
+  },
+  {
+   "id": "T2d",
+   "verdict": "misstated",
+   "note": "(1) and (2) are correct as stated (for pairs with crit(j) > δ). (3) is wrong as worded: 'for any exacting pair … this only ever applies with γ < δ < crit(j)'. Pairs with crit(j) ≤ δ exist whenever there is an extendible in (crit(j), λ), for example when λ is a limit of extendibles as in the ABL Thm 6.5 model; for those, Solovay's formula gives j[γ] ∈ HOD for γ in [crit(j), δ), which is not 'nothing'. Repair (true, and stronger): let δ'_0 be the least supercompact and θ_0 the least regular cardinal above δ'_0 that is ω-strongly measurable in HOD. Supercompactness and ω-strong measurability below ζ are computed correctly in V_ζ for ζ ∈ C^(2), so θ_0 is definable in V_ζ and fixed by every exacting j; in CONF θ_0 ≤ δ < λ, hence θ_0 < crit(j) for every exacting pair. By T2c with θ = θ_0, every HOD partition of ρ ∩ cof(ω) into V-stationary sets, at every regular ρ ≥ θ_0, has fewer than θ_0 < crit(j) pieces. So the hypothesis crit(j) > δ can be dropped from (2), and (3) holds for all pairs with θ_0 in place of δ. The same repair removes any dependence on whether the far side is stated for κ ≥ δ or κ > δ."
+  },
+  {
+   "id": "T3",
+   "verdict": "flawed",
+   "note": "(a), (b), (c) are correct and trivial (unions of chains, Zorn, ABL Prop 2.2, definition of maximality). (d) breaks at 'Apply density to X* ∪ B, which has size λ'. Nothing shows |X*| = λ. Zorn's lemma is applied to all pairs, and a chain of length λ⁺ of size-λ pairs has a union of size λ⁺ whose trace on λ⁺ is still a bounded ordinal. Such an X would be a Chang-type structure: some regular θ ∈ X, θ ≥ λ⁺⁺, with X ∩ θ of order type λ⁺ and X ∩ λ⁺ < λ⁺. I could neither refute nor construct it. The density lemma P4 was re-verified, but its proof needs the set to be covered to be an element of size ≤ λ of the big domain, so it gives nothing for a domain of size λ⁺. Also, 'all of them have j'↾X* ≠ j*' needs B ⊄ X* (for B ⊆ X* the pair (X*, j*) itself is a counterexample). Repair: (d) holds for maximal pairs with |X*| = λ and B ⊄ X*. What is true unconditionally is only: for every ⊆-chain of exacting pairs, sup_i (X_i ∩ λ⁺) < λ⁺."
+  },
+  {
+   "id": "T4",
+   "verdict": "sound",
+   "note": "Redone. V_δ ⊆ L[A] with δ inaccessible gives V_δ = L_δ[A], hence V_ζ ⊆ L_{j_U(δ)}[j_U(A)] with j_U(δ) < ζ', so ◁_U is definable in V_ζ' from U, A, ζ. (⇐) is R6. (⇒) is the least-counterexample trick with R2; the bound ζ is definable in V_ζ' because the witness condition is local. (i) is the trivial remark that an embedding is determined by its ordinal part and the image of one wellorder in its domain. (ii) is correct: a set-definable class of measures gives V = HOD_{(A,x)}, contradicting the far side by R12(d). Everything here is a specialisation of R6 plus Goldberg's observation."
+  },
+  {
+   "id": "T5",
+   "verdict": "sound",
+   "note": "Assembly verified; the cited statements exist as quoted (Goldberg 4.3, 4.9, 4.10, 4.13; LP1 Thm 1.6). N ∩ V_ζ is Σ_2-definable from δ, so the restriction and lifting clause is fine for ζ ∈ C^(2). 'N ⊨ V ≠ HOD_y' is correct. Not re-derived by me: the proof of LP1 Thm 1.6 (stationary tower) and the details of Goldberg 4.13; I read the latter's proof and its stationary-splitting step is sound even though cof(ω) may differ between N and V, because points of T_α have countable cofinality. Typo 'δ < λ' ≤ λ''. Note the conclusion keeps δ supercompact in N, not extendible."
+  },
+  {
+   "id": "O",
+   "verdict": "misstated",
+   "note": "(1) 'the index set of stationary pieces … is included in crit(j)' is false when the partition has indices ≥ λ (fixed ordinals above λ can index stationary pieces). The intended conclusion is right: the index set I has size < crit(j) and j(I) = I, so j(I) = j[I] = I, j↾I is the identity, and the moved ordinal crit(j) is not in I. (2) is correct as a remark. The length of the atom sequence at λ⁺ is below crit of the ultraexact embedding in the proof of ABL Thm 3.14, hence below λ and, being fixed, below crit(j). 'No argument using only the structure at λ and λ⁺ in HOD can refute CONF' is a heuristic, not a theorem."
+  },
+  {
+   "id": "G",
+   "verdict": "sound",
+   "note": "Honestly flagged: no contradiction is derived from CONF. The 'form made precise by T1' is not a lemma. Its conclusion is refuted by T1 at every exacting cardinal, so asking for it under CONF is literally asking for ¬CONF."
+  }
+ ],
+ "main_claim_established": false,
+ "gap_diagnosis_correct": true,
+ "gap_notes": "The author is right that Target B is not settled and that step G (any contradiction from CONF) is the gap; no step in the attempt comes close to one. The account of why it is hard is accurate: Solovay's coding is capped below crit(j), invariant subsets of ran(j) lie below crit(j), and the HOD structure at λ and λ⁺ is already realised by ultraexacting cardinals.\n\nThree corrections to the diagnosis:\n1. The reformulation of G through T1 (and NL1) is not a reduction. T1 is a ZFC theorem about every exacting cardinal, so 'in CONF there is a triple (X, j), Y, A violating T1' is the statement ¬CONF and nothing more. Any theorem about exacting cardinals yields such an 'equivalent form'. It should not be described as converting Target B into a concrete search problem.\n2. There is an unflagged gap earlier, in a side result: T3(d) assumes |X*| = λ for a Zorn-maximal pair. This does not affect Target B, but the main claim lists T3 as fully proved.\n3. T2d(3) is wrong for pairs with crit(j) ≤ δ; the repair with θ_0 (see T2d) makes the obstruction hold for all pairs.\n\nSanity constraints: no refutation is claimed, so S1–S6 are not violated. On S4 the author correctly reports finding no use of choice outside HOD.\n\nWhat I could not check: whether exacting pairs with |X| > λ exist; the proof of LP1 Thm 1.6; the exact wording of Woodin's Thm 212 (κ ≥ δ versus κ > δ), which the θ_0 repair makes immaterial; and Reitz's consistency of the Ground Axiom with V = HOD and a supercompact, which I cite from memory for the NL2 counterexample.\n\nI ran no web searches and made one arXiv fetch (Woodin–Davis–Rodríguez, arXiv 1605.00613), saved outside the repository at /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/refproof_b2_dl/wdr.txt.",
+ "theorem_verdicts": [
+  {
+   "claim": "T1. For an exacting pair (X, j) for (λ, ζ), ζ ∈ C^(2), and Y ∈ X with j(Y) = Y, no unbounded subset of λ in HOD_{Y} is included in ran(j); equivalently j[B] ∉ HOD_{Y} for unbounded B ⊆ λ. Variant for non-fixed Y with λ regular in HOD_{Y}.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Proof verified in full. It is Kunen's ω-Jónsson argument run inside HOD_{Y}, i.e. the computation of ABL Thm 3.19 (stated there for ultraexact embeddings and OD colourings) combined with ABL Thm 2.10 / LP2 Prop 2.5 to keep the countable witness bounded. I did not find the statement in L1–L5. It is a clean constraint, but it holds for every exacting cardinal, uses nothing of the extendible, and does not narrow Target B; the claimed reduction (NL1) is vacuous."
+  },
+  {
+   "claim": "T2. If δ' is supercompact and θ > δ' is regular and ω-strongly measurable in HOD, then for no regular ρ ≥ θ does HOD contain θ pairwise disjoint V-stationary subsets of ρ ∩ cof(ω). In CONF: fewer than δ atoms at every regular ρ ≥ δ, all atom labels (and atoms at fixed ρ) fixed by exacting embeddings with crit > δ, and Solovay's formula yields only j[γ] for γ < δ.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "The general part is correct and essentially known: T2b is the Remark after Thm 14 and the proof of Thm 19 in Woodin–Davis–Rodríguez, and T2c is a three-line corollary, the same mechanism as in the dichotomy proofs. The application to exacting embeddings is new but easy. The clause about Solovay's formula is misstated for pairs with crit(j) ≤ δ. Corrected and sharper form: with θ_0 the least regular ω-strongly measurable cardinal above the least supercompact, θ_0 < crit(j) for every exacting pair and all HOD stationary partitions at regular ρ ≥ θ_0 have fewer than θ_0 pieces."
+  },
+  {
+   "claim": "T3. Exacting pairs for (λ, ζ) are closed under unions of chains; maximal pairs (X*, j*) exist with X* ∩ λ⁺ < λ⁺; exacting pairs with domain ⊇ X* ∪ {x} exist for every x but none extends j*.",
+   "verdict": "unverifiable",
+   "significance": "none",
+   "note": "Closure under chains, existence of maximal pairs and X* ∩ λ⁺ < λ⁺ are correct and trivial. The existence of pairs with domain ⊇ X* ∪ {x} is not proved: it needs |X*| = λ, which is not shown and may fail for a Zorn-maximal pair (a domain of size λ⁺ would be a Chang-type structure that I could not exclude). True without extra hypotheses: for every chain of exacting pairs, sup (X_i ∩ λ⁺) < λ⁺. That is an immediate consequence of ABL Prop 2.2."
+  },
+  {
+   "claim": "T4. For δ supercompact and A ⊆ δ coding V_δ: λ > δ is exacting iff for unboundedly many ζ there are normal fine U_0, U_1 on P_δ(V_ζ) and a nontrivial k: V_λ → V_λ with crit(k) > δ carrying the theory of (V_ζ, ∈, ◁_{U_0}) to that of (V_ζ, ∈, ◁_{U_1}); in CONF no class of supercompactness measures for δ is definable from a set.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Verified. It is the Round 0 two-wellorder characterisation R6 specialised to the wellorders ◁_U from Goldberg's V_ζ ⊆ L[j_U(A)], plus R2. Clause (ii) is the known fact that the far side excludes V = HOD_x, read through Goldberg's definability from measures. A reformulation, with no new leverage."
+  },
+  {
+   "claim": "T5. If δ is supercompact and λ > δ exacting, then N = HCD(δ) is a ZFC ground of V for a forcing of size < (2^(2^δ))⁺, δ is supercompact in N, N has an exacting cardinal in (δ, λ], on the far side N ⊨ V ≠ HOD_y for all y, and exacting pairs with large critical point are lifts of their restrictions to N.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Correct as an assembly of Goldberg (Thm 4.3, 4.9, Prop 4.10, Thm 4.13) and LP1 Thm 1.6; statements checked in the texts, proofs of the cited theorems not re-derived. It contains no new idea. It does not give a reduction to models of V = HCD(δ), because NL2 fails in general (see NL2), and extendibility of δ is not shown to pass to N."
+  }
+ ],
+ "next_lemma_verdicts": [
+  {
+   "statement": "NL1 (amenable trace). ZFC proves: if δ is extendible and λ > δ is exacting, there are an exacting pair (X, j), Y ∈ X with j(Y) = Y and an unbounded B ⊆ λ with j[B] ∈ HOD_{Y}.",
+   "verdict": "plausible_open",
+   "note": "By T1 the conclusion is false at every exacting cardinal, so NL1 is exactly 'ZFC refutes CONF', i.e. Target B (LP1 Question 1). It is as open as the target and gives no leverage; it should not be listed as a lemma. The 'sufficient' variants (a HOD_{Y} club whose points of countable cofinality lie in ran(j), or F ∈ HOD_{Y} agreeing with j on an unbounded D ∈ HOD_{Y}) do imply the stated conclusion, but they are equally refuted by T1."
+  },
+  {
+   "statement": "NL2 (closure of the bedrock). If δ is supercompact (or extendible), then N = HCD(δ) satisfies 'V = HCD(δ)'. (For extendible δ: HCD is the mantle and satisfies the Ground Axiom.)",
+   "verdict": "likely_false",
+   "note": "The parenthetical is false outright. From any V_0 with an extendible δ, force GCH below ℵ_ω, add a Cohen real r, then code r into the continuum function on the ℵ_n by an Easton product (all of size < δ). In the extension δ is still extendible and r ∈ HOD ⊆ HCD, but r is not in the mantle, which is contained in V_0. Goldberg proves HCD(δ) = HCD and that HCD is a ground, not that it is the mantle.\n\nThe main statement also fails consistently. Let W satisfy the Ground Axiom, V = HOD and 'δ supercompact' (Reitz, via the continuum coding axiom; cited from memory). Let V = W[r][G] with r Cohen over W and G generic for a weakly homogeneous small forcing in W[r] that makes r definable from W's cardinals, e.g. collapsing (ℵ_{ω·n+2})^W exactly for n ∈ r. W is the mantle of V, hence parameter-free definable, so W[r] ⊆ HOD^V ⊆ HCD(δ)^V. By Lévy–Solovay for δ-complete ultrafilters and homogeneity of the coding, HCD(δ)^V ⊆ W[r]. So N = W[r], and in W[r] a Cohen real is not ω_1-completely definable (Goldberg's own remark, §4.1), so N ⊭ V = HCD(δ).\n\nA correct target would be the mantle: for extendible δ it is a ground satisfying the Ground Axiom (Usuba), and Goldberg Thm 4.11 gives V = HCD there if it retains a proper class of strongly compact cardinals. Whether a supercompact below an exacting cardinal survives in the mantle is open."
+  },
+  {
+   "statement": "NL3 (one atom). In CONF, m(ρ) = 1 for every regular ρ ≥ δ; and every exacting pair with crit(j) > δ and cf(X ∩ λ⁺) = ω extends to a pair (X', j') with X ∪ {X ∩ λ⁺} ⊆ X' and j'↾(X ∩ λ⁺) = j↾(X ∩ λ⁺).",
+   "verdict": "plausible_open",
+   "note": "Speculative, with no supporting argument. The first clause is the analogue of the question whether the ω-club filter on λ⁺ is an ultrafilter in L(V_{λ+1}) under I0, which as far as I recall is open even there; nothing in T2 pushes m(ρ) below θ_0 towards 1. The second clause is consistent with what is proved (it forces j'(X ∩ λ⁺) = sup j[X ∩ λ⁺]), but for domains of size > λ even the existence of X' is unknown (the T3 gap). The author states that it does not yield Target B. If the HOD Conjecture holds, the lemma is vacuous."
+  }
+ ],
+ "best_surviving_result": "T1: if λ is exacting, ζ ∈ C^(2) is above λ, (X, j) is an exacting pair for (λ, ζ) and Y ∈ X satisfies j(Y) = Y, then HOD_{Y} contains no unbounded subset of λ included in ran(j) (equivalently, j[B] ∉ HOD_{Y} for every unbounded B ⊆ λ).",
+ "overall": "Honest partial progress with no solution claimed. Target B stays open and the attempt makes no real advance on it.\n\nWhat holds after checking every proved_here step:\n- T1 is correct and is the best item, but it is a routine relativisation to HOD_{Y} of the Jónsson computation in ABL Thm 3.19. It holds at every exacting cardinal and does not use the extendible.\n- T2a–T2c are correct; the general statement is essentially in Woodin–Davis–Rodríguez. The CONF corollary T2d is correct for pairs with crit(j) > δ. Its clause on Solovay's formula is misstated for other pairs; replacing δ by θ_0 (the least regular ω-strongly measurable cardinal above the least supercompact, which lies below crit(j) for every exacting pair) repairs and strengthens it.\n- T4 is a correct but leverage-free restatement of R6.\n- T5 is a correct assembly of Goldberg and Lücke–Poveda, modulo their proofs.\n\nErrors found:\n1. T3(d) has a real gap: |X*| = λ is assumed for a Zorn-maximal pair without proof, so 'pairs with domain ⊇ X* ∪ {x} exist' is unproved; only the trivial parts of T3 survive.\n2. T2d(3) and O(1) are misstated, though repairable.\n3. NL2 is false in general, and its parenthetical 'HCD is the mantle' is false in any model obtained by coding a Cohen real over a model with an extendible. The suggested reduction to models of V = HCD(δ) therefore does not stand.\n4. NL1 and the 'precise form' of the gap are not a reduction: they restate ¬CONF as the negation of a ZFC theorem.\n\nNo sanity constraint is violated because no refutation is claimed. The main claim is not established as stated because T3 is listed as fully proved and is not. All significance ratings are minor or none."
+}

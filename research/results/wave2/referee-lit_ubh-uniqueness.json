@@ -1,0 +1,118 @@
+{
+ "step_verdicts": [
+  {
+   "id": "S1",
+   "verdict": "sound",
+   "note": "Re-derived every inequality (successor-ness of the least elements, α_n+1 ≤ α*_{n+1} ≤ β_n, the interleaving of crit and lh, sup α_n = lh(T)). It is the overlapping pattern in the proof sketch of the Branch Uniqueness Theorem, Steel, An Outline of Inner Model Theory, Thm 6.10 (fetched from math.berkeley.edu/~steel/papers/steel1.pdf), attributed there to Martin–Steel. I could not open Martin–Steel itself, so the number 'Thm 2.2' is unconfirmed."
+  },
+  {
+   "id": "S2",
+   "verdict": "sound",
+   "note": "Checked line by line: for n ≥ m, ran(i_{η,b}) misses [crit(E_{α_n}), lh(E_{α_n})) because crit(i_{α_n+1,b}) ≥ lh(E_{α_n}) and i_E(κ) ≥ lh(E) for short E; the intervals for b and c tile [crit(E_{β_m}), δ(T)). Not new: this is the folklore zipper fact (if the ranges of two branch embeddings meet cofinally in δ(T) then b = c) used routinely for branch condensation."
+  },
+  {
+   "id": "S3",
+   "verdict": "sound",
+   "note": "ω-closure of finite-stage models, (i), (ii), (iii) all check (the step 's ∈ M_b countable in V ⟹ countable in M_b' needs ω_1 fixed by i_b, which holds). But (ii) and (iii) are not independent of the Woodinness theorem as the author says: they follow from K1(a) directly. A countable cofinal s ∈ M_b ∩ M_c yields an ω-type cofinal A in both models (reals are shared), and no κ < δ can be A-reflecting in δ, contradicting Thm 6.10. (iii) is trivial for every tree: M_b = M_c makes δ Woodin, hence regular, in M_b."
+  },
+  {
+   "id": "S4",
+   "verdict": "sound",
+   "note": "Verified in L7 (dl/sc2019.txt lines 6662–6688, inside the proof of Lemma 4.25). Steel states the claims for trees from a coarsely coherent sequence; the proofs use only normality, clause (b) of Def 2.33 (lh(E) inaccessible, not measurable) and ω-closure of V, so the extension to all normal Steel-nice trees on V is legitimate. 4.27 must be read for θ > ω."
+  },
+  {
+   "id": "S5",
+   "verdict": "sound",
+   "note": "cof^V(μ) = cof^V(δ(T)) = ω for μ = cof^{M_b}(δ(T)), and 4.27 applied to the last model of T⌢b gives μ = ω or μ measurable in M_b; with K1(a), M_b = M_c gives a measurable Woodin. Tested on linear iterations by a nice extender and its images (δ(T) = i_{0,ω}(κ) is measurable in M_ω) and on images of a fixed ω-sequence (cofinality ω). Stronger information exists in the large-cardinal regime: for a normal nice tree, i_b = i_c is impossible (it forces i_{γ,b} = i_{γ,c}, hence E_{α_0} = E_{β_0}↾lh(E_{α_0}) ∈ Ult(M_γ, E_{α_0}), contradiction), so by Goldberg, The uniqueness of elementary embeddings (arXiv 2103.13961, Thm 4.19; also Thm 3.3 under V = HOD), M_b ≠ M_c whenever all critical points lie above the least extendible cardinal. This last derivation is mine and should be rechecked."
+  },
+  {
+   "id": "S6",
+   "verdict": "sound",
+   "note": "Correct provided the tree embeddings on M are fully elementary (Łoś), which is tacit in 'T is a tree on M' but is not guaranteed by 'θ limit' alone (V_{λ+κ} with κ = crit(E) fails Łoś). Folklore: realizability of b is the existence of a π-fiber for the long branch extender; compare the proof sketch of L8 Prop 2.6."
+  },
+  {
+   "id": "S7",
+   "verdict": "misstated",
+   "note": "'T induces a tree on M = V_η^{M'}' is false for arbitrary limit η: if cof^{M'}(η) is a critical point used in T, Ult(V_η^{M'}, E) is only Σ_1-elementary and the realization of the short tree need not be elementary into V_{π'(η)}. Repair: require cof^{M'}(η) = ω (replace η by η+ω) or V_η^{M'} ⊨ ZFC. With that, the proof (μ_a < η, same sets A, same fiber) is correct. Tested on the Neeman–Steel chain: over V_δ both branches are wellfounded, yet by S7 the V-illfounded branch is not realizable for hulls of V_δ; no conflict."
+  },
+  {
+   "id": "S8",
+   "verdict": "sound",
+   "note": "Standard absoluteness argument, checked. It needs the copied tree formed on V (the target must contain π so that i_b(π) makes sense). For the copy formed on V_θ it is false: the Neeman–Steel chain on V_δ has both branches wellfounded but only one realizable."
+  },
+  {
+   "id": "S9",
+   "verdict": "flawed",
+   "note": "All four statements are correct, but one line of the proof of (iii) Persistence ⟹ RW is false: illfoundedness of N_b need not appear below i_b(μ^+) with μ < δ(πT). In the Neeman–Steel chain Ult(V, E_c) is illfounded while E_c applied to V_δ or to Ult(V,F) is wellfounded, so the witnesses have domains unbounded in δ and live in V_{δ+2}. When δ(πT) = θ the claim 'kT has b illfounded on Q' is unjustified. Repair: b is not realizable for kT on the tall collapse, hence not π''-realizable on Q by S7. (iv) uses 'nice-UBH gives cofinal wellfounded branches for countable normal trees on V', confirmed at L7 lines 6723–6725 and L8 lines 31–39. 'Strictly more' in main claim (B) is not proved by S9. Consequence missed: (U) itself is refutable (see gap_notes), so under the Neeman–Steel hypotheses UBH-nn ∧ RW fails."
+  },
+  {
+   "id": "S10",
+   "verdict": "misstated",
+   "note": "The hypotheses (i)+(ii) are inconsistent for every tree with at least one extender, linear ones included: take β = ξ in the author's own computation, σ_{ξ+1}(κ) < σ_{ξ+1}(i_{ξ,ξ+1}(κ)) = σ_ξ(κ) = σ_{ξ+1}(κ). So 'exist only if the tree order is linear' is vacuous and says nothing about branching. The conclusion drawn in main claim (E), that no two-branch rank argument can assume any agreement between σ_b and σ_c, does not follow: S10 excludes only full agreement below lh(E_η), and two realizations over the same π do agree on a large common part."
+  },
+  {
+   "id": "S11",
+   "verdict": "sound",
+   "note": "Each determination verified: L8 lines 70–94 (overlapped, not countably closed, T on V has exactly one wellfounded branch, Woodin's trees non-overlapping and not countably closed), Thm 2.1 with Claims 2.2–2.3 (equal models, k_{0,odd} = k_{0,even}), Prop 2.6; L7 lines 6641–6722 and 6784–6828 (Lemma 4.25, coherence question, Woodin's stack nice except lh(F_0) measurable). Incomplete: it ignores L8 section 3 (both branches of the shifted chain on N_ω are wellfounded), which is what refutes (U), and Steel's printed statements that distinct π-realizable branches occur."
+  },
+  {
+   "id": "S12",
+   "verdict": "sound",
+   "note": "As a statement of a gap it is accurate: L8 lines 408–409 and L7 lines 6791–6797 confirm that no counterexample with countably closed extenders is known. Two corrections: the Neeman–Steel chain over Ult(V,F) does not realize 'the whole pattern' (S3(i) and S5 fail there; δ is regular and Woodin in the common model, and the chain is not an element of Ult(V,F)), and 'everything holds simultaneously without contradiction' means only that no contradiction was found."
+  }
+ ],
+ "main_claim_established": false,
+ "gap_diagnosis_correct": true,
+ "gap_notes": "The principal gap is correctly located. UBH-nn is open already for normal nice alternating chains, and the attempt's lemmas do not touch it.\n\nThe diagnosis for (U) is right about where (U) departs from UBH-nn (RW), but wrong that RW is unresolved. (U) is refutable from the sources the author read.\n\nRefutation of (U). Assume the Neeman–Steel hypotheses (A1), (A2); they hold if there is a Woodin cardinal above a supercompact. Let F, δ, T be as in L8 Lemma 1.5, N_1 = Ult(V,F), and k_odd, k_even: N_1 → N_ω the two branch embeddings of T on N_1 (same wellfounded model, L8 Thm 2.1).\n- Let T¹ = k_odd T be the copied chain on N_ω (it is the chain σ̄_1 T of L8 section 3). By L8 Claims 3.5–3.8 and the paragraph after them, both branches of T¹ are wellfounded.\n- Copying along even gives a commuting square: (k_odd)_even ∘ k_even = i^{T¹}_even ∘ k_odd =: g, from N_1 to N¹_even.\n- Take a countable X ≺ V_Θ containing F and T, with collapse π': Q → V_Θ. Let M, T̄, R, R', ḡ be the collapses of N_1, T, N_ω, N¹_even, g, and ῑ: Q → R' the collapsed iteration map.\n- R' is a wellfounded internal iterate of Q, so by the absoluteness argument of S8 there is an elementary ρ: R' → V_Θ with ρ ∘ ῑ = π'.\n- Put τ = ρ ∘ ḡ: M → V_Θ. Then σ_odd = ρ ∘ i^{T̄¹}_even and σ_even = ρ ∘ (k̄_odd)_even are elementary maps R → V_Θ with σ_odd ∘ k̄_odd = τ = σ_even ∘ k̄_even.\nSo T̄, an alternating chain of length ω on the countable hull (M, τ), has two cofinal τ-realizable branches.\n\nGeneral form: if a tree on M has wellfounded branches b ≠ c and the c-branch model of the copied tree i_b T on M_b embeds elementarily into some V_θ, then b and c are both realizable for the induced map.\n\nWhat this depends on. The argument refutes (U) for plus-two alternating chains. For the literal (U) the chain must be normal with (Steel-)nice extenders. L8 says only 'plus two'. Arranging it looks routine (cut each E_n at the least inaccessible above the next critical point, and choose that critical point above the previous length), and S12 already treats this chain as a normal Steel-nice zipper, but I could not verify it from the sources.\n\nLiterature agreement. Steel's Handbook chapter, section 6, says of distinct cofinal π-realizable branches: 'this is possible for some M and π; see [Martin–Steel, section 5]'. Steel, Distinct iterable branches, p. 2: 'There may be more than one π-realizable branch (see [Martin–Steel, §5]), but if π is lexicographically minimal ... and M is tame, then the π-realizable branch is unique.' The author lists that paper as unread.\n\nConsequences. By S9, under (A1)+(A2) the conjunction UBH-nn ∧ RW fails; if UBH-nn holds, RW and Persistence are false. Attempt (b'') ('amalgamation into a wellfounded common target would contradict illfoundedness of one branch; no refutation') is wrong: the amalgamation exists once the hull is taken of Ult(V,F) rather than of V. The remark in why_gap_is_hard that two realizations 'have nothing to compare' rests on the vacuous S10.",
+ "theorem_verdicts": [
+  {
+   "claim": "Fiber criterion and height-independence (S6, S7)",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Correct once the Łoś hypothesis is added to S7 (cof^{M'}(η) = ω, or V_η^{M'} ⊨ ZFC). The fiber criterion is folklore: it is the definition of realizability through the long branch extender, as in the proof sketch of L8 Prop 2.6 and the standard fiber definition of countable completeness. I found no statement of the height-independence reduction, but it is a two-line corollary. Its useful content is the contrast with wellfoundedness, which depends on V_{α+1} (L8 Prop 2.6) while realizability depends only on V_η; the Neeman–Steel chain on V_δ shows the difference is real."
+  },
+  {
+   "claim": "(U) ⟺ UBH-nn ∧ RW ⟺ UBH-nn ∧ Persistence, and U_cw ⟺ UBH-nn (S9)",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Correct after replacing one false line in (iii) by an appeal to S7. U_cw ⟺ UBH-nn is the Löwenheim–Skolem remark Steel attributes to Woodin (L7 lines 6637–6639) plus copying. I did not find RW or Persistence formulated. The equivalence is a soft corollary of Martin–Steel branch existence and absoluteness. Its real use is negative: since (U) is refutable from the Neeman–Steel hypotheses (see gap_notes, modulo choosing their chain normal and nice), it gives (A1)+(A2) ⟹ ¬(UBH-nn ∧ RW). 'Strictly more than the iterability route needs' is not proved by the attempt; it becomes true only through that refutation."
+  },
+  {
+   "claim": "Gap lemma (S2) and its length-ω consequences (S3)",
+   "verdict": "correct_and_known",
+   "significance": "none",
+   "note": "The gap lemma is the folklore zipper fact behind every branch-condensation argument; the pattern is in the proof of Thm 6.10 of Steel's Handbook chapter (after Martin–Steel). I found no verbatim 'bounded intersection' statement in the sources I could open. The length-ω consequences follow from K1(a) for arbitrary trees on V: an ω-type cofinal A in M_b ∩ M_c admits no A-reflecting κ, and M_b = M_c makes δ(T) regular in M_b. Holds for the Neeman–Steel chain over Ult(V,F) (purely combinatorial)."
+  },
+  {
+   "claim": "cof^{M_b}(δ(T)) ∈ {ω} ∪ {measurables of M_b}; equal branch models force a measurable Woodin (S5)",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Verified; a direct corollary of Steel's Claim 4.27 and Martin–Steel. Not found stated in L7. Consistent with Woodin's stack example (lh(F_0) a measurable Woodin) and with linear iterations. In the regime of the target it is partly superseded: with all critical points above the least extendible, Goldberg's uniqueness theorem (arXiv 2103.13961, Thm 4.19) plus the fact that i_b ≠ i_c for normal nice trees gives M_b ≠ M_c outright (my derivation, to be rechecked)."
+  },
+  {
+   "claim": "Obstruction (S10): commuting, pairwise-agreeing realizations into one fixed V_θ force a linear tree order",
+   "verdict": "correct_possibly_new",
+   "significance": "none",
+   "note": "True only vacuously: the hypotheses are already contradictory for a single ultrapower, hence for linear iterations too. It therefore does not distinguish linear from branching trees, does not explain why Martin–Steel vary the targets, and does not support the stated moral that two-branch arguments cannot assume any agreement. It should be dropped."
+  }
+ ],
+ "next_lemma_verdicts": [
+  {
+   "statement": "Persistence (equivalently RW): if π = π''∘k and a cofinal branch c of a normal nice length-ω tree T on M is π-realizable, then c is π''-realizable for kT.",
+   "verdict": "likely_false",
+   "note": "Under the Neeman–Steel hypotheses (A1), (A2) there is a countable hull (M, τ) of V_Θ and an alternating chain on M with both cofinal branches τ-realizable (square completion with L8 section 3, see gap_notes). The copied chain τT̄ on V has at least one wellfounded branch. If it has exactly one, the other is realizable but illfounded in the copy, so RW and Persistence fail. If it has two, UBH-nn fails. So Persistence is false unless UBH-nn is false. The only unchecked point is that the Neeman–Steel chain can be taken normal and nice. Steel states in print that distinct π-realizable branches occur (Handbook chapter section 6; Distinct iterable branches p. 2, both citing Martin–Steel section 5). The fix used in the literature is to take π lexicographically minimal, and Steel calls even that conjecture implausible beyond tame mice."
+  },
+  {
+   "statement": "Nice-UBH for normal trees implies nice-UBH for stacks of two normal Steel-nice trees, without coarse coherence.",
+   "verdict": "plausible_open",
+   "note": "This is Steel's own guess (L7 lines 6720–6722: 'We do not know whether the coarse coherence hypothesis in the lemma is necessary, but we would guess that nice-UBH implies nice-UBH for stacks'). The wellfoundedness transfer indeed uses only Claims 4.26–4.27. Coherence enters through the normalization W(T,U): strictly increasing lengths, uniqueness of normal trees (Lemma 2.40), and the result being a tree in the same class. That is the part to redo, not just 'identity σ-maps'. Not refuted by Woodin's stack (lh(F_0) measurable) or by Neeman–Steel (F not countably closed). The claimed yield also needs Thms 4.34 and 4.40 without coherence."
+  },
+  {
+   "statement": "Length-ω reduction: if some countable normal Steel-nice tree on V has two cofinal wellfounded branches then some normal Steel-nice alternating chain of length ω on V does.",
+   "verdict": "plausible_open",
+   "note": "Well posed and not refutable at present (no failure of UBH-nn is known at all), but the supporting sketch does not work. The zipper extenders E_{α_n}, E_{β_n} lie in models off both branches, and the maps between consecutive zipper points on a branch are compositions of possibly infinitely many extenders, so their derived extenders are not single nice extenders of any model in sight. Re-deriving them by full normalization presupposes the strategy and condensation properties under dispute. I know no such reduction in the literature; the known positive results (Steel, UBH in hod mice, L7 section 7.3) do not pass through length ω. Treat as speculative."
+  }
+ ],
+ "best_surviving_result": "For every countable normal Steel-nice iteration tree T on V of limit length and every cofinal wellfounded branch b, cof^{M_b}(δ(T)) is either ω or a measurable cardinal of M_b, so two distinct cofinal wellfounded branches with M_b = M_c would make δ(T) a measurable Woodin cardinal of M_b.",
+ "overall": "The attempt claims only partial progress, and its lemmas S1–S6, S8 and the statements of S9 are correct. The headline sentence is wrong on one point: (U) is not unsettled. Uniqueness of π-realizable branches for arbitrary hulls is refutable from Neeman–Steel section 3 by a commuting-square argument (given in gap_notes), and Steel says in print that it fails, citing Martin–Steel section 5. So under the large cardinals the target assumes, (U) is false, and UBH-nn ∧ RW cannot both hold. The one unverified ingredient is that the Neeman–Steel chain can be chosen normal with nice extenders; the paper says only 'plus two'.\n\nErrors found:\n- S10 / claim (E) is vacuous: its hypotheses already fail for linear iterations, and the moral drawn from it does not follow.\n- S7 needs a Łoś hypothesis on V_η^{M'} (for example cof^{M'}(η) = ω).\n- One line in S9(iii) is false (illfoundedness of N_b is not visible below δ(πT), as the Neeman–Steel chain shows); the statement survives via S7.\n- 'Strictly more' in (B) is not proved by the attempt.\n- 'The Neeman–Steel chain realizes the whole pattern' is inaccurate: S3(i) and S5 fail over Ult(V,F).\n\nNovelty: (C) is folklore and its length-ω part follows from Martin–Steel's branch uniqueness theorem; (A) is folklore-level; (B) and (D) are short corollaries I did not find stated. Nothing here is real progress on UBH-nn. The useful outputs are the recommendation to use Steel's niceness and copy-wellfoundedness (now reinforced: (U) should be dropped, or restricted to minimal realizations as in Andretta–Neeman–Steel), and (D).\n\nCounter-model tests run: linear iterations; the Neeman–Steel chain on V, on V_δ and on Ult(V,F); hulls of Ult(V,F); Woodin's stack example; Goldberg's uniqueness of elementary embeddings.\n\nNot checked: Martin–Steel, Iteration trees, is not in the library or on the permitted hosts, so the numbers 2.2, 3.12, 4.3 and the content of its section 5 rest on Steel's citations and search snippets. Woodin's counterexamples are known to me only through L7 and L8. Steel's 'Distinct iterable branches' and 'The domestic levels of K^c' were read from a crude PostScript text extraction (prose legible, formulas lost).\n\nUsed 5 web searches and 3 fetches from math.berkeley.edu. Files:\n- Attempt: /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/r1/attack_ubh-uniqueness.json\n- Fetched sources: /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/ref_a1_lit/steel1.txt, /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/ref_a1_lit/dibr.txt, /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/ref_a1_lit/domestic.txt\n- Goldberg (already in the scratchpad): /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/B5_uniqueness/uniq.txt"
+}
