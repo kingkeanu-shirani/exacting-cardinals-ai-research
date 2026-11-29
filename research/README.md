@@ -1,0 +1,140 @@
+# Research log: exacting cardinals above an extendible, and iterability at a supercompact
+
+Saved 2026-11-29, 06:20 UTC. Work was stopped at the user's request; the session had also hit its usage limit for the model the agents were running on.
+
+## Bottom line
+
+- **Neither target was proved or refuted.**
+  - Target B was a ZFC refutation of an exacting cardinal above an extendible.
+  - Target A was an iterability theorem at the level of a supercompact.
+- **What survived** is a set of correct partial results, two corrections to how the targets should be stated, and one short argument that answers two open questions from a September 2026 paper (finding 1).
+- **How results were checked.** Every attack was meant to be checked by two independent referees: one redoing each proof line by line, one checking the literature and trying to build counterexamples. Results marked *unrefereed* were not checked that way.
+
+## Notable findings, most significant first
+
+### 1. Small forcing cannot create exacting cardinals (ZFC)
+
+**Status:** checked after the stop by two independent referee agents (one redoing the proof and testing counter-models, one checking the exact statements in the paper and the literature). Both found it correct and safe to send to the authors, asking only for clearer exposition and correct attribution. No human expert has checked it. Source: `results/wave2/attack_merimovich-zfc-model.json`, Lemma C and Theorem B; reports in `results/verification-small-forcing/`; email draft in `email-draft-luecke-poveda.md`.
+
+This claims to answer Lücke–Poveda (arXiv:2609.32338) Question 5 negatively, and with their Theorem 1.6 also their Question 3 for exacting and ultraexacting cardinals. They had proved this only under the Weak HOD Conjecture (their Theorem 1.7).
+
+- **Lemma C (ZFC).** Let λ be exacting and W an inner model definable from a parameter p ∈ V_λ. Then cf^W(λ) is ω or λ.
+  - Suppose instead ρ = cf^W(λ) is uncountable and below λ.
+  - Take an exacting pair (X, j) with crit(j) > rank(p). Then ρ is definable from λ and p, so j fixes ρ. Hence ρ < crit(j), since j has no fixed points in [crit j, λ).
+  - Pick c ∈ X ∩ W normal and cofinal, c: ρ → λ. Then j(c) ∈ W is also normal and cofinal, and j(c)(ξ) = j(c(ξ)) for ξ < ρ.
+  - In W, ρ is regular and uncountable, so c and j(c) agree on a club. Any agreement point at or above crit(j) is a fixed point of j in [crit j, λ), a contradiction.
+- **Theorem B (ZFC).** If P ∈ H(λ) and λ is exacting in V[g], then cf^V(λ) = ω.
+  - The ground V is definable in V[g] from P(|P|⁺)^V, a parameter in V_λ (ground-model definability: Laver; Woodin).
+  - λ is singular in V, since small forcing preserves regularity.
+  - Lemma C in V[g] with W = V gives cf^V(λ) = ω.
+- **Consequence.** With Lücke–Poveda Theorem 1.6(a), small forcing neither creates nor destroys exacting (or ultraexacting) cardinals. Their Lévy–Solovay theorem (Theorem 1.7) then holds outright, without the Weak HOD Conjecture.
+- **Attribution.** Non-destruction (small forcing preserves exacting cardinals) is Lücke–Poveda's own Lemma 2.11; only non-creation is new. The argument adapts Aguilera–Bagaria–Lücke Theorem 2.10, and Lücke–Poveda use the same ground-model definability fact in their proof of Theorem 1.6.
+- **Caveats.** It still needs a human expert's check. It does not bear on Target B, on Lücke–Poveda Theorem 1.4, or on their Questions 1 and 2.
+
+### 2. Lücke–Poveda Question 9, answered positively
+
+**Status:** unrefereed, and more involved than finding 1. Source: same file, Theorem A.
+
+The claim: from an I2 embedding there is a ZFC model with an exacting λ such that λ⁺ is extendible in HOD_x for every x ⊆ λ. Lücke–Poveda obtained only a model of ZF.
+- **Method:** keep their symmetric model and add a wellorder of P(λ) by an ordinal-definable, weakly homogeneous poset that adds no λ-sequences. Exactness passes up by homogeneity.
+- **Step most in need of checking:** A4 (distributivity over a choiceless model).
+
+### 3. A sharpening of the cover-exacting theorem
+
+**Status:** refereed by both referees; correct, apparently new, rated minor. Source: `results/round1/attack_cover-upgrade.json`; referees in `round1/` and `wave2/`.
+
+- **Theorem.** If λ is γ-cover exacting, then P_λ(γ⁺) carries no fine ω1-complete ultrafilter.
+- **How it compares:** Lücke–Poveda (arXiv:2611.20299, Thm 3.2 / Cor 3.3) need γ^{+ω+1}.
+- **Referee's strengthening:** the same holds for P_λ(μ) whenever μ^ω > γ. So a λ-cover exacting λ has no λ-ω1-strongly compact cardinal below it.
+- **New device:** intersect the clubs that occupy a fixed position in fewer than δ' wellorders. This gives club approximation for HOD_Y, so Solovay splitting can run inside HOD_Y.
+- **Limit:** it concerns cover exacting cardinals only. The remaining gap to plain exacting cardinals is Target B restated: the gap is real at every instance in any model of the configuration.
+
+### 4. Equal-model obstruction for iteration trees
+
+**Status:** found independently by me and by one attack; unrefereed. Source: `results/wave2/attack_counterexample-normalization.json`, item (3).
+
+The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldberg, arXiv:2103.13961, Thms 3.4, 3.5, 4.19).
+- **In ZFC:** if two cofinal wellfounded branches of a tree on V have the same direct limit, the two branch embeddings agree on all ordinals and on HOD, so they have equal critical points. In particular, an alternating chain on V whose branches start with different critical points cannot have two wellfounded branches with the same limit model.
+- **Above the least extendible:** distinct cofinal branches of a normal tree with strong short extenders and critical points above it never have the same limit model.
+- **Why it matters:** equal limit models are how the known examples certify two wellfounded branches.
+- **Limit:** this does not prove unique branches. A counterexample could still have different limit models that agree up to δ(T). The local version of the uniqueness argument was the next planned attack (route `goldberg-meets-trees`, stopped before it reported).
+
+### 5. One form of the iterability target is false
+
+**Status:** literature referee; one step unverified. Source: `results/wave2/referee-lit_ubh-uniqueness.json`.
+
+- **The false form:** "at most one realizable branch on every countable hull", called (U). It is refutable from the Neeman–Steel construction, assuming their chain can be taken normal with nice extenders; Steel says as much in print.
+- **The right target:** Steel's conjecture UBH-nn (at most one cofinal wellfounded branch for countable normal nice trees on V).
+- **The exact relation:** (U) ⟺ UBH-nn ∧ RW, where RW says realizable branches are wellfounded in the copied tree. Uniqueness of the copy-wellfounded branch alone is equivalent to UBH-nn. This was proved in Round 1 and repaired by the referees.
+
+### 6. Normal trees to stacks: already in Steel's 2022 book
+
+**Status:** the attack claims a complete proof; unrefereed. Source: `results/wave2/attack_stacks-from-normal.json`.
+
+- **What was found:** Steel's guess that UBH for normal nice trees implies UBH for finite stacks, with no coherence assumption, is Lemma 7.3.2 of his April 2022 book.
+- **What the attack adds:** a full proof for the 2019 notion of nice, plus explicit wellfoundedness of the normalized trees.
+- **What it isolates:** the only use of the non-measurability clause is cof^V(lh E) > ω. Woodin's two-stack example violates exactly that.
+
+### 7. Smaller refereed results
+
+**Iterability**
+- **Branch types at length ω** (both referees of `attack_closure-strengthening` checked): every wellfounded branch of a length-ω normal nice tree on V is one of two types. Either it is "ω-type" (δ(T) has cofinality ω in the branch model), or δ(T) is measurable there and infinitely many extenders on the branch hit the image of a fixed measurable.
+- **Two-branch facts:** if two wellfounded branches have equal models, δ(T) is a measurable Woodin cardinal there. This is essentially Steel 2002, via Sargsyan–Trang Lemma 4.3. At length ω, cof^{M_b}(δ(T)) is ω or δ(T).
+- **Known counterexamples are not counterexamples to the target:** after normalization they have an illfounded branch ("hiding dichotomy"; unrefereed).
+
+**Exacting cardinals**
+- **Choiceless side:** in the configuration, HOD_{V_λ} ∩ V_{λ⁺} is a model of ZF + DC + ¬AC with λ inaccessible and all levels of size λ. All exacting embeddings act on it, but only externally, so no contradiction follows. The referee refuted the proposed route from here to Aguilera–Bagaria–Lücke Conjecture 6.9 with a counter-model (I0, L(V_{λ+1})[G]).
+- **"Kunen inside HOD":** for an exacting pair (X, j) and Y fixed by j, no unbounded subset of λ in HOD_Y is contained in ran(j). The proof referee rated it correct and minor.
+
+## Errors the referees caught (do not reuse these)
+
+- **Fiber criterion and height-independence lemmas:** false for limit heights whose cofinality is a measurable used by the tree. Correct once cf(θ) = ω.
+- **"Realizations into one fixed target force a linear tree":** vacuous, because the hypotheses already fail for a single ultrapower.
+- **"Small Ketonen classes" counting lemma:** vacuous as stated (principal ultrafilters qualify); it is just the HOD Conjecture.
+- **"Cover upgrade" and "small-envelope" lemmas:** each is literally equivalent to Target B, not a step toward it.
+- **Proposed internalization at λ+2 (NL1):** false in L(V_{λ+1})[G] under I0.
+
+## Unfinished when stopped
+
+**Attacks with no result yet (19 routes)**
+- *Exacting:* embedding-uniqueness, zf-kunen-supercompact, ketonen-counting, abl-conjecture-6-9, ground-reduction, weak-to-exact, reflection-strengthening.
+- *Iterability:* alternating-chains, length-omega-reduction, persistence-prove, persistence-refute, strategy-without-uniqueness, goldberg-meets-trees.
+- *Open questions from the papers:* hod-properties, cover-vs-ultra, extendible-above-ultraexacting, weak-cover-consistency, exacting-limits, homogeneously-berkeley.
+
+**Finished attacks still without both referees**
+- *No referee:* merimovich-zfc-model (findings 1 and 2), stacks-from-normal, counterexample-normalization, weakest-sufficient-iterability.
+- *Literature referee missing:* far-side-structure, strength-of-failure, closure-strengthening.
+
+**To restart:** run `workflows/wave2-attacks-and-referees.js` with `args: {"routes": [...]}` for attacks, or `{"referee": [{"key": ..., "file": ...}]}` to referee a saved attempt. The script expects copies of the source papers at the scratchpad paths in its LIBRARY block. Those copies are not saved here; download them again from the URLs below.
+
+## Files
+
+| Folder | Contents |
+|---|---|
+| `results/wave2/` | This round's attacks and referee reports |
+| `results/round1/` | First-round attacks on both targets |
+| `results/round0-ultimate-l/` | Earlier attempt at the Ultimate-L Conjecture, with referees |
+| `results/continuum-hypothesis/` | Research and verification for the first question in this session |
+| `workflows/` | The scripts that ran all of the above |
+| `results/verification-small-forcing/` | The two referee reports on finding 1 |
+| `email-draft-luecke-poveda.md` | Draft email to the authors about finding 1 |
+| `workflows/run-manifest.json` | Which run held which attack, with the arguments used |
+| `agent-logs/` | Every agent's work trail: its notes and tool calls, with tool output cut to 300 characters (one file per agent, grouped by run) |
+| `sources-downloaded.md` | Every paper the agents read, with download addresses (the copies themselves are not included) |
+| `tools/` | Small helper scripts used to convert the papers to text and to track the runs |
+
+Each JSON file has the fields `main_claim`, `steps` (labelled known / proved_here / gap), `new_theorems`, `next_lemmas`, `judgement`. Referee files add `step_verdicts`, `theorem_verdicts` and `best_surviving_result`.
+
+## Primary sources
+
+- Aguilera–Bagaria–Lücke, Large cardinals, structural reflection, and the HOD Conjecture — https://arxiv.org/abs/2411.11568
+- Aguilera–Bagaria–Goldberg–Lücke, Large cardinals beyond HOD — https://arxiv.org/abs/2509.10254
+- Lücke–Poveda, The effects of forcing on exacting and ultraexacting cardinals — https://arxiv.org/abs/2609.32338
+- Lücke–Poveda, On cover exacting cardinals — https://arxiv.org/abs/2611.20299
+- Goldberg, Consistency beyond the Kunen inconsistency (notes with Blue) — https://math.berkeley.edu/~goldberg/Slides/CoverExact.pdf
+- Goldberg, The uniqueness of elementary embeddings — https://arxiv.org/abs/2103.13961
+- Osinski, Compactness beyond choice and HOD — https://arxiv.org/abs/2609.25291
+- Steel, Normalizing iteration trees and comparing iteration strategies — https://math.berkeley.edu/~steel/papers/strategycompare.oct2019.pdf
+- Neeman–Steel, Counterexamples to the unique and cofinal branches hypotheses — https://math.berkeley.edu/~steel/papers/cbhcounter.pdf
+- Sargsyan–Trang, Non-tame mice from tame failures of the unique branch hypothesis — https://arxiv.org/abs/1211.0761
+- Blue–Larson–Sargsyan, Nairian models — https://arxiv.org/abs/2501.18958

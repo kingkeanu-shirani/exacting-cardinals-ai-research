@@ -1,0 +1,232 @@
+{
+ "summary": "Verdict for this lens: CH cannot be \"resolved\" in the sense of being proved or refuted from accepted axioms, and as of 2026-11-28 I found no accepted resolution by any other route.\n\nWhat is settled mathematically:\n- CH is independent of ZFC (Goedel 1938/40, Cohen 1963), and no standard large cardinal axiom decides it (Levy-Solovay 1967).\n- Large cardinals do settle the definable version of the problem (perfect set property for projective sets and sets in L(R)).\n- CH is a Sigma^2_1 statement, the first level at which forcing-invariance under large cardinals fails.\n\nSo \"resolution\" can only mean one of two things, and the camps disagree on which.\n- Universism (Goedel, Woodin, Koellner, Magidor, Steel in part): CH has a determinate truth value, and a resolution is a new axiom with intrinsic or extrinsic justification. The two serious candidates contradict each other:\n  - Forcing axioms: MM++ implies Woodin's (*) (Aspero-Schindler 2021) and gives 2^aleph_0 = aleph_2.\n  - V = Ultimate-L gives CH; its compatibility with all large cardinals rests on the open Ultimate-L Conjecture.\n  - Woodin's earlier Omega-logic case for not-CH is conditional on the open Strong Omega Conjecture, and is offset by Sigma^2_1 absoluteness conditioned on CH and by the Koellner-Woodin non-uniqueness theorem.\n- Multiversism and indefiniteness (Hamkins, Feferman, Shelah in part, Cohen's formalism): there is no further fact. Hamkins holds CH is already settled by our knowledge of how it behaves across models, and that a \"dream solution\" is unattainable. Feferman holds CH is inherently vague; Rathjen's 2016 theorem (T does not prove CH or not-CH) supports this only if one accepts Feferman's criterion.\n- Intermediate views: Steel's generic multiverse (CH is meaningful if the multiverse has a core, which Usuba's theorem supplies from an extendible cardinal), Friedman's Hyperuniverse Program, Maddy's naturalism.\n\nOther foundations do not change the status. CH is independent in topos-theoretic and univalent settings, fragments into inequivalent statements constructively, and is \"determinate but unknown\" under full second-order semantics. CH and its rivals do matter to ordinary mathematics (Whitehead, Kaplansky, Calkin algebra), though CH alone does not decide Whitehead's or Suslin's problem.\n\nRecent sweep (2023 to 2026-11-28): no credible claimed proof, disproof or resolution. The only \"resolution\" claims found are unrefereed self-deposits on Preprints.org, Zenodo and Cambridge Open Engage. The significant work by recognised set theorists is:\n- Exacting and ultraexacting cardinals (Aguilera-Bagaria-Luecke 2024; with Goldberg 2025), a conditional threat to the HOD and Ultimate-L conjectures.\n- Blue-Goldberg (2026) on cover exacting cardinals.\n- Aspero-Schindler's ICM 2026 lecture, and the Venturi-Viale model-companionship argument for 2^aleph_0 = aleph_2.\n- An October 2026 preprint on GCH above a strongly compact cardinal, which I could not inspect.\n\nVerification limits: page fetching failed because arxiv.org and plato.stanford.edu are outside this session's allowed network domains (they would have to be allowed in the session's network settings). All checks therefore rest on search-result summaries plus my own knowledge. The shared web-search budget ran out after about 45 queries, before three planned checks (HoTT formulation, Goedel quotation, authorship of arXiv:2611.20299). Claims resting on memory are marked medium or low.",
+ "claims": [
+  {
+   "id": "PHI-1",
+   "statement": "CH (2^aleph_0 = aleph_1) can be neither proved nor refuted in ZFC, assuming ZFC is consistent. Goedel showed Con(ZF) implies Con(ZFC + GCH) via the constructible universe L; Cohen showed Con(ZF) implies Con(ZFC + not-CH) by forcing. By the Levy-Solovay theorem, measurable cardinals (and, by the same argument, the other standard large cardinals) are preserved by forcing of size below the cardinal, while CH can be forced true or forced false by such small forcing. Hence no large cardinal axiom of the usual kind decides CH. 'Resolving CH' therefore cannot mean a ZFC proof or a derivation from large cardinals alone; it can only mean justifying a new axiom, or arguing that the question has no determinate answer.",
+   "attribution": "Goedel; Cohen; Levy and Solovay",
+   "confidence": "high",
+   "source": "Goedel, PNAS 24 (1938) 556-557 and Annals of Math. Studies 3 (1940); Cohen, PNAS 50 (1963) 1143-1148 and 51 (1964) 105-110; Levy and Solovay, Israel J. Math. 5 (1967) 234-248; Jech, Set Theory (3rd ed.), chapters 13-15 and 21. From my own knowledge; consistent with search summaries of the SEP entry.",
+   "year": "1938-1967"
+  },
+  {
+   "id": "PHI-2",
+   "statement": "Large cardinals do settle the definable version of the continuum problem. If there are infinitely many Woodin cardinals then Projective Determinacy holds (Martin-Steel); with a measurable cardinal above them AD holds in L(R) (Woodin). Under these hypotheses every projective set of reals, indeed every set of reals in L(R), is countable or contains a perfect subset, so there is no definable counterexample to CH at those levels. With a proper class of Woodin cardinals the theory of L(R) cannot be changed by set forcing. CH itself is a Sigma^2_1 statement of third-order arithmetic, the first level at which this forcing-invariance fails. Koellner's SEP entries present definable determinacy as the paradigm of a successful, extrinsically justified new axiom against which programs for CH are measured.",
+   "attribution": "Martin and Steel; Woodin; exposition by Koellner",
+   "confidence": "high",
+   "source": "Martin and Steel, 'A proof of projective determinacy', J. Amer. Math. Soc. 2 (1989) 71-125; Koellner, SEP 'Large Cardinals and Determinacy' and 'The Continuum Hypothesis' section 2 (both 2013; https://plato.stanford.edu/entries/continuum-hypothesis/ , not fetched); Kanamori, The Higher Infinite, chapter 6. From my own knowledge.",
+   "year": "1989; 2013"
+  },
+  {
+   "id": "PHI-3",
+   "statement": "Goedel held that CH has a determinate truth value. In 'What is Cantor's continuum problem?' he argued that the concepts and axioms of set theory describe a well-determined reality in which Cantor's conjecture must be either true or false, so its undecidability from the accepted axioms shows only that those axioms are incomplete. He proposed seeking new axioms, including large cardinal axioms and axioms justified by their 'success' (fruitful, verifiable consequences), and conjectured that CH is false. This is the origin of 'Goedel's program' and of the intrinsic/extrinsic distinction in axiom justification.",
+   "attribution": "Kurt Goedel",
+   "confidence": "high",
+   "source": "Goedel, Amer. Math. Monthly 54 (1947) 515-525; revised and expanded in Benacerraf and Putnam (eds.), Philosophy of Mathematics (1964); Collected Works vol. II. From my own knowledge; the planned search to check exact wording was not run (budget exhausted).",
+   "year": "1947; 1964"
+  },
+  {
+   "id": "PHI-4",
+   "statement": "Cohen did not regard CH as true. At the end of Set Theory and the Continuum Hypothesis (1966) he wrote that 'a point of view which the author feels may eventually come to be accepted is that CH is obviously false', on the grounds that aleph_1 arises from a limited generating process whereas the continuum is given by the power set axiom and cannot be approached by any piecemeal process of construction. In his essay 'Comments on the foundations of set theory' (published 1971) he nonetheless sided with formalism over realism about sets, so he did not present this as a claim about a determinate platonic fact.",
+   "attribution": "Paul J. Cohen",
+   "confidence": "medium",
+   "source": "Cohen, Set Theory and the Continuum Hypothesis (Benjamin, 1966), p. 151 (the 'obviously false' passage was confirmed by search summary; wording otherwise from memory); Cohen, Proc. Sympos. Pure Math. XIII Part I (AMS, 1971) 9-15 (characterisation from memory); Kanamori, 'Cohen and set theory', Bull. Symbolic Logic 14 (2008) 351-378.",
+   "year": "1966; 1971"
+  },
+  {
+   "id": "PHI-5",
+   "statement": "Hamkins's multiverse view holds that there are many distinct concepts of set, each instantiated in its own set-theoretic universe, in contrast to the universe view of one absolute background universe in which every set-theoretic question has a definite answer. On this view CH is already a settled question: the answer consists of the detailed knowledge of how CH holds and fails across the multiverse (both CH and not-CH are forceable over any model, so CH acts like a switch). As a result, he argues, CH can no longer be settled in the manner formerly hoped for, by a new natural axiom that decides it. This is a philosophical thesis, not a theorem.",
+   "attribution": "Joel David Hamkins",
+   "confidence": "high",
+   "source": "Hamkins, 'The set-theoretic multiverse', Review of Symbolic Logic 5(3) (2012) 416-449; arXiv:1108.4223 (https://arxiv.org/abs/1108.4223 ; abstract and citation confirmed by search summary, page not fetched).",
+   "year": "2012"
+  },
+  {
+   "id": "PHI-6",
+   "statement": "Hamkins's 'dream solution' argument: a dream solution to CH would consist of (1) a new set-theoretic principle accepted as obviously true and (2) a proof that it decides CH. He argues this template is unattainable: because set theorists have extensive experience of universes where CH holds and where it fails, success at step 2 would undermine step 1, since a principle that excludes one family of well-understood universes would not be accepted as obviously true. In a 2024 follow-up he gives a thought experiment in which CH could have been accepted as fundamental: under ZFC + CH there is, up to isomorphism, a unique smallest countably saturated real-closed field, so the hyperreals are categorical. He uses this to argue that judgements of axiom naturalness are historically contingent.",
+   "attribution": "Joel David Hamkins",
+   "confidence": "high",
+   "source": "Hamkins, 'Is the dream solution of the continuum hypothesis attainable?', Notre Dame J. Formal Logic 56(1) (2015) 135-145, DOI 10.1215/00294527-2835047, arXiv:1203.4026; Hamkins, 'How the continuum hypothesis could have been a fundamental axiom', Journal for the Philosophy of Mathematics (2024), DOI 10.36253/jpm-2936, arXiv:2407.02463. Both confirmed by search summaries.",
+   "year": "2015; 2024"
+  },
+  {
+   "id": "PHI-7",
+   "statement": "Feferman argued that CH is not a definite mathematical problem, because the concept of an arbitrary subset of the continuum is inherently vague. He proposed a formal test: a statement is definite relative to a semi-constructive set theory if that theory proves the corresponding instance of excluded middle. He conjectured that CH fails the test for a specific theory T. Rathjen proved the conjecture: T does not prove (CH or not-CH), where T extends SCS = IKP + Delta_0-LEM + Markov's principle + bounded omniscience + AC_Set (by my recollection, T adds the axiom that the power set of omega exists). The proof uses realizability over relativised constructible hierarchies together with forcing. This is a theorem about T; it shows CH is indefinite only for someone who accepts Feferman's criterion.",
+   "attribution": "Solomon Feferman (thesis and conjecture); Michael Rathjen (theorem)",
+   "confidence": "medium",
+   "source": "Feferman, 'Is the Continuum Hypothesis a definite mathematical problem?', draft for the Exploring the Frontiers of Incompleteness (EFI) project, Harvard 2011-2012; later preprint 'The Continuum Hypothesis is neither a definite mathematical problem nor a definite logical problem'. Rathjen, 'Indefiniteness in semi-intuitionistic set theories: on a conjecture of Feferman', J. Symbolic Logic 81(2) (2016) 742-754, DOI 10.1017/jsl.2015.55, arXiv:1405.4481. Theorem and citation confirmed by search summary; the exact definition of T is from memory, hence medium.",
+   "year": "2011; 2016"
+  },
+  {
+   "id": "PHI-8",
+   "statement": "Koellner replied to Feferman, first in an EFI commentary and then at length in 'Feferman on Set Theory: Infinity up on Trial'. He isolates several distinct arguments Feferman gives for the indefiniteness of CH and argues that none succeeds; in particular, that the considerations urged against CH (unclarity of 'arbitrary subset', independence) do not cleanly separate CH from lower-type statements Feferman accepts as definite, and that the proof-theoretic criterion relocates the philosophical question to the choice of background theory. Rathjen (2019) also reports related technical results of Koellner and Woodin on Feferman's framework.",
+   "attribution": "Peter Koellner",
+   "confidence": "medium",
+   "source": "Koellner, 'Feferman on Set Theory: Infinity up on Trial', in Jaeger and Sieg (eds.), Feferman on Foundations (Springer, Outstanding Contributions to Logic 13, 2017), pp. 491-523 (chapter and pages confirmed by search summary); Koellner, 'Feferman on the indefiniteness of CH', EFI commentary (title and content from memory); Rathjen, Indagationes Mathematicae 30(3) (2019) 500-525. The summary of Koellner's arguments is from memory.",
+   "year": "2011-2019"
+  },
+  {
+   "id": "PHI-9",
+   "statement": "Woodin's Omega-logic case for not-CH, as presented in Koellner's SEP article, is a conditional theorem. Assume ZFC, a proper class of Woodin cardinals, and the Strong Omega Conjecture. Then (1) there is an axiom A such that ZFC + A is Omega-satisfiable and Omega-complete for the structure H(omega_2), and (2) any such A Omega-implies that H(omega_2) satisfies not-CH. Woodin's axiom (*) is the canonical such A and gives 2^aleph_0 = aleph_2. The conclusion depends on the Strong Omega Conjecture, which is open, and on taking Omega-completeness for H(omega_2) as the criterion; it is not a proof of not-CH.",
+   "attribution": "W. Hugh Woodin; exposition by Peter Koellner",
+   "confidence": "high",
+   "source": "Woodin, 'The Continuum Hypothesis, Parts I and II', Notices AMS 48 (2001) 567-576 and 681-690; Woodin, The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal (de Gruyter, 1999; 2nd ed. 2010); Koellner, SEP 'The Continuum Hypothesis' section 3 (2013). Theorem statement from memory of the SEP text; search summaries confirm the SEP section presents the Omega-logic case for not-CH.",
+   "year": "1999-2001; 2013"
+  },
+  {
+   "id": "PHI-10",
+   "statement": "There is a parallel case for CH that undercuts the uniqueness of the not-CH case. Woodin (1985): if there is a proper class of measurable Woodin cardinals, any two set-generic extensions satisfying CH agree on all Sigma^2_1 statements; in Omega-logic terms, ZFC + CH is Omega-complete for Sigma^2_1. Koellner and Woodin (2009) showed CH is the unique Sigma^2_1 statement with this property up to Omega-equivalence over ZFC. They also showed that uniqueness fails higher up: if there is a recursively enumerable axiom A such that, relative to large cardinals, ZFC + A is Omega-complete for third-order arithmetic (or for a larger specifiable V_lambda) and Omega-implies CH, then there is another such theory that Omega-implies not-CH.",
+   "attribution": "W. Hugh Woodin; Peter Koellner and W. Hugh Woodin",
+   "confidence": "high",
+   "source": "Koellner and Woodin, 'Incompatible Omega-complete theories', J. Symbolic Logic 74(4) (2009) 1155-1170, DOI 10.2178/jsl/1254748685 (abstract confirmed by search summary); Koellner, SEP 'The Continuum Hypothesis' section 5.",
+   "year": "1985; 2009"
+  },
+  {
+   "id": "PHI-11",
+   "statement": "Woodin's argument against the generic-multiverse conception of truth. The generic multiverse is the smallest collection of universes containing V and closed under set-generic extensions and grounds; on the associated conception a sentence is true iff it holds in every member, so CH has no truth value. Woodin shows that, given a proper class of Woodin cardinals, a Pi_2 sentence is a generic-multiverse truth iff it is Omega-valid. If the Omega Conjecture also holds, the set of Pi_2 multiverse truths is reducible to (indeed definable in) the multiverse theory of H(delta_0^+), with delta_0 the least Woodin cardinal; under the stronger conjecture this improves to H(c^+). He concludes that this conception collapses truth about the whole universe into truth about a small fragment, a form of formalism, and so is untenable. The argument is conditional on the Omega Conjecture, which is open.",
+   "attribution": "W. Hugh Woodin",
+   "confidence": "medium",
+   "source": "Woodin, 'The Continuum Hypothesis, the generic-multiverse of sets, and the Omega Conjecture', in Kennedy and Kossak (eds.), Set Theory, Arithmetic, and Foundations of Mathematics: Theorems, Philosophies, Lecture Notes in Logic 36 (Cambridge University Press, 2011), pp. 13-42 (page range from memory; Cambridge lists online publication 7 October 2011); Koellner, SEP 'The Continuum Hypothesis' section 4. Technical details recalled from the SEP presentation, not re-verified.",
+   "year": "2011"
+  },
+  {
+   "id": "PHI-12",
+   "statement": "Steel's 'Goedel's program' proposes a multiverse language MV with sets and worlds. Its axioms say each world is a model of ZFC with large cardinals, and that the worlds are closed under generic extensions and grounds and satisfy amalgamation. Steel asks which sentences of ordinary set theory remain meaningful when translated into MV. On his account CH is meaningful if the multiverse has a core, a definable world contained in every world, since CH can then be read as a statement about the core; otherwise CH may be a defective question. Usuba later proved that if there is an extendible cardinal the mantle (the intersection of all grounds) is itself the smallest ground, so a core exists; but no large cardinal hypothesis determines whether CH holds in it. Maddy and Meadows (2020) give a detailed reconstruction and critique.",
+   "attribution": "John R. Steel; Toshimichi Usuba; Penelope Maddy and Toby Meadows",
+   "confidence": "medium",
+   "source": "Steel, 'Goedel's program', in Kennedy (ed.), Interpreting Goedel: Critical Essays (Cambridge University Press, 2014), pp. 153-179 (pages from memory); Usuba, 'The downward directed grounds hypothesis and very large cardinals', J. Math. Logic 17 (2017), and 'Extendible cardinals and the mantle', Arch. Math. Logic 58 (2019) 71-75, arXiv:1803.03944 (confirmed by search summary); Maddy and Meadows, 'A reconstruction of Steel's multiverse project', Bull. Symbolic Logic 26 (2020) 118-169, DOI 10.1017/bsl.2020.5.",
+   "year": "2014; 2019; 2020"
+  },
+  {
+   "id": "PHI-13",
+   "statement": "Maddy's position is methodological rather than metaphysical. 'Believing the Axioms' (1988) catalogues the intrinsic and extrinsic arguments actually used for axioms and for and against CH. Naturalism in Mathematics (1997) argues from the maxims MAXIMIZE and UNIFY, for example against V = L. Defending the Axioms (2011) argues that whether CH has a determinate answer is to be decided by set-theoretic practice itself, namely whether there are mathematically compelling reasons to adopt an axiom settling it, and not by a prior metaphysics of sets; she holds that 'Thin Realism' and 'Arealism' are equally faithful descriptions of that practice.",
+   "attribution": "Penelope Maddy",
+   "confidence": "high",
+   "source": "Maddy, 'Believing the Axioms I, II', J. Symbolic Logic 53 (1988) 481-511 and 736-764; Naturalism in Mathematics (Oxford University Press, 1997); Defending the Axioms (Oxford University Press, 2011). From my own knowledge.",
+   "year": "1988; 1997; 2011"
+  },
+  {
+   "id": "PHI-14",
+   "statement": "Magidor, in 'Some set theories are more equal', rejects Hamkins-style pluralism. He argues that independence does not make all set theories equal, and that set theorists can and should single out one or a few canonical theories by their fruitfulness and their power to decide natural questions. He presents strong forcing axioms as a leading candidate; Martin's Maximum implies 2^aleph_0 = aleph_2 (Foreman-Magidor-Shelah). The paper is an unpublished EFI draft, not a refereed article.",
+   "attribution": "Menachem Magidor",
+   "confidence": "medium",
+   "source": "Magidor, 'Some set theories are more equal', preliminary draft for the EFI project, Harvard 2012 (https://logic.harvard.edu/files/2022/07/EFI_Magidor.pdf ; search summary confirms the anti-pluralist framing but not his specific preference for forcing axioms, which is from memory); Foreman, Magidor and Shelah, 'Martin's maximum, saturated ideals, and non-regular ultrafilters, Part I', Annals of Math. 127 (1988) 1-47.",
+   "year": "2012"
+  },
+  {
+   "id": "PHI-15",
+   "statement": "Shelah, in 'Logical Dreams', rejects the view that the interesting independent problems will be decided by discovering the right additional axiom: 'My mental picture is that we have many possible set theories, all conforming to ZFC.' His response to the independence of CH is to reformulate cardinal arithmetic so that ZFC gives answers. Examples are the pcf bound (if aleph_omega is a strong limit cardinal then 2^(aleph_omega) < aleph_(omega_4)) and his 'revised GCH' theorem, provable in ZFC, that for every lambda >= beth_omega, lambda^[kappa] = lambda for all sufficiently large regular kappa < beth_omega.",
+   "attribution": "Saharon Shelah",
+   "confidence": "medium",
+   "source": "Shelah, 'Logical dreams', Bull. Amer. Math. Soc. 40 (2003) 203-228, arXiv:math/0211398 (citation confirmed by search summary; quotation from memory); Shelah, Cardinal Arithmetic (Oxford University Press, 1994); Shelah, 'The generalized continuum hypothesis revisited', Israel J. Math. 116 (2000) 285-321.",
+   "year": "1994-2003"
+  },
+  {
+   "id": "PHI-16",
+   "statement": "Friedman's Hyperuniverse Program takes the collection of all countable transitive models of ZFC as its arena and seeks 'preferred' universes selected by maximality criteria; first-order statements true in all preferred universes are candidates for new truths about V. One criterion, the Inner Model Hypothesis (IMH), implies there are no inaccessible cardinals in V and is consistent relative to large cardinals (Friedman-Welch-Woodin). The Strong IMH implies that CH is false, and more strongly that the value of the continuum is not absolutely definable; but the consistency of the Strong IMH is open, so this is not a resolution.",
+   "attribution": "Sy-David Friedman; Tatiana Arrigoni; Friedman, Welch and Woodin",
+   "confidence": "medium",
+   "source": "Friedman, 'Internal consistency and the inner model hypothesis', Bull. Symbolic Logic 12 (2006) 591-600; Friedman, Welch and Woodin, 'On the consistency strength of the inner model hypothesis', J. Symbolic Logic 73 (2008) 391-400, arXiv:0711.0680; Arrigoni and Friedman, 'The hyperuniverse program', Bull. Symbolic Logic 19(1) (2013) 77-96. Search summary of Friedman's slides confirms 'Assume the SIMH. Then CH is false' and that the IMH refutes inaccessibles.",
+   "year": "2006-2013"
+  },
+  {
+   "id": "PHI-17",
+   "statement": "The two leading universist candidates for a new axiom give contradictory answers, and neither is a theorem of ZFC or of large cardinals. (a) Forcing axioms: Martin's Maximum^{++} is consistent relative to a supercompact cardinal and implies 2^aleph_0 = aleph_2; Aspero and Schindler proved that MM^{++} implies Woodin's axiom (*), unifying the two main routes to that value. (b) V = Ultimate-L (Woodin) implies CH; whether it is compatible with all large cardinals depends on the Ultimate-L Conjecture, which is open. Under universism a resolution would be a justified choice between such axioms. Under Hamkins's multiversism both merely describe regions of the multiverse, and the classification of possibilities is the resolution. Woodin himself moved from favouring not-CH (around 2000) to favouring CH via Ultimate-L (around 2010), as reported by Quanta in 2021.",
+   "attribution": "Foreman, Magidor and Shelah; Aspero and Schindler; Woodin; framing after Koellner and Hamkins",
+   "confidence": "high",
+   "source": "Aspero and Schindler, 'Martin's Maximum^{++} implies Woodin's axiom (*)', Annals of Math. 193(3) (2021) 793-835, DOI 10.4007/annals.2021.193.3.3, arXiv:1906.10213 (confirmed by search summary); Woodin, 'In search of Ultimate-L: the 19th Midrasha Mathematicae lectures', Bull. Symbolic Logic 23 (2017) 1-109; Wolchover, 'How Many Numbers Exist? Infinity Proof Moves Math Closer to an Answer', Quanta Magazine, 15 July 2021 (Woodin's change of view confirmed by search summary).",
+   "year": "1988; 2017; 2021"
+  },
+  {
+   "id": "PHI-18",
+   "statement": "Under full second-order semantics CH is determinate but not thereby known. By Zermelo's quasi-categoricity theorem the full models of second-order ZFC are exactly the V_kappa for kappa inaccessible; CH is decided inside V_(omega+2), so all such models agree on it. Hence either CH or not-CH is a second-order semantic consequence of second-order ZFC (Kreisel), without telling us which. Critics (Feferman, Hamkins and others) reply that this presupposes a determinate power set operation in the metatheory, which is the point at issue. Maddy and Vaananen (2023) conclude that categoricity arguments, including internal-categoricity versions, have served internal mathematical purposes better than they settle questions like the determinacy of CH. First-order class theories give nothing new: NBG is finitely axiomatised and conservative over ZFC for statements about sets, so CH is independent of it in the same way.",
+   "attribution": "Zermelo; Kreisel; Maddy and Vaananen",
+   "confidence": "high",
+   "source": "Zermelo, 'Ueber Grenzzahlen und Mengenbereiche', Fund. Math. 16 (1930) 29-47; Kreisel, 'Informal rigour and completeness proofs', in Lakatos (ed.), Problems in the Philosophy of Mathematics (North-Holland, 1967) 138-171; Vaananen and Wang, Notre Dame J. Formal Logic 56 (2015) 121-134; Button and Walsh, Philosophy and Model Theory (Oxford University Press, 2018); Maddy and Vaananen, Philosophical Uses of Categoricity Arguments (Cambridge Elements, December 2023), arXiv:2204.13754 (confirmed by search summary).",
+   "year": "1930; 1967; 2023"
+  },
+  {
+   "id": "PHI-19",
+   "statement": "Structural and univalent foundations do not change the status of CH. In topos theory, Tierney recast Cohen's forcing as sheaf theory: the 'Cohen topos' of double-negation sheaves on the Cohen poset is a Boolean topos satisfying the axiom of choice in which CH fails, giving independence over the categorical counterpart of set theory. In homotopy type theory the 0-truncated types (h-sets) form, given excluded middle and choice, a model of Lawvere's ETCS, so CH for h-sets is the same undecided question; independence follows relative to ZFC with inaccessibles via the simplicial-set model. The independence of CH from ZFC has been machine-checked in Lean 3 (Han and van Doorn) and in Isabelle/ZF, and Sierpinski's theorem that GCH implies AC has been formalised in Coq's type theory and adapted to HoTT (Kirst and Rech).",
+   "attribution": "Tierney (with Lawvere); Mac Lane and Moerdijk; Univalent Foundations Program; Han and van Doorn; Kirst and Rech",
+   "confidence": "medium",
+   "source": "Tierney, 'Sheaf theory and the continuum hypothesis', in Lawvere (ed.), Toposes, Algebraic Geometry and Logic, Lecture Notes in Math. 274 (Springer, 1972) 13-42 (pages from memory); Mac Lane and Moerdijk, Sheaves in Geometry and Logic (Springer, 1992), chapter VI; Homotopy Type Theory book (2013), chapter 10; Han and van Doorn, 'A formal proof of the independence of the continuum hypothesis', CPP 2020, arXiv:2102.02901; Kirst and Rech, 'The generalised continuum hypothesis implies the axiom of choice in Coq', CPP 2021 (both formalisations confirmed by search summary). The HoTT independence argument is my own reasoning; the planned search on it was not run.",
+   "year": "1972; 1992; 2013; 2020-2021"
+  },
+  {
+   "id": "PHI-20",
+   "statement": "In constructive and intuitionistic set theories the continuum problem fragments. Classically equivalent formulations of CH (2^aleph_0 = aleph_1; no cardinality strictly between N and R; every subset of R is countable or equinumerous with R) are not intuitionistically equivalent, and comparability of cardinals fails. It is consistent with IZF, for example in realizability models satisfying Church's Thesis, that N^N and the real numbers are subcountable (the surjective image of a subset of N), although the diagonal argument still shows they are not countable. Rathjen's theorem that Feferman's semi-intuitionistic theory T does not prove (CH or not-CH) is the sharpest published indefiniteness result in this setting.",
+   "attribution": "McCarty (realizability for IZF); Rathjen; general constructive set theory literature",
+   "confidence": "medium",
+   "source": "McCarty, Realizability and Recursive Mathematics (D.Phil. thesis, Oxford, 1984); Aczel and Rathjen, notes on constructive set theory; Rathjen, J. Symbolic Logic 81 (2016) 742-754. Largely from my own knowledge; the search run on this topic returned material on IZF/CZF separations but nothing specifically confirming the subcountability statement.",
+   "year": "1984; 2016"
+  },
+  {
+   "id": "PHI-21",
+   "statement": "CH by itself does not settle two classical problems of ordinary mathematics. Whitehead's problem: Shelah (1974) showed that V = L implies every Whitehead group of cardinality aleph_1 is free, while Martin's Axiom plus not-CH implies there is a non-free Whitehead group of cardinality aleph_1; he later showed it is consistent with CH (indeed GCH) that a non-free Whitehead group of cardinality aleph_1 exists. So the problem is independent of ZFC + CH. Suslin's Hypothesis: it fails under V = L (Jensen, via diamond), holds under Martin's Axiom plus not-CH (Solovay-Tennenbaum), and is also consistent with GCH (Jensen), so it too is independent of CH.",
+   "attribution": "Saharon Shelah; Jensen; Solovay and Tennenbaum",
+   "confidence": "high",
+   "source": "Shelah, 'Infinite abelian groups, Whitehead problem and some constructions', Israel J. Math. 18 (1974) 243-256; Shelah, 'Whitehead groups may be not free, even assuming CH, I', Israel J. Math. 28 (1977) 193-203, and part II (1980) (confirmed by search summary); Solovay and Tennenbaum, Annals of Math. 94 (1971) 201-245; Devlin and Johnsbraten, The Souslin Problem, Lecture Notes in Math. 405 (1974).",
+   "year": "1971-1980"
+  },
+  {
+   "id": "PHI-22",
+   "statement": "In analysis and operator algebras CH and its rivals give opposite answers to natural questions. Kaplansky's problem: CH implies that for every infinite compact Hausdorff X there is a discontinuous homomorphism from C(X) into a Banach algebra (Dales; Esterle, independently), while it is consistent with ZFC that every such homomorphism is continuous (Solovay, Woodin). Not-CH does not by itself give continuity: Woodin obtained discontinuous homomorphisms with 2^aleph_0 = aleph_2, and Dumas (2024) with 2^aleph_0 > aleph_2. Calkin algebra: CH implies it has outer automorphisms (Phillips-Weaver), whereas Todorcevic's Open Coloring Axiom, a consequence of the Proper Forcing Axiom, implies all its automorphisms are inner (Farah). The typical pattern is that CH yields non-rigid objects by transfinite construction of length omega_1 while forcing axioms yield rigidity.",
+   "attribution": "Dales; Esterle; Solovay; Woodin; Phillips and Weaver; Farah; Dumas",
+   "confidence": "high",
+   "source": "Dales, Amer. J. Math. 101 (1979) 647-734; Esterle, Proc. London Math. Soc. 36 (1978) 59-85; Dales and Woodin, An Introduction to Independence for Analysts (Cambridge University Press, 1987); Phillips and Weaver, 'The Calkin algebra has outer automorphisms', Duke Math. J. 139(1) (2007) 185-202; Farah, 'All automorphisms of the Calkin algebra are inner', Annals of Math. 173 (2011) 619-661, arXiv:0705.3085; Dumas, 'Discontinuous homomorphisms of C(X) with 2^aleph_0 > aleph_2', J. Symbolic Logic (2024). Results confirmed by search summaries; the Annals volume and pages for Farah are from memory.",
+   "year": "1978-2024"
+  },
+  {
+   "id": "PHI-23",
+   "statement": "Sweep result: as of 2026-11-28 I found no credible claimed proof, disproof or resolution of CH from 2023 onward, and none accepted by recognised set theorists. The claimed 'resolutions' that surfaced are all unrefereed self-deposits outside the set-theory literature: a Preprints.org manuscript (202508.1304, August 2025) claiming to prove the Omega Conjecture and establish V = Ultimate-L together with quantum-gravity claims; a Preprints.org manuscript (202504.0726, April 2025) proposing a new axiom; a Cambridge Open Engage post (October 2025) titled 'A Constructive Challenge to the Continuum Hypothesis via Fractional and Irrational Set Union'; and Zenodo deposits from February and May 2026. I classify these as fringe on the basis of venue, search-level content summaries and absence of uptake; I did not read the manuscripts. Searches covered claimed proofs and resolutions for 2025-2026, set-theory news for 2026, Quanta coverage for 2024-2026, the Ultimate-L and HOD conjectures, MM++/(*), and set-theory blogs; arXiv listings could not be browsed directly.",
+   "attribution": "This review (search sweep)",
+   "confidence": "medium",
+   "source": "Search-result summaries only: https://www.preprints.org/manuscript/202508.1304 ; https://www.preprints.org/manuscript/202504.0726 ; https://www.cambridge.org/engage/coe/article-details/68eafda8bc2ac3a0e0884151 ; https://zenodo.org/records/18485224 ; https://zenodo.org/records/20282174 . Medium because coverage was limited (about 45 queries, no page fetches) and absence of evidence in a search is not proof of absence.",
+   "year": "2023-2026"
+  },
+  {
+   "id": "PHI-24",
+   "statement": "The main recent technical development bearing on the CH-via-Ultimate-L program concerns exacting cardinals. Aguilera, Bagaria and Luecke (arXiv November 2024) introduced exacting and ultraexacting cardinals and proved: an exacting cardinal implies V is not HOD; ultraexacting cardinals are consistent with ZFC relative to an I0 embedding; and if ZFC plus an exacting cardinal above an extendible cardinal is consistent, then Woodin's HOD Conjecture and Ultimate-L Conjecture are false. They derive that consistency from the consistency of ZF with certain choiceless large cardinals. A 2025 sequel with Goldberg shows ultraexacting cardinals are equiconsistent with I0 and exacting cardinals lie strictly between I3 and I2 in consistency strength. In 2026 Blue and Goldberg showed that a relativised variant, cover exacting cardinals, is consistent relative to I2 but cannot exist above an extendible cardinal. These are preprints and talks by recognised set theorists; none refutes or proves either conjecture, and both remain open.",
+   "attribution": "Aguilera, Bagaria and Luecke; Aguilera, Bagaria, Goldberg and Luecke; Blue and Goldberg",
+   "confidence": "medium",
+   "source": "Aguilera, Bagaria and Luecke, 'Large cardinals, structural reflection, and the HOD Conjecture', arXiv:2411.11568 (v4 September 2025; abstract confirmed by search summary; journal status not confirmed); Aguilera, Bagaria, Goldberg and Luecke, 'Large cardinals beyond HOD', arXiv:2509.10254 (September 2025); Goldberg, slides 'Consistency beyond the Kunen inconsistency' (joint with Blue, 16 June 2026), https://math.berkeley.edu/~goldberg/Slides/CoverExact.pdf ; 'On cover exacting cardinals', arXiv:2611.20299 (November 2026; author not confirmed); Quanta Magazine, 'Is Mathematics Mostly Chaos or Mostly Order?', 20 June 2025. All from search summaries; the 2026 items are the least verified.",
+   "year": "2024-2026"
+  },
+  {
+   "id": "PHI-25",
+   "statement": "Other notable 2023-2026 items, none of which resolves CH. (a) Aspero and Schindler's ICM 2026 invited-lecture paper 'Forcing axioms and the continuum problem: Hilbert's first problem revisited' is a published survey advocating the MM++/(*) picture in which 2^aleph_0 = aleph_2. (b) Venturi and Viale (Review of Symbolic Logic, 2024) argue from model-companionship that 2^aleph_0 = aleph_2 is the unique solution of the continuum problem that can belong to a model companion of set theory; Viale's Bourbaki seminar (2023) surveys the Aspero-Schindler theorem. (c) Mueller and Sargsyan's 'Goedel's Program in Set Theory' (Monatshefte fuer Mathematik, 2025) surveys the competing V = Ultimate-L and Sealing scenarios. (d) A preprint by Zhixing You (arXiv:2610.07537, October 2026) claims that if kappa is strongly compact and GCH holds below kappa then GCH holds everywhere, answering a question of Woodin; it is unrefereed, I could not inspect it, and since CH is among its hypotheses it does not bear on CH itself.",
+   "attribution": "Aspero and Schindler; Venturi and Viale; Mueller and Sargsyan; Zhixing You",
+   "confidence": "medium",
+   "source": "Aspero and Schindler, Proceedings of the ICM 2026, vol. 3, DOI 10.1137/25M180295X (https://ueaeprints.uea.ac.uk/id/eprint/102315); Venturi and Viale, 'What model companionship can say about the continuum problem', Review of Symbolic Logic 17(2) (June 2024), arXiv:2204.13756; Viale, Seminaire Bourbaki expose 1207, arXiv:2305.07784; Mueller and Sargsyan, arXiv:2412.07325, DOI 10.1007/s00605-025-02086-x; You, 'The generalized continuum hypothesis above a strongly compact cardinal', arXiv:2610.07537. All from search summaries; item (d) is low confidence as to correctness.",
+   "year": "2023-2026"
+  }
+ ],
+ "recent_developments": [
+  "Accepted (published survey): Aspero and Schindler, 'Forcing axioms and the continuum problem: Hilbert's first problem revisited', Proceedings of the ICM 2026, vol. 3 (DOI 10.1137/25M180295X). It sets out the case for 2^aleph_0 = aleph_2 via MM++ and (*); it is a position and survey paper, not a proof of not-CH.",
+  "Accepted (refereed): Venturi and Viale, 'What model companionship can say about the continuum problem', Review of Symbolic Logic 17(2), June 2024 (online April 2023). It gives a model-theoretic argument singling out 2^aleph_0 = aleph_2. Viale's related single-author paper 'Absolute model companionship, forcibility, and the continuum problem' (arXiv:2109.02285, last revised December 2022) has no journal publication that I could confirm. Viale's Seminaire Bourbaki expose 1207 (arXiv:2305.07784, 2023) surveys the Aspero-Schindler theorem.",
+  "Preprints by recognised set theorists: Aguilera, Bagaria and Luecke, 'Large cardinals, structural reflection, and the HOD Conjecture' (arXiv:2411.11568, November 2024, v4 September 2025), and Aguilera, Bagaria, Goldberg and Luecke, 'Large cardinals beyond HOD' (arXiv:2509.10254, September 2025). Consistency of an exacting cardinal above an extendible would refute the HOD and Ultimate-L conjectures; that consistency is not established from standard hypotheses. Covered by Quanta Magazine on 20 June 2025. A PNAS brief report titled 'Large infinities and definable sets' (DOI 10.1073/pnas.2528175123) surfaced in search but I could not confirm its authors or content.",
+  "Talk and preprint level (2026): Blue and Goldberg's cover exacting cardinals are consistent relative to I2 but cannot exist above an extendible cardinal (Goldberg slides, 16 June 2026). A follow-up preprint 'On cover exacting cardinals' (arXiv:2611.20299, November 2026, author not confirmed) reportedly extends the non-existence result to cardinals above an omega_1-strongly compact cardinal.",
+  "Preprint, unrefereed and not inspected: Zhixing You, 'The generalized continuum hypothesis above a strongly compact cardinal' (arXiv:2610.07537, October 2026), claiming GCH below a strongly compact cardinal implies GCH everywhere. If correct it answers a question of Woodin about GCH; it does not bear on CH itself.",
+  "Preprint by recognised set theorists: Goldberg, Osinski and Poveda, 'On the optimality of the HOD dichotomy' (arXiv:2411.03558, 2024); author list from memory.",
+  "Accepted (refereed survey): Mueller and Sargsyan, 'Goedel's Program in Set Theory', Monatshefte fuer Mathematik 2025 (arXiv:2412.07325), comparing the V = Ultimate-L and Sealing scenarios.",
+  "Accepted (philosophy): Hamkins, 'How the continuum hypothesis could have been a fundamental axiom', Journal for the Philosophy of Mathematics, 2024 (arXiv:2407.02463); Maddy and Vaananen, Philosophical Uses of Categoricity Arguments, Cambridge Elements, December 2023. A September 2026 preprint 'The Limits of Arithmetical Pluralism: Incompleteness, Large Cardinals, and Graded Non-Pluralism' (arXiv:2609.22797, author not confirmed) discusses Koellner's treatment of pluralism.",
+  "Accepted (refereed): Dumas, 'Discontinuous homomorphisms of C(X) with 2^aleph_0 > aleph_2', Journal of Symbolic Logic, 2024, extending Woodin's result on Kaplansky's problem beyond continuum aleph_2.",
+  "Formal verification: the independence of CH has been machine-checked in Isabelle/ZF (Gunther, Pagano, Sanchez Terraf and Steinberg; Archive of Formal Proofs entry 'Independence_CH'), following the Lean 3 Flypitch proof of 2020. This verifies the Goedel-Cohen result and says nothing new about CH's truth value.",
+  "Fringe or unrefereed claims of resolution, none accepted: Preprints.org 202508.1304 (August 2025) and 202504.0726 (April 2025); a Cambridge Open Engage post (October 2025); Zenodo deposits 18485224 (February 2026) and 20282174 (May 2026). No claimed resolution from a recognised set theorist was found.",
+  "No change in status found for the Ultimate-L Conjecture, the HOD Conjecture or the Omega Conjecture: all remain open as of the sources I could reach."
+ ],
+ "open_problems": [
+  "The Ultimate-L Conjecture (Woodin): provably in ZFC, if delta is an extendible cardinal then there is a weak extender model N for the supercompactness of delta with N contained in HOD and N satisfying V = Ultimate-L. A proof would make V = Ultimate-L (hence CH) compatible with all known large cardinals; it would still not be a proof of CH.",
+  "The HOD Conjecture (Woodin): there is a proper class of regular uncountable cardinals that are not omega-strongly measurable in HOD; equivalently, given an extendible cardinal, the 'V is close to HOD' side of the HOD Dichotomy holds.",
+  "Is ZFC plus an exacting cardinal above an extendible cardinal consistent relative to standard large cardinal hypotheses? If so, the HOD and Ultimate-L conjectures fail (Aguilera-Bagaria-Luecke).",
+  "The Omega Conjecture and the Strong Omega Conjecture. Woodin's Omega-logic case for not-CH and his argument against the generic-multiverse conception of truth are both conditional on them.",
+  "How to adjudicate between MM++/(*) (2^aleph_0 = aleph_2) and V = Ultimate-L (CH): is there a principled extrinsic criterion, or a theorem, that breaks the symmetry shown by the Koellner-Woodin non-uniqueness result?",
+  "Can the forcing-axiom picture be extended beyond H(omega_2), for example to a canonical theory of H(omega_3), and does any natural such extension fix the continuum at aleph_2 or allow larger values?",
+  "Does Todorcevic's Open Coloring Axiom alone imply 2^aleph_0 = aleph_2? I recall this as open (known with an additional Abraham-Rubin-Shelah colouring axiom); not re-verified in this session.",
+  "Is the Strong Inner Model Hypothesis of the Hyperuniverse Program consistent? It implies not-CH.",
+  "Does the core of the generic multiverse (the mantle, which is the smallest ground if an extendible cardinal exists) satisfy CH? No large cardinal hypothesis decides this.",
+  "Philosophical: is the concept of 'arbitrary subset of the reals' determinate enough for CH to have a truth value (Goedel, Koellner) or not (Feferman, Hamkins)? And what standard of intrinsic or extrinsic justification would make a new axiom deciding CH count as a resolution rather than a stipulation?",
+  "Verification status of the October 2026 preprint arXiv:2610.07537 on GCH above a strongly compact cardinal, which I could not inspect."
+ ]
+}

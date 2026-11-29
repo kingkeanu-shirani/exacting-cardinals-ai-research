@@ -1,0 +1,216 @@
+{
+ "summary": "Lens: independence and what ZFC already proves. Bottom line: CH (2^{aleph_0} = aleph_1) cannot be \"resolved\" as a theorem of ZFC in either direction. Goedel (1938-40, inner model L) and Cohen (1963-64, forcing) give finitary proofs that Con(ZF) implies Con(ZFC+GCH) and Con(ZF) implies Con(ZFC+not-CH); so, provided ZF is consistent, ZFC neither proves nor refutes CH. The independence is extremely robust: (a) by Levy-Solovay (1967) every standard large cardinal axiom is preserved by the small forcings that switch CH on and off, so none decides CH; (b) by Shoenfield absoluteness and Platek's elimination result, CH and not-CH add no arithmetical, Sigma^1_2/Pi^1_2 (and, for CH, no Pi^2_1) theorems to ZFC; (c) about the aleph-value of the continuum ZFC proves only 2^{aleph_0} > aleph_0 and cf(2^{aleph_0}) > aleph_0 (Koenig), and Solovay/Easton show these are the only constraints (Easton: for all regular cardinals simultaneously). ZFC does bite at singular cardinals (Silver; Shelah's pcf bound 2^{aleph_omega} < aleph_{omega_4} for strong limit aleph_omega), but that does not touch CH. What IS settled: (1) \"definable CH\" in the perfect-set form holds for closed, Borel and analytic sets in ZF-style mathematics; fails to be provable at the co-analytic level (in L there is an uncountable Pi^1_1 set with no perfect subset); and under large cardinals (infinitely many Woodin cardinals, giving PD; plus a measurable above, giving AD in L(R)) holds for every projective set and every set of reals in L(R), so any counterexample to CH must be highly non-definable. (2) CH is a Sigma^2_1 statement, and Woodin's Sigma^2_1-absoluteness theorem (proper class of measurable Woodin cardinals) says every Sigma^2_1 sentence that can be forced holds in every set-generic extension satisfying CH: CH is, in that precise sense, Sigma^2_1-maximal, but the theorem is conditional on CH and does not decide it. (3) In full second-order logic CH is semantically determined (Zermelo quasi-categoricity; Kreisel), but which way is exactly the original question, restated in the metatheory. (4) Without choice the formulations split: ZF proves GCH implies AC (Sierpinski), while under AD the \"no intermediate cardinality\" form holds and the aleph form fails (aleph_1 and 2^{aleph_0} incomparable). (5) The independence proof has been machine-checked twice: Flypitch (Lean 3, Han and van Doorn, 2019-2020) and Isabelle/ZF (Gunther, Pagano, Sanchez Terraf, Steinberg, 2022). Any genuine \"resolution\" must therefore come from adopting and justifying axioms beyond ZFC + large cardinals (the subject of the other lenses), not from a proof in ZFC. Verification note: page fetches to plato.stanford.edu, arxiv.org and isa-afp.org failed (hosts outside this session's allowed network domains; they would have to be allowed in the session's network settings), so confirmation relied on web-search result snippets (which did confirm the Woodin Theorem 1.1 hypotheses, the Shelah bound, Levy-Solovay, Solovay 1965, Sierpinski 1947, Zermelo/Kreisel, Hausdorff/Alexandroff 1916, Flypitch and the Isabelle AFP entry) plus my own knowledge of Jech, Kanamori and Kunen; items not confirmable are marked medium or flagged in the source field.",
+ "claims": [
+  {
+   "id": "IND-1",
+   "statement": "Cantor's continuum hypothesis, first stated in 1878, asserts that every infinite set of real numbers is either countable or equinumerous with R (the 'no intermediate cardinality' or interpolant form). In ZFC this is equivalent to the aleph form 2^{aleph_0} = aleph_1 (Cantor's later formulation, from 1883: the continuum has the power of the second number class). ZF alone proves that the aleph form implies the interpolant form; the converse needs R to be well-orderable, so the two forms are not equivalent without choice (see IND-22).",
+   "attribution": "Georg Cantor",
+   "source": "G. Cantor, 'Ein Beitrag zur Mannigfaltigkeitslehre', J. reine angew. Math. 84 (1878) 242-258; Cantor, 'Grundlagen einer allgemeinen Mannigfaltigkeitslehre' (1883). Standard accounts: Jech, Set Theory (3rd ed.), ch. 3-5; Kanamori, The Higher Infinite, Introduction.",
+   "year": "1878 (aleph form 1883)",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-2",
+   "statement": "Hilbert placed 'Cantor's problem of the cardinal number of the continuum' first in his list of 23 problems at the Paris International Congress of Mathematicians (lecture of 8 August 1900). The problem has two parts: prove that every infinite set of reals is countable or of the power of the continuum (CH), and decide whether the continuum can be well-ordered. The second part was answered by Zermelo's well-ordering theorem (1904, from the axiom of choice); the first is the statement shown independent of ZFC by Goedel and Cohen.",
+   "attribution": "David Hilbert",
+   "source": "D. Hilbert, 'Mathematische Probleme', Nachr. Koenigl. Ges. Wiss. Goettingen (1900) 253-297; English translation Bull. Amer. Math. Soc. 8 (1902) 437-479.",
+   "year": "1900",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-3",
+   "statement": "Goedel: ZF proves that the constructible universe L is a transitive proper-class inner model of ZF satisfying V=L, and that V=L implies AC and GCH. Hence Con(ZF) implies Con(ZFC + GCH); in particular ZFC cannot refute CH unless ZF is already inconsistent. The implication is a finitary (PRA-provable) transformation of proofs. Announced 1938, sketched 1939, full monograph 1940 (written in a class theory of von Neumann-Bernays type).",
+   "attribution": "Kurt Goedel",
+   "source": "K. Goedel, Proc. Nat. Acad. Sci. USA 24 (1938) 556-557 and 25 (1939) 220-224; 'The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis with the Axioms of Set Theory', Annals of Mathematics Studies 3, Princeton 1940. Jech ch. 13; Kunen ch. VI.",
+   "year": "1938-1940",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-4",
+   "statement": "Cohen: by the method of forcing, Con(ZF) implies Con(ZFC + not-CH), e.g. ZFC + 2^{aleph_0} = aleph_2. Cohen's original presentation adjoins aleph_2^M generic reals to a countable transitive ('standard') model M of ZFC and shows cardinals are preserved (countable chain condition); the countable-transitive-model assumption is eliminable by standard metamathematical means, yielding a finitary relative consistency proof. In the same work Cohen proved Con(ZF) implies Con(ZF + not-AC). Cohen received the Fields Medal in 1966 for this work.",
+   "attribution": "Paul J. Cohen",
+   "source": "P. J. Cohen, 'The independence of the continuum hypothesis' I, II, Proc. Nat. Acad. Sci. USA 50 (1963) 1143-1148 and 51 (1964) 105-110; Cohen, Set Theory and the Continuum Hypothesis (Benjamin, 1966). Kunen ch. VII; Jech ch. 14-15.",
+   "year": "1963-1964",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-5",
+   "statement": "Combining IND-3 and IND-4: if ZF is consistent, then ZFC proves neither CH nor not-CH. The consistency hypothesis cannot be discharged inside ZFC (Goedel's second incompleteness theorem): what is provable in weak arithmetic is the conditional 'Con(ZF) implies CH is independent of ZFC'. Unlike Goedel-sentence independence, both extensions ZFC+CH and ZFC+not-CH are equiconsistent with ZF and with each other, so consistency-strength considerations give no asymmetry between CH and its negation.",
+   "attribution": "Goedel (1938-40) and Cohen (1963-64) jointly; metamathematical framing standard (e.g. Kunen, Set Theory, ch. VII)",
+   "source": "Kunen, Set Theory: An Introduction to Independence Proofs (1980), ch. VI-VII; Jech, Set Theory, ch. 13-14.",
+   "year": "1963-1964",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-6",
+   "statement": "Koenig's theorem: ZFC proves cf(2^kappa) > kappa for every infinite cardinal kappa (a corollary of Koenig's inequality: if kappa_i < lambda_i for all i in I, then the sum of the kappa_i is strictly less than the product of the lambda_i). In particular cf(2^{aleph_0}) > aleph_0, so 2^{aleph_0} is not aleph_omega, aleph_{omega+omega}, aleph_{omega_1+omega}, or any other cardinal of countable cofinality. Together with Cantor's theorem 2^{aleph_0} > aleph_0, this is the only restriction ZFC places on which aleph the continuum is (see IND-7).",
+   "attribution": "Julius Koenig (inequality for countable sequences, 1904/1905); general form Zermelo (1908)",
+   "source": "J. Koenig, 'Zum Kontinuum-Problem', Math. Ann. 60 (1905) 177-180 (from his 1904 Heidelberg ICM lecture); Jech, Set Theory, Thm 5.10 and Cor. 5.12.",
+   "year": "1905",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-7",
+   "statement": "Solovay (extending Cohen): the Koenig restriction is the only one. If M is a (countable transitive) model of ZFC + GCH and kappa is a cardinal of M with cf(kappa) > omega in M, then forcing with finite partial functions from kappa x omega to 2 (adding kappa Cohen reals) yields an extension M[G] with the same cardinals and cofinalities in which 2^{aleph_0} = kappa. Hence each of 2^{aleph_0} = aleph_1, aleph_2, aleph_17, aleph_{omega+1}, aleph_{omega_1}, ... is consistent relative to ZF, and 2^{aleph_0} can even be weakly inaccessible if such cardinals are consistent. This is a consistency statement (each value is consistent with ZFC), not a statement that ZFC implies any value.",
+   "attribution": "Robert M. Solovay (after Cohen)",
+   "source": "R. M. Solovay, '2^{aleph_0} can be anything it ought to be' (abstract), in The Theory of Models (Proc. 1963 Internat. Symposium, Berkeley), North-Holland 1965, p. 435; Kunen ch. VII Thm 5.14 ff.; Jech Thm 15.1 ff.",
+   "year": "1963-1965",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-8",
+   "statement": "Easton's theorem: let M be a model of ZFC + GCH and let F be a class function of M from the regular cardinals to the cardinals such that (i) kappa <= lambda implies F(kappa) <= F(lambda) and (ii) cf(F(kappa)) > kappa. Then there is a cofinality-preserving (class-)generic extension M[G] satisfying ZFC in which 2^kappa = F(kappa) for every regular kappa. So for regular cardinals ZFC proves nothing about the continuum function beyond monotonicity and Koenig's theorem. Easton's forcing says nothing new at singular cardinals: in his models the singular cardinals hypothesis holds.",
+   "attribution": "William B. Easton",
+   "source": "W. B. Easton, 'Powers of regular cardinals', Annals of Mathematical Logic 1 (1970) 139-178 (Princeton PhD thesis 1964); Jech Thm 15.18.",
+   "year": "1964 (thesis) / 1970",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-9",
+   "statement": "In contrast with Easton, ZFC proves non-trivial bounds at singular cardinals. Shelah (pcf theory): if aleph_omega is a strong limit cardinal (equivalently 2^{aleph_n} < aleph_omega for all n), then 2^{aleph_omega} < aleph_{omega_4}; he also proved 2^{aleph_omega} < aleph_{(2^{aleph_0})^+} under the same hypothesis. Without the strong-limit hypothesis the ZFC theorem is aleph_omega^{aleph_0} < max{ aleph_{omega_4}, (2^{aleph_0})^+ }. The subscript is the ordinal omega_4 (the bound is the omega_4-th aleph). None of this constrains 2^{aleph_0} itself.",
+   "attribution": "Saharon Shelah",
+   "source": "S. Shelah, Cardinal Arithmetic, Oxford Logic Guides 29 (Oxford UP, 1994); restated in Jech-Shelah 'Possible pcf algebras' (J. Symbolic Logic 1996, arXiv math/9412208) and Abraham-Magidor, 'Cardinal arithmetic', Handbook of Set Theory (2010). Statement confirmed via search snippets of these sources.",
+   "year": "1980s; book 1994",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-10",
+   "statement": "Further ZFC constraints and their limits at singulars. Silver (1974): if kappa is a singular cardinal of uncountable cofinality and 2^lambda = lambda^+ for all (stationarily many) lambda < kappa, then 2^kappa = kappa^+; so GCH cannot first fail at such a kappa. For countable cofinality this fails relative to large cardinals: Magidor (1977) showed it is consistent, from very large cardinals (his proof used a supercompact below a huge cardinal), that 2^{aleph_n} = aleph_{n+1} for all n while 2^{aleph_omega} = aleph_{omega+2}. Large cardinals are necessary: by Jensen's covering lemma a failure of the singular cardinals hypothesis implies 0^# exists, and by Gitik the exact consistency strength of not-SCH is a measurable kappa of Mitchell order kappa^{++}.",
+   "attribution": "Jack Silver; Menachem Magidor; Ronald Jensen (covering); Moti Gitik (exact strength)",
+   "source": "J. Silver, 'On the singular cardinals problem', Proc. ICM Vancouver 1974, vol. 1, 265-268; M. Magidor, 'On the singular cardinals problem II', Annals of Math. 106 (1977) 517-547; Devlin-Jensen (1975); M. Gitik, Annals of Pure and Applied Logic 43 (1989) and 51 (1991). Jech ch. 8, 24, 36. Not re-verified online; exact large-cardinal hypotheses of Magidor's proof from memory.",
+   "year": "1974-1991",
+   "confidence": "medium"
+  },
+  {
+   "id": "IND-11",
+   "statement": "Levy-Solovay theorem: if kappa is a measurable cardinal and P is a forcing notion with |P| < kappa, then kappa remains measurable in V[G] (and a cardinal measurable in V[G] was already measurable in V). The same preservation holds, by the same lifting argument or later refinements (e.g. Hamkins-Woodin 2000 for strong and Woodin cardinals), for strong, Woodin, strongly compact, supercompact, huge and rank-into-rank cardinals. Since CH can be forced by a forcing of size 2^{aleph_0} (countable conditions collapsing the continuum to aleph_1, adding no reals) and not-CH by adding aleph_2 Cohen reals (a forcing of size aleph_2), both far below any large cardinal, it follows that for each such large cardinal axiom A: if ZFC + A is consistent then so are ZFC + A + CH and ZFC + A + not-CH. Thus no standard large cardinal axiom decides CH, refuting Goedel's 1947 hope that such axioms might settle it.",
+   "attribution": "Azriel Levy and Robert M. Solovay",
+   "source": "A. Levy, R. M. Solovay, 'Measurable cardinals and the continuum hypothesis', Israel J. Math. 5 (1967) 234-248; J. D. Hamkins, W. H. Woodin, 'Small forcing creates neither strong nor Woodin cardinals', Proc. Amer. Math. Soc. 128 (2000) 3025-3029; Jech Thm 21.2; Kanamori sect. 10. Citation and statement confirmed via search snippets (Hamkins 'Gap forcing' papers).",
+   "year": "1967",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-12",
+   "statement": "Classical 'definable CH' via the perfect set property (PSP: a set of reals is countable or contains a nonempty perfect subset, hence has cardinality 2^{aleph_0}). Every closed set has the PSP (Cantor-Bendixson, 1883-84); every Borel set has it (Alexandroff 1916 and, independently, Hausdorff 1916); every analytic (Sigma^1_1) set has it (Suslin, announced 1917). These are theorems of ZF plus a weak choice principle, so no closed, Borel or analytic set can be a counterexample to CH. The PSP cannot hold for all sets under AC: Bernstein (1908) used a well-ordering of R to build a set of size continuum with no perfect subset. PSP for a class is a strengthening of 'CH for that class', not equivalent to CH.",
+   "attribution": "Cantor and Bendixson (closed); P. S. Alexandroff and F. Hausdorff (Borel); M. Suslin (analytic); F. Bernstein (counterexample from AC)",
+   "source": "P. Alexandroff, C. R. Acad. Sci. Paris 162 (1916) 323-325; F. Hausdorff, 'Die Maechtigkeit der Borelschen Mengen', Math. Ann. 77 (1916) 430-437; M. Suslin, C. R. Acad. Sci. Paris 164 (1917) 88-91 (announcement, with Lusin's accompanying note); Kanamori, The Higher Infinite, sect. 11-12; Jech Thm 4.6, 11.18. Hausdorff/Alexandroff confirmed by search; exact Suslin venue from memory.",
+   "year": "1883-1917",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-13",
+   "statement": "The classical results stop at Sigma^1_1 for a reason: if V = L, there is an uncountable co-analytic (Pi^1_1) set of reals with no perfect subset (and a Delta^1_2 well-ordering of R). Announced by Goedel in 1938; proofs were first published by Novikov (1951) and Addison (1959). So ZFC cannot prove that Pi^1_1 sets have the PSP. Exactly: every Pi^1_1 set (equivalently every Sigma^1_2 set, boldface) has the PSP if and only if aleph_1^{L[a]} is countable for every real a (Solovay; Mansfield), which implies aleph_1 is inaccessible in L. Conversely Solovay (1970) showed Con(ZFC + an inaccessible) implies Con(ZFC + every projective set has the PSP). Note that the L-example is not a counterexample to CH (CH holds in L; the set has size aleph_1 = 2^{aleph_0}): in ZFC every Sigma^1_2 set is a union of aleph_1 Borel sets and so has size at most aleph_1 or exactly 2^{aleph_0}.",
+   "attribution": "K. Goedel (announcement 1938); P. S. Novikov (1951), J. W. Addison (1959) for published proofs; R. Solovay and R. Mansfield (characterisation, 1969-70); Solovay 1970 (consistency from an inaccessible)",
+   "source": "Goedel, PNAS 24 (1938); Novikov, Trudy Mat. Inst. Steklov 38 (1951); Addison, Fund. Math. 46 (1959); Solovay, 'On the cardinality of Sigma^1_2 sets of reals' (1969); Solovay, Annals of Math. 92 (1970) 1-56; Jech Cor. 25.37, Thm 25.38; Kanamori sect. 13-14. Mathematical content is textbook-standard; the publication-history details were only partially confirmed online.",
+   "year": "1938-1970",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-14",
+   "statement": "Under determinacy/large cardinals the definable version of CH holds throughout the projective hierarchy and beyond. (i) Projective Determinacy implies every uncountable projective set of reals has a perfect subset (Davis's perfect-set game, 1964, applied levelwise). (ii) ZFC + 'there are infinitely many Woodin cardinals' proves PD (Martin-Steel, 1989). (iii) ZFC + 'infinitely many Woodin cardinals with a measurable above them all' proves AD holds in L(R) (Woodin), hence every set of reals in L(R) is countable or has a perfect subset. Consequently, under these hypotheses a counterexample to CH (an uncountable set of reals of size less than the continuum) cannot be projective, nor belong to L(R), and there is no projective well-ordering of R. This settles the 'interpolant' form of definable CH positively, yet by IND-11 the same large cardinals leave CH itself undecided.",
+   "attribution": "Morton Davis (1964); D. A. Martin and J. R. Steel (1989); W. Hugh Woodin (AD in L(R))",
+   "source": "M. Davis, 'Infinite games of perfect information', Advances in Game Theory, Ann. Math. Studies 52 (1964) 85-101; D. A. Martin, J. R. Steel, 'A proof of projective determinacy', J. Amer. Math. Soc. 2 (1989) 71-125 (announced PNAS 85 (1988) 6582-6586); Woodin, PNAS 85 (1988) 6587-6591; Kanamori sect. 27, 32; Koellner, 'The Continuum Hypothesis', Stanford Encyclopedia of Philosophy (page not reachable in this session).",
+   "year": "1964-1989",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-15",
+   "statement": "CH is (ZFC-provably equivalent to) a Sigma^2_1 sentence: 'there exists a set X of pairs of reals that well-orders R with every proper initial segment countable', where after the leading quantifier over sets of reals all quantifiers range over reals. So CH is a statement of third-order arithmetic, decided in V_{omega+2}; not-CH is Pi^2_1. CH is not reducible to any statement about L(R) or of projective complexity in a forcing-invariant way: assuming a proper class of Woodin cardinals, the theory of L(R) (in particular every projective sentence) is unchanged by set forcing (Woodin), whereas CH can be switched on and off by set forcing.",
+   "attribution": "Complexity observation: folklore (stated in Woodin's papers); generic absoluteness of Th(L(R)): W. Hugh Woodin",
+   "source": "W. H. Woodin, 'Beyond Sigma^2_1 absoluteness', Proc. ICM Beijing 2002, vol. I, 515-524 (arXiv math/0212406), which states that CH is itself a Sigma^2_1 sentence; Larson, The Stationary Tower (AMS, 2004), Thm 3.1.12 area; Steel, 'What is a Woodin cardinal?', Notices AMS 2007.",
+   "year": "1980s-2002",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-16",
+   "statement": "Woodin's Sigma^2_1 absoluteness theorem: assume there is a proper class of measurable Woodin cardinals. If phi is a Sigma^2_1 sentence that holds in some set-generic extension of V, then phi holds in every set-generic extension of V that satisfies CH. Equivalently (Woodin's Theorem 1.1): if in addition CH holds in V, then for every Sigma^2_1 sentence phi and every forcing P such that V^P satisfies CH, V satisfies phi iff V^P satisfies phi. Thus, modulo large cardinals, ZFC + CH is 'generically complete' for Sigma^2_1 sentences and CH is the maximal Sigma^2_1 statement. The theorem is conditioned on CH (necessarily, since CH is itself Sigma^2_1 and not-CH is forceable) and therefore does not decide CH. A local version: for delta a measurable Woodin cardinal, any Sigma^2_1 sentence forceable by a poset in V_delta holds in every CH-extension by a poset in V_delta.",
+   "attribution": "W. Hugh Woodin (proved mid-1980s, long unpublished; the extender-algebra proof via games of length omega_1 is credited to Steel and Woodin independently)",
+   "source": "Woodin, 'Beyond Sigma^2_1 absoluteness', Proc. ICM 2002 (arXiv math/0212406), Theorem 1.1; P. Larson, The Stationary Tower: Notes on a Course by W. Hugh Woodin (AMS Univ. Lecture Ser. 32, 2004), sect. 3.2; I. Farah, 'The extender algebra and Sigma^2_1-absoluteness' (arXiv 1005.4193); Ketchersid-Larson-Zapletal (local version). Hypotheses confirmed via search snippets; the mid-1980s date is from memory.",
+   "year": "c. 1985 (published statements 2002-2004)",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-17",
+   "statement": "CH has no consequences in arithmetic or low-level analysis beyond those of ZFC. By Goedel's L plus Shoenfield's absoluteness theorem (1961), any Sigma^1_3 sentence (in particular any arithmetical, Sigma^1_2 or Pi^1_2 sentence) provable in ZFC + GCH is provable in ZF; by forcing plus Shoenfield absoluteness, any Pi^1_3 sentence (in particular any arithmetical, Sigma^1_2 or Pi^1_2 sentence) provable in ZFC + not-CH, or in ZFC + CH, is provable in ZFC. Hence ZFC, ZFC + CH and ZFC + not-CH prove exactly the same arithmetical and Sigma^1_2/Pi^1_2 sentences: no number-theoretic or 'concrete' test can separate CH from not-CH.",
+   "attribution": "Goedel (L), J. R. Shoenfield (absoluteness, 1961), Cohen (forcing); conservativity corollaries are standard (cf. Kreisel; Platek 1969)",
+   "source": "J. R. Shoenfield, 'The problem of predicativity', in Essays on the Foundations of Mathematics (Magnes Press, 1961) 132-139; Jech Thm 25.20; Kanamori Thm 13.15. Derivation of the conservativity corollaries is my own standard argument from these theorems.",
+   "year": "1961-1964",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-18",
+   "statement": "ZFC + CH is conservative over ZFC for Pi^2_1 sentences (sentences 'for all sets X of reals, psi(X)' with psi quantifying only over reals): CH can be forced by a countably closed forcing that adds no reals, and a Pi^2_1 sentence true in such an extension is already true in the ground model. So CH, though Sigma^2_1, has no new consequences of the dual complexity; this is the conservativity counterpart of Woodin's Sigma^2_1 maximality (IND-16). The elimination of (G)CH from proofs of statements of bounded type-theoretic complexity is due to Platek.",
+   "attribution": "Richard A. Platek",
+   "source": "R. A. Platek, 'Eliminating the continuum hypothesis', J. Symbolic Logic 34 (1969) 219-225 (abstract: GCH can be removed or partially removed from ZF-proofs of statements of the simple theory of types). Citation confirmed online; the exact Pi^2_1 formulation is my reconstruction via the standard forcing argument, not checked against the paper's text.",
+   "year": "1969",
+   "confidence": "medium"
+  },
+  {
+   "id": "IND-19",
+   "statement": "Zermelo's quasi-categoricity theorem (1930): every model of second-order ZF(C) under full (standard) second-order semantics is isomorphic to (V_kappa, membership) for a strongly inaccessible kappa, and any two such models are isomorphic or one is isomorphic to a proper initial segment of the other. Since CH is decided by V_{omega+2}, which all full models share up to isomorphism, CH has the same truth value in every full model of second-order ZFC. Kreisel (1967) drew the conclusion that CH is not independent of second-order ZF in the semantic sense: either CH or not-CH is a second-order (semantic) consequence of the axioms.",
+   "attribution": "Ernst Zermelo (1930); Georg Kreisel (1967)",
+   "source": "E. Zermelo, 'Ueber Grenzzahlen und Mengenbereiche', Fund. Math. 16 (1930) 29-47 (Zermelo allowed urelements and did not use the modern second-order vocabulary); G. Kreisel, 'Informal rigour and completeness proofs', in I. Lakatos (ed.), Problems in the Philosophy of Mathematics (North-Holland, 1967) 138-186. Confirmed via search snippets (Maddy-Vaananen, Hamkins-Solberg, Button-Walsh discussions).",
+   "year": "1930; 1967",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-20",
+   "statement": "The Zermelo-Kreisel observation does not tell us which way CH goes. The dichotomy is proved in a set-theoretic metatheory, and 'second-order ZFC semantically entails CH' holds if and only if CH is true in the metatheory's universe; indeed there is a sentence of pure second-order logic that is valid iff CH holds (and one valid iff CH fails), so second-order validity is itself not forcing-absolute. Full second-order consequence has no sound and complete effective proof system, and every effective deductive system for second-order ZFC (Henkin semantics) is subject to the same Goedel-Cohen independence proofs. Critics (e.g. Weston 1976, and the later 'internal categoricity' literature) add that the argument presupposes a determinate full power set, which is exactly what is at issue.",
+   "attribution": "Kreisel (1967, 1969) for the claim that the direction remains unknown; T. Weston (1976) for the critique; second-order-validity equivalents of CH are standard (e.g. S. Shapiro, Foundations without Foundationalism, 1991)",
+   "source": "T. Weston, 'Kreisel, the continuum hypothesis and second order set theory', J. Philosophical Logic 5 (1976) 281-298; S. Shapiro, Foundations without Foundationalism (Oxford, 1991), sect. 5.1; Button and Walsh, Philosophy and Model Theory (2018); Maddy and Vaananen, Philosophical Uses of Categoricity Arguments (arXiv 2204.13754).",
+   "year": "1967-1991",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-21",
+   "statement": "Sierpinski's theorem: ZF proves that GCH implies AC, where GCH is stated without choice as 'for every infinite set X there is no set Y with |X| < |Y| < |P(X)|'. The result was announced by Lindenbaum and Tarski in 1926; the first published proof is Sierpinski's (1947). Specker (1954) localised it: if the hypothesis holds for m and for 2^m, then 2^m (hence m) is well-orderable. A single instance does not suffice in general: the interpolant form of CH for aleph_0 holds in ZF + AD and in Solovay's model, where R is not well-orderable. The Sierpinski theorem has been machine-checked in Coq (Kirst and Rech, CPP 2021).",
+   "attribution": "Waclaw Sierpinski (proof); A. Lindenbaum and A. Tarski (announcement); E. Specker (local version)",
+   "source": "W. Sierpinski, 'L'hypothese generalisee du continu et l'axiome du choix', Fund. Math. 34 (1947) 1-5 (confirmed on the IMPAN/EuDML listings via search); Lindenbaum-Tarski, C. R. Soc. Sci. Varsovie 19 (1926) 299-330; E. Specker, Archiv der Math. 5 (1954) 332-337 (from memory); D. Kirst, F. Rech, CPP 2021.",
+   "year": "1926 / 1947 / 1954",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-22",
+   "statement": "Without choice the versions of CH come apart. In ZF + AD: (i) every set of reals is countable or contains a perfect subset (Davis 1964), so no set has cardinality strictly between aleph_0 and 2^{aleph_0}: the interpolant form of CH is true; (ii) R is not well-orderable and there is no injection of omega_1 into R, so aleph_1 and 2^{aleph_0} are incomparable cardinals and the aleph form 2^{aleph_0} = aleph_1 is false; (iii) nevertheless ZF proves there is a surjection from R onto omega_1. AD contradicts AC (Mycielski-Steinhaus 1962), and ZF + AD is equiconsistent with ZFC + 'there are infinitely many Woodin cardinals' (Woodin). The same pattern (i)-(iii) holds in Solovay's model, whose consistency needs only an inaccessible cardinal.",
+   "attribution": "J. Mycielski and H. Steinhaus (AD, 1962); M. Davis (perfect set property under AD, 1964); R. Solovay (1970 model); W. H. Woodin (equiconsistency)",
+   "source": "Mycielski-Steinhaus, Bull. Acad. Polon. Sci. 10 (1962) 1-3; Davis (1964) as in IND-14; Solovay, Annals of Math. 92 (1970); Jech Thm 33.3 and ch. 33; Kanamori sect. 27-28; Koellner-Woodin, 'Large cardinals from determinacy', Handbook of Set Theory (2010). From textbook knowledge; not separately re-verified online.",
+   "year": "1962-1970",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-23",
+   "statement": "Flypitch: Jesse Michael Han and Floris van Doorn gave a complete machine-checked proof in the Lean 3 theorem prover that CH is neither provable nor refutable from ZFC. They formalised first-order logic with a proof system and soundness, ZFC as a first-order theory, and Boolean-valued models of ZFC built inside Lean's type theory; Cohen forcing yields a Boolean-valued model of ZFC + not-CH (ITP 2019) and collapse forcing one of ZFC + CH (CPP 2020). Because Lean's metatheory (dependent type theory with a universe hierarchy, stronger than ZFC) proves ZFC consistent, the formal statement is outright unprovability, not merely relative consistency; the consistency of CH is obtained by forcing, not via L. This discharged the 'independence of CH' entry on Wiedijk's list of 100 theorems.",
+   "attribution": "Jesse Michael Han and Floris van Doorn (Flypitch project)",
+   "source": "J. M. Han, F. van Doorn, 'A formalization of forcing and the unprovability of the continuum hypothesis', ITP 2019 (arXiv 1904.10570); 'A formal proof of the independence of the continuum hypothesis', CPP 2020, New Orleans (arXiv 2102.02901); github.com/flypitch/flypitch (Lean 3.4.2, main result in src/summary.lean). Confirmed via search.",
+   "year": "2019-2020",
+   "confidence": "high"
+  },
+  {
+   "id": "IND-24",
+   "statement": "Isabelle/ZF: Emmanuel Gunther, Miguel Pagano, Pedro Sanchez Terraf and Matias Steinberg formalised the countable-transitive-model approach to forcing in Isabelle/ZF (building on Paulson's ZF library and his earlier formalisation of L and relativisation) and verified that, given a countable transitive model of ZFC, there are generic extensions satisfying ZFC + not-CH and ZFC + CH. The hypothesis is the existence of a ctm of ZFC (strictly stronger than Con(ZFC)); the metatheoretic step from models to non-derivability (proof calculi, consistency) is not formalised, in contrast with Flypitch. They also isolated a small finite set of Replacement instances (about two dozen) that suffice in the ground model. Paulson's earlier Isabelle/ZF work (2002-2003) had mechanised that L satisfies ZF, V=L and AC, but not GCH.",
+   "attribution": "E. Gunther, M. Pagano, P. Sanchez Terraf, M. Steinberg (Universidad Nacional de Cordoba); L. C. Paulson for the underlying ZF library",
+   "source": "Archive of Formal Proofs entry 'The Independence of the Continuum Hypothesis in Isabelle/ZF' (Independence_CH, 2022); 'The formal verification of the ctm approach to forcing', arXiv 2210.15609 (Oct 2022, revised Dec 2023); journal version believed to be Annals of Pure and Applied Logic 175 (2024) but that reference, the March 2022 AFP date and the exact count of Replacement instances could not be confirmed online; L. C. Paulson, 'The relative consistency of the axiom of choice mechanized using Isabelle/ZF', LMS J. Comput. Math. 6 (2003).",
+   "year": "2022 (journal 2024)",
+   "confidence": "medium"
+  }
+ ],
+ "recent_developments": [
+  "Nothing in 2022-2026 changes the ZFC-level facts: CH remains independent of ZFC and of ZFC plus every standard large cardinal axiom; the Goedel/Cohen/Levy-Solovay/Easton/Shelah picture above is unchanged, and to my knowledge Shelah's bound 2^{aleph_omega} < aleph_{omega_4} has not been improved (medium confidence on 'no improvement').",
+  "2022-2024: second independent machine verification of the independence of CH, in Isabelle/ZF via the countable-transitive-model approach to forcing (Gunther, Pagano, Sanchez Terraf, Steinberg): AFP entry Independence_CH (2022), arXiv 2210.15609 (2022, revised 2023), journal version believed to be in Annals of Pure and Applied Logic (2024, unverified). Search snippets indicate the AFP entry is still being maintained (document builds dated 2025-2026).",
+  "A web search found no completed Lean 4 / current-mathlib port of the Flypitch Lean 3 proof as of late 2026 (low confidence: absence of evidence from a single search).",
+  "2023: Matteo Viale's Seminaire Bourbaki expose (Exp. 1207, arXiv 2305.07784) on the Aspero-Schindler theorem (Annals of Math. 2021) that Martin's Maximum^{++} implies Woodin's axiom (*), unifying the two main axioms that imply 2^{aleph_0} = aleph_2. Relevant to this lens only as context: these axioms go beyond ZFC + large cardinals and are not preserved by small forcing, which is why they can decide CH where large cardinals cannot.",
+  "2025-2026: D. Aspero and R. Schindler, 'Forcing axioms and the continuum problem: Hilbert's first problem revisited' (ICM 2026 proceedings contribution; UEA repository version dated October 2025; arXiv 2602.12238 per search results), surveying the revival of the continuum problem through strong forcing axioms (medium confidence on bibliographic details; page not opened).",
+  "2024: J. D. Hamkins, 'How the continuum hypothesis could have been a fundamental axiom' (arXiv 2407.02463; Journal for the Philosophy of Mathematics, DOI 10.36253/jpm-2936), a historical thought experiment arguing that CH's status as an optional hypothesis is contingent; also a 2024 survey on independence phenomena, arXiv 2406.00767 (author not verified here).",
+  "2025: continued technical work on Sigma^2_1-type absoluteness, e.g. arXiv 2505.01393 'On (Sigma^2_1)^{uB} absoluteness between V and HOD' (seen only as a search hit; authors and content not verified, low confidence).",
+  "2026: a page at math.berkeley.edu/~marks reports a '2026 survey on the value of the continuum' taken at the annual Tarski dinner in Berkeley, with answers spread over aleph_1, aleph_2, other values and 'no definite answer' options (seen only as a search snippet, low confidence on details). It illustrates that there is still no expert consensus on the truth value, or even the determinateness, of CH."
+ ],
+ "open_problems": [
+  "CH itself: by IND-3, IND-4 and IND-11 no proof or refutation exists in ZFC or in ZFC plus any standard large cardinal axiom (unless these theories are inconsistent). 'Resolving' CH therefore requires adopting and justifying a new axiom not preserved by small forcing (e.g. V = Ultimate-L giving CH, or forcing axioms such as MM^{++} / Woodin's (*) giving 2^{aleph_0} = aleph_2), or else accepting a pluralist/multiverse view on which CH has no determinate truth value. Which, if any, of these is correct is open and partly philosophical.",
+  "Singular cardinal arithmetic: is Shelah's bound optimal? In ZFC, if aleph_omega is a strong limit, is 2^{aleph_omega} < aleph_{omega_1} (Shelah's pcf conjecture that pcf of a countable set of regular cardinals is countable would give this)? Known: 2^{aleph_omega} < aleph_{omega_4} in ZFC; relative to large cardinals 2^{aleph_omega} = aleph_{alpha+1} is consistent for every countable ordinal alpha (Magidor, Gitik-Magidor), but no model with aleph_omega strong limit and 2^{aleph_omega} >= aleph_{omega_1} is known.",
+  "Sigma^2_2 absoluteness: is there, under large cardinals, an analogue of Woodin's Sigma^2_1 absoluteness theorem one level up, conditioned on a principle such as diamond (in place of CH)? Conditioning on CH alone is known to fail at the Sigma^2_2 level (Abraham-Shelah-style codings). This is a long-standing question of Woodin and Steel (medium confidence on the exact state of the art).",
+  "Woodin's question tied to the Omega Conjecture: does the existence of a proper class of measurable Woodin cardinals imply that for each Sigma^2_1 sentence phi, either phi or its negation is provable from ZFC + CH in Omega-logic (rather than merely decided in the generic-absoluteness sense of IND-16)? Woodin notes a positive answer follows if suitable iterable inner models with measurable Woodin cardinals exist.",
+  "Choiceless set theory: does the single instance 'there is no cardinal strictly between m and 2^m' imply that m is well-orderable, for an arbitrary infinite cardinal m? Specker's theorem needs the hypothesis at both m and 2^m; the single-instance question (cf. Kanamori-Pincus, 'Does GCH imply AC locally?', 2002) is, to my knowledge, still open (medium confidence).",
+  "Formal verification gaps: (a) no machine-checked proof is known to me of the purely finitary relative-consistency statements Con(ZF) implies Con(ZFC + CH) and Con(ZF) implies Con(ZFC + not-CH) carried out in a weak metatheory such as PRA; existing formalisations prove unprovability inside a strong type theory (Flypitch) or build extensions of an assumed countable transitive model (Isabelle/ZF). (b) A full formalisation of Goedel's original route (GCH in L), of Easton's class forcing, of Levy-Solovay, and a port of the independence proof to Lean 4 / mathlib appear not to have been completed (low-to-medium confidence).",
+  "Philosophical status of the second-order argument: whether Zermelo-Kreisel quasi-categoricity (or its 'internal categoricity' refinements) shows that CH has a determinate truth value, or merely transfers the indeterminacy to the notion of full power set, remains contested (Kreisel, Weston, Feferman, Martin, Vaananen, Button-Walsh, Hamkins)."
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "summary": "CH is not resolved, and nothing I found as of 2026-11-28 changes that. ZFC plus the standard large cardinal axioms provably cannot decide CH (Gödel, Cohen, Lévy–Solovay). The case that CH is true is therefore a case for adopting a new axiom, and its strongest form is conditional on an open conjecture.\n\nThe pro-CH case has four strands:\n\n1. **Inner model pattern.** Every canonical inner model built so far (L, L[U], Mitchell–Steel extender models) satisfies GCH. The unconditional construction of such models stops at a Woodin limit of Woodin cardinals, far below a supercompact.\n\n2. **Ultimate-L.** Woodin showed that an inner model for one supercompact cardinal, in the form of a weak extender model, would absorb all larger large cardinals. He isolated the axiom V = Ultimate-L, which provably implies CH and V = HOD and makes V a non-generic extension of anything smaller. The Ultimate-L Conjecture says that ZFC plus an extendible cardinal proves there is such a model inside HOD. If proved, V = Ultimate-L would be compatible with all traditional large cardinals and immune to forcing. Even then CH would be a consequence of an adopted axiom, not a theorem of ZFC plus large cardinals. The conjecture is unproved. So is the HOD Conjecture it implies, and so is the inner model problem for a supercompact.\n\n3. **Ultrapower Axiom.** Goldberg's UA, which holds in all known canonical inner models, implies GCH at and above a supercompact. It does not decide CH itself, and its consistency with a supercompact is open.\n\n4. **Σ²₁ absoluteness.** Under a proper class of measurable Woodin cardinals, any two set-generic extensions satisfying CH agree on all Σ²₁ sentences. Koellner and Woodin showed this kind of completeness cannot single out CH at higher complexity.\n\nThree things cut against treating any of this as settled:\n\n- V = Ultimate-L is flatly incompatible with forcing axioms and Woodin's (*), which give 2^ℵ0 = ℵ2 and are also compatible with large cardinals.\n- Generic large cardinals decide CH in both directions, and the applications in analysis and operator algebras show independence more than they show truth.\n- Since 2024 the exacting cardinals of Aguilera–Bagaria–Lücke give a conditional refutation of the HOD and Ultimate-L Conjectures: both fail if \"an extendible below an exacting cardinal\" is consistent with ZFC, which is so far derived only from choiceless large cardinals.\n\nWoodin's 2026 Takagi-lecture paper still presents the Ultimate-L Conjecture as the key open conjecture.\n\n**Verification limits.** Page fetching was blocked in this session (plato.stanford.edu, arxiv.org and www.cambridge.org are outside the allowed network domains and would need to be allowed in the session's network settings). I checked statements against search-result snippets of the primary sources, not full texts. Claims marked medium or low rest partly on memory or on a single snippet; in particular I could not open the SEP entry.",
+ "claims": [
+  {
+   "id": "POS-1",
+   "statement": "Baseline: ZFC neither proves nor refutes CH. Gödel showed Con(ZF) implies Con(ZFC + GCH) via the constructible universe L; Cohen showed Con(ZF) implies Con(ZFC + not-CH) by forcing. By the Lévy–Solovay theorem, large cardinal properties of kappa are preserved by forcing of size less than kappa, and CH can be forced true or false by such small forcing, so no standard large cardinal axiom decides CH. Any resolution in favour of CH therefore requires a new axiom; the pro-CH case argues for such an axiom and is not a proof of CH.",
+   "attribution": "K. Gödel; P. J. Cohen; A. Lévy and R. M. Solovay",
+   "confidence": "high",
+   "source": "Gödel, Proc. Nat. Acad. Sci. 24 (1938) and Annals of Math. Studies 3 (1940); Cohen, Proc. Nat. Acad. Sci. 50 (1963) and 51 (1964); Lévy–Solovay, Israel J. Math. 5 (1967) 234–248; Jech, Set Theory (3rd ed.), ch. 13–15, 21. Bibliographic details from memory.",
+   "year": "1938–1967"
+  },
+  {
+   "id": "POS-2",
+   "statement": "Every canonical inner model constructed so far satisfies GCH, hence CH. V = L implies GCH (Gödel), and Jensen's fine structure gives diamond and square in L. L[U] for a normal measure U satisfies GCH (Silver) and is canonical (Kunen). The Mitchell–Steel fine-structural extender models L[E] satisfy GCH and condensation when iterable; in them square_kappa holds exactly when kappa is not subcompact (Schimmerling–Zeman). This is a pattern about inner models only: that an inner model M satisfies CH does not imply CH holds in V, and V = L itself is refuted by a measurable cardinal (Scott 1961).",
+   "attribution": "Gödel; R. Jensen; K. Kunen; J. Silver; W. Mitchell and J. Steel; E. Schimmerling and M. Zeman; D. Scott",
+   "confidence": "high",
+   "source": "Jensen, Ann. Math. Logic 4 (1972); Kunen, Ann. Math. Logic 1 (1970); Silver, 'The consistency of the GCH with the existence of a measurable cardinal' (1971); Mitchell–Steel, Fine Structure and Iteration Trees, Lecture Notes in Logic 3 (1994); Schimmerling–Zeman, J. Math. Log. 4 (2004); Steel, 'An outline of inner model theory', Handbook of Set Theory (2010). From memory.",
+   "year": "1938–2004"
+  },
+  {
+   "id": "POS-3",
+   "statement": "Reach of the inner model program as of 2026. The furthest unconditional construction of iterable fine-structural inner models (assuming the large cardinal exists in V) is at the level of a Woodin cardinal that is a limit of Woodin cardinals (Neeman, early 2000s); Blue–Larson–Sargsyan (2025) still call this 'the high-water mark of the Inner Model Program'. Beyond that the theory is conditional on unproved iterability hypotheses: short-extender premice up to superstrong cardinals, long-extender premice at subcompact cardinals and the finite levels of supercompactness (Neeman–Steel; Woodin, unpublished), and Steel's comparison process for mouse pairs. No canonical fine-structural inner model with a supercompact cardinal has been constructed.",
+   "attribution": "I. Neeman; J. Steel; W. H. Woodin; D. Blue, P. Larson, G. Sargsyan (for the 'high-water mark' assessment)",
+   "confidence": "medium",
+   "source": "Neeman, 'Inner models in the region of a Woodin limit of Woodin cardinals', Ann. Pure Appl. Logic 116 (2002); Steel, A Comparison Process for Mouse Pairs, Lecture Notes in Logic 51 (2022); Blue–Larson–Sargsyan, 'Nairian Models', arXiv:2501.18958 (quote seen in search snippet). The description of the conditional frontier is from memory.",
+   "year": "2002–2025"
+  },
+  {
+   "id": "POS-4",
+   "statement": "Woodin changed his position on CH around 2010. From roughly 1999 to 2004 he argued, via Omega-logic, P_max and the axiom (*), that CH is false with 2^aleph_0 = aleph_2. From about 2010 he has argued that CH is true as a consequence of the conjectured axiom V = Ultimate-L, which emerged from his analysis of the inner model problem for one supercompact cardinal ('Suitable extender models I', 2010). Rittberg's historical study describes the pro-CH argument as still incomplete.",
+   "attribution": "W. H. Woodin; documented by C. J. Rittberg",
+   "confidence": "high",
+   "source": "Woodin, 'The Continuum Hypothesis, Parts I and II', Notices AMS 48 (2001); Woodin, 'Suitable extender models I', J. Math. Log. 10 (2010) 101–339; Woodin, 'Strong axioms of infinity and the search for V', Proc. ICM 2010; Rittberg, 'How Woodin changed his mind', Arch. Hist. Exact Sci. 69 (2015) 125–151, https://link.springer.com/doi/10.1007/s00407-014-0142-8; Quanta Magazine, 15 July 2021.",
+   "year": "2001–2015"
+  },
+  {
+   "id": "POS-5",
+   "statement": "Weak extender models and universality. An inner model N of ZFC is a weak extender model for the supercompactness of delta if for every gamma > delta there is a delta-complete normal fine ultrafilter U on P_delta(gamma) with N ∩ P_delta(gamma) in U and U ∩ N in N. Universality Theorem (Woodin): if N is such a model, alpha > delta, and j: N ∩ V_{alpha+1} -> N ∩ V_{j(alpha)+1} is elementary with critical point at least delta, then j is in N. So N inherits essentially all large cardinals of V above delta, and there is no nontrivial j: N -> N with critical point at least delta. This is why solving the inner model problem for one supercompact cardinal would yield an 'ultimate' L, and why, per the 2017 abstract, current approaches to inner model theory must be fundamentally altered to get there.",
+   "attribution": "W. H. Woodin",
+   "confidence": "high",
+   "source": "Woodin, 'Suitable extender models I', J. Math. Log. 10 (2010); Woodin, 'In search of Ultimate-L: the 19th Midrasha Mathematicae Lectures', Bull. Symb. Log. 23 (2017) 1–109, doi:10.1017/bsl.2016.34; Woodin NZMRI 2017 slides, https://sms.wgtn.ac.nz/foswiki/pub/Events/NZMRI2017/Slides/lectureIII-F.pdf",
+   "year": "2010; 2017"
+  },
+  {
+   "id": "POS-6",
+   "statement": "HOD Dichotomy (Woodin). Suppose delta is an extendible cardinal. Then exactly one of the following holds. (1) No regular cardinal kappa >= delta is omega-strongly measurable in HOD; equivalently HOD is a weak extender model for the supercompactness of delta, so every singular cardinal gamma > delta is singular in HOD with (gamma^+)^HOD = gamma^+. (2) Every regular cardinal kappa >= delta is omega-strongly measurable in HOD, and in particular measurable in HOD. Here kappa is omega-strongly measurable in HOD if there is lambda < kappa with (2^lambda)^HOD < kappa such that no partition in HOD splits {alpha < kappa : cf(alpha) = omega} into lambda many stationary sets.",
+   "attribution": "W. H. Woodin (exposition by Woodin, J. Davis and D. Rodríguez)",
+   "confidence": "high",
+   "source": "Woodin, 'Suitable extender models I', J. Math. Log. 10 (2010); Woodin–Davis–Rodríguez, 'The HOD Dichotomy', Appalachian Set Theory 2006–2012, LMS Lecture Note Ser. 406 (2013) 397–419, https://arxiv.org/abs/1605.00613; restated in Goldberg–Osinski–Poveda, https://arxiv.org/abs/2411.03558",
+   "year": "2010; 2013"
+  },
+  {
+   "id": "POS-7",
+   "statement": "HOD Hypothesis and HOD Conjecture. The HOD Hypothesis is the statement that there is a proper class of regular cardinals that are not omega-strongly measurable in HOD. The HOD Conjecture is that ZFC plus a large cardinal hypothesis proves the HOD Hypothesis: 'there is a supercompact cardinal' in Woodin's 2017 formulation as I recall it, 'there is an extendible cardinal' in much later literature. For delta extendible, the HOD Hypothesis is equivalent to the existence of a weak extender model for the supercompactness of delta contained in HOD, i.e. to alternative (1) of the HOD Dichotomy. The HOD Conjecture is open; no model of ZFC with an extendible cardinal in which the HOD Hypothesis fails is known.",
+   "attribution": "W. H. Woodin",
+   "confidence": "medium",
+   "source": "Woodin, Bull. Symb. Log. 23 (2017); Woodin–Davis–Rodríguez, https://arxiv.org/abs/1605.00613; Ben-Neria–Hayut, 'On omega-strongly measurable cardinals', https://arxiv.org/abs/1911.04568. Which large cardinal hypothesis appears in the conjecture differs between sources; not checked against full texts.",
+   "year": "2010–2017"
+  },
+  {
+   "id": "POS-8",
+   "statement": "The axiom V = Ultimate-L (Woodin) is the conjunction of: (1) there is a proper class of Woodin cardinals; and (2) for each Sigma_2 sentence phi, if phi holds in V then there is a universally Baire set A of reals such that phi holds in HOD^{L(A,R)} ∩ V_Theta, where Theta = Theta^{L(A,R)}. Woodin's lecture slides abbreviate the second clause to 'HOD^{L(A,R)} satisfies phi' and note that the restriction to Sigma_2 sentences is necessary. The axiom is formulated without reference to any particular fine-structural construction.",
+   "attribution": "W. H. Woodin",
+   "confidence": "high",
+   "source": "Woodin, Bull. Symb. Log. 23 (2017) 1–109; Woodin IMS Singapore 2018 slides, https://imsarchives.nus.edu.sg/oldwww2/events/2018/logicss/files/friday-slides-woodin.pdf; restated with the V_Theta cutoff in Goldberg–Hathaway, https://arxiv.org/abs/2505.01393",
+   "year": "2010–2017"
+  },
+  {
+   "id": "POS-9",
+   "statement": "Theorem (Woodin): V = Ultimate-L implies CH. Both CH and its negation are Sigma_2 sentences, and by AD+ theory CH holds in HOD^{L(A,R)} for universally Baire A when there is a proper class of Woodin cardinals, so the reflection clause rules out not-CH. V = Ultimate-L also implies V = HOD, and implies that V is not a set-generic extension of any transitive class N properly contained in V, so the Ground Axiom holds and forcing cannot produce independence relative to the axiom. It is also reported to imply the Omega Conjecture. These are implications from the axiom; they give no information about V unless the axiom is adopted.",
+   "attribution": "W. H. Woodin",
+   "confidence": "medium",
+   "source": "Woodin, Bull. Symb. Log. 23 (2017); Woodin NZMRI 2017 and IMS 2018 slides (CH, V = HOD, 'not a generic extension' listed as theorems; seen in snippets); CH argument as summarised in Müller–Sargsyan, https://arxiv.org/abs/2412.07325. The CH, V = HOD and no-grounds consequences are well confirmed; the Omega Conjecture consequence is from memory and was not confirmed by search.",
+   "year": "2010–2017"
+  },
+  {
+   "id": "POS-10",
+   "statement": "GCH is not known to follow from the axiom V = Ultimate-L as formulated; only CH is a proved consequence. Later formulations of the Ultimate-L Conjecture therefore add 'N satisfies GCH' as a separate clause, alongside 'N is weakly Sigma_2-definable and N is contained in HOD' and 'N satisfies V = Ultimate-L'. A 2022 survey states that it is unknown whether Ultimate-L would be a model of GCH in its entirety.",
+   "attribution": "W. H. Woodin (three-clause formulation); survey remark from 'The Landscape of Large Cardinals'",
+   "confidence": "medium",
+   "source": "Woodin IMS 2018 slides (three-clause formulation, from memory and a secondary quotation in arXiv:1812.03837); 'The Landscape of Large Cardinals', https://arxiv.org/abs/2205.01787 (snippet). Not checked against full texts.",
+   "year": "2018–2022"
+  },
+  {
+   "id": "POS-11",
+   "statement": "Ultimate-L Conjecture (Woodin), exact form: (ZFC) Suppose delta is an extendible cardinal. Then there is a weak extender model N for the supercompactness of delta such that N is contained in HOD and N satisfies 'V = Ultimate-L'. Because it asserts that ZFC proves a specific statement, the conjecture is an arithmetical existence-of-proof (Sigma^0_1) claim: it cannot be made independent by forcing, and if true it is provable. It implies the HOD Conjecture, since for extendible delta a weak extender model for the supercompactness of delta inside HOD is equivalent to the HOD Hypothesis. A 'weak' variant with a stronger large cardinal hypothesis was studied by Woodin in 2014.",
+   "attribution": "W. H. Woodin",
+   "confidence": "high",
+   "source": "Woodin, Bull. Symb. Log. 23 (2017) (cited elsewhere as Conjecture 7.41); Woodin, 'The weak Ultimate L conjecture', in Infinity, Computability, and Metamathematics, Tributes 23, College Publications (2014) 309–329; restated in Aguilera–Bagaria–Lücke, https://arxiv.org/abs/2411.11568. The arithmetical-form remark is my own reading of the statement's logical form.",
+   "year": "2010–2017"
+  },
+  {
+   "id": "POS-12",
+   "statement": "What a proof of the Ultimate-L Conjecture would and would not give. It would show: (a) V = Ultimate-L is consistent relative to large cardinals and compatible with all traditional large cardinals, since by universality the model N absorbs those above delta; (b) the HOD Conjecture holds, so HOD is close to V; (c) there is a single axiom that settles CH and is immune to forcing, extending the GCH pattern of canonical inner models to the top of the hierarchy. It would not prove CH: CH would hold in N and under the axiom, but ZFC plus large cardinals still would not decide CH, and accepting V = Ultimate-L would remain a further justificatory step. Still unproved as of November 2026: the conjecture itself, the HOD Conjecture, and comparison and iterability for fine-structural models at the level of one supercompact. Woodin's manuscripts 'Fine structure at the finite levels of supercompactness' and 'The Ultimate-L Conjecture', cited as in preparation since 2016, were not found in published form. No model of V = Ultimate-L with a supercompact cardinal is known.",
+   "attribution": "W. H. Woodin (program); assessment synthesised from Woodin, Koellner, Müller–Sargsyan",
+   "confidence": "medium",
+   "source": "Woodin, Bull. Symb. Log. 23 (2017) (reference list cites the two manuscripts as in preparation; seen in snippet); Woodin, Japan. J. Math. 21 (2026), https://link.springer.com/article/10.1007/s11537-026-2541-4; Müller–Sargsyan, Monatsh. Math. (2025), doi:10.1007/s00605-025-02086-x",
+   "year": "2017–2026"
+  },
+  {
+   "id": "POS-13",
+   "statement": "Ultrapower Axiom (Goldberg). UA states that any two wellfounded ultrapowers of V by countably complete ultrafilters can be further ultrapowered, by ultrafilters internal to each, to a common model with commuting embeddings. UA holds in all known canonical inner models and follows from Woodin's Weak Comparison principle under V = HOD plus a proper class of strong cardinals. Theorem (Goldberg): assume UA and let kappa be supercompact; then 2^lambda = lambda^+ for every cardinal lambda >= kappa. Under UA the least strongly compact cardinal is supercompact, so the same conclusion holds above a strongly compact.",
+   "attribution": "G. Goldberg",
+   "confidence": "high",
+   "source": "Goldberg, 'The Ultrapower Axiom implies GCH above a supercompact cardinal', https://arxiv.org/abs/1810.05036, published as 'The Ultrapower Axiom and the GCH', J. Math. Log. 21 (2021) (venue from memory); Goldberg, 'Strong compactness and the Ultrapower Axiom', https://arxiv.org/abs/1710.03586; Goldberg, The Ultrapower Axiom, De Gruyter Series in Logic and its Applications 10 (2022) (publisher details from memory).",
+   "year": "2018–2022"
+  },
+  {
+   "id": "POS-14",
+   "statement": "UA does not decide CH, and its support for CH is indirect. UA is preserved by forcing of size below the least measurable cardinal, so if UA is consistent then so are UA + CH and UA + not-CH; for the same reason UA does not prove V = HOD. UA gives GCH only from the first supercompact upward. Its bearing on CH is that it is expected to hold in Ultimate-L and yields, from a purely combinatorial axiom, the kind of structure theory including GCH that an Ultimate-L would have. The consistency of UA with a supercompact cardinal is open and is expected to require inner model theory at that level. Goldberg posed as a question or conjecture whether UA + the Ground Axiom + a supercompact cardinal implies V = Ultimate-L.",
+   "attribution": "G. Goldberg",
+   "confidence": "medium",
+   "source": "Goldberg, https://arxiv.org/abs/1710.03586 (Question/Conjecture 9; preservation remark seen in snippet); Goldberg, The Ultrapower Axiom (2022), introduction (from memory).",
+   "year": "2017–2022"
+  },
+  {
+   "id": "POS-15",
+   "statement": "Goldberg weakened the hypothesis of the HOD Dichotomy from extendible to strongly compact: if kappa is strongly compact then exactly one holds, either every singular cardinal lambda > kappa is singular in HOD with (lambda^+)^HOD = lambda^+, or all sufficiently large regular cardinals are measurable in HOD. In the same paper: if there is a strongly compact cardinal and the HOD Hypothesis holds, there is no nontrivial elementary embedding from HOD to HOD; and if the HOD Hypothesis holds and HOD satisfies UA, then every supercompact cardinal is supercompact in HOD. Separately, Goldberg proved in ZFC that several consequences of UA hold above strongly compact or supercompact cardinals, which he describes as some evidence for the Ultimate L Conjecture.",
+   "attribution": "G. Goldberg",
+   "confidence": "high",
+   "source": "Goldberg, 'Strongly compact cardinals and ordinal definability', https://arxiv.org/abs/2107.00513, J. Math. Log., doi:10.1142/S0219061322500106 (online 2023); Goldberg, 'Some combinatorial properties of Ultimate L and V', https://arxiv.org/abs/2007.04812",
+   "year": "2020–2023"
+  },
+  {
+   "id": "POS-16",
+   "statement": "Sigma^2_1 absoluteness (Woodin, 1985). Assume there is a proper class of measurable Woodin cardinals. If phi is a Sigma^2_1 sentence, CH holds, and P is a partial order such that V^P satisfies CH, then V satisfies phi if and only if V^P satisfies phi. Equivalently, any two set-generic extensions satisfying CH agree on all Sigma^2_1 sentences, and every Sigma^2_1 sentence that can be forced holds in every generic extension satisfying CH. CH is itself Sigma^2_1. The pro-CH reading: conditioned on CH, large cardinals settle Sigma^2_1 questions against forcing, in the way they settle projective questions outright, and CH maximises Sigma^2_1 truth.",
+   "attribution": "W. H. Woodin (proof via the extender algebra due to Steel and Woodin independently)",
+   "confidence": "high",
+   "source": "Woodin, 'Beyond Sigma^2_1 absoluteness', Proc. ICM 2002, https://arxiv.org/abs/math/0212406 (Theorem 1.1); Farah, 'The extender algebra and Sigma^2_1-absoluteness', https://arxiv.org/abs/1005.4193; Larson, The Stationary Tower (AMS 2004).",
+   "year": "1985 (published statements 2002–2010)"
+  },
+  {
+   "id": "POS-17",
+   "statement": "Koellner's analysis of the Sigma^2_1 argument and its limits. In Omega-logic terms the theorem says ZFC + CH is Omega-complete for Sigma^2_1 under a proper class of measurable Woodin cardinals, and CH is the unique Sigma^2_1 sentence with this feature up to Omega-equivalence. The argument does not settle CH: (a) the Sigma^2_2 analogue, with diamond in place of CH, is open; Woodin's Sigma^2_2 maximality theorem gives from a measurable Woodin cardinal a forcing extension satisfying all Sigma^2_2 sentences phi for which CH + phi is forceable; (b) Koellner and Woodin proved that if there is an Omega-complete theory at higher complexity that implies CH, there is another that implies not-CH, so Omega-completeness cannot single out CH; (c) on the other side, assuming the Omega Conjecture and a proper class of Woodin cardinals, every Omega-complete theory of H(omega_2) implies not-CH.",
+   "attribution": "P. Koellner; P. Koellner and W. H. Woodin; W. H. Woodin",
+   "confidence": "medium",
+   "source": "Koellner, 'The Continuum Hypothesis', Stanford Encyclopedia of Philosophy (2013), https://plato.stanford.edu/entries/continuum-hypothesis/ (not opened this session; first-publication date from memory); Koellner–Woodin, 'Incompatible Omega-complete theories', J. Symb. Log. 74 (2009), https://logic.harvard.edu/files/2022/07/IOCT.pdf; Ketchersid–Larson–Zapletal on Sigma^2_2 maximality (seen in snippet).",
+   "year": "2009–2013"
+  },
+  {
+   "id": "POS-18",
+   "statement": "V = Ultimate-L and forcing axioms are mutually inconsistent, not merely different in emphasis. V = Ultimate-L implies CH, whereas MA_{aleph_1}, PFA, MM, MM^{++} and Woodin's axiom (*) each imply not-CH, and PFA, MM and (*) imply 2^aleph_0 = aleph_2. Asperó and Schindler proved that MM^{++} implies (*), unifying the two main not-CH axioms. Forcing axioms are consistent with all traditional large cardinals relative to a supercompact; V = Ultimate-L is so only conditionally on the Ultimate-L Conjecture. There is an asymmetry: under V = Ultimate-L the universe is not a generic extension of anything smaller, while models of MM^{++} or (*) are obtained by forcing over models that may satisfy CH.",
+   "attribution": "W. H. Woodin; D. Asperó and R. Schindler; M. Foreman, M. Magidor, S. Shelah (MM)",
+   "confidence": "high",
+   "source": "Asperó–Schindler, 'Martin's Maximum^{++} implies Woodin's axiom (*)', Ann. of Math. 193 (2021), https://annals.math.princeton.edu/2021/193-3/p03; Woodin, Bull. Symb. Log. 23 (2017); Foreman–Magidor–Shelah, Ann. of Math. 127 (1988). The asymmetry remark is my synthesis.",
+   "year": "1988–2021"
+  },
+  {
+   "id": "POS-19",
+   "statement": "Woodin (2025) proved that Axiom (*)^+ is equivalent to Axiom (*)^{++}, the strengthenings of (*) to larger pointclasses and to all sets of reals, and as a corollary that (*)^+ fails in all known models of MM^{++}; the abstract says this suggests MM^{++} actually refutes (*)^+. The same paper proves the AD+ Conjecture assuming MM^{++}(c). This limits the P_max and forcing-axiom picture to the level of H(omega_2) and (*) itself: the natural extension to the full power set of the reals is not known to be compatible with MM^{++}. It is a comparative point in favour of the Ultimate-L side, not a refutation of (*) or MM^{++}.",
+   "attribution": "W. H. Woodin",
+   "confidence": "high",
+   "source": "Woodin, 'The equivalence of Axiom (*)^+ and Axiom (*)^{++}', J. Math. Log. 25 (2025) no. 3, doi:10.1142/S021906132450020X (abstract seen via an indexing snippet). The comparative interpretation is mine.",
+   "year": "2025"
+  },
+  {
+   "id": "POS-20",
+   "statement": "Generic large cardinals with critical point omega_1 decide CH, but in both directions. Toward CH: Foreman showed that if omega_1 is minimally generically huge (roughly, Col(omega, omega_1) forces an elementary embedding j: V -> M with critical point omega_1, j(omega_1) = omega_2, and M closed under omega_2-sequences), then CH holds and there is a Suslin line; generic n-hugeness gives GCH on an initial segment of the aleph_n. Toward not-CH: if NS_{omega_1} is saturated and there is a measurable cardinal then delta^1_2 = omega_2, so CH fails (Woodin); if NS_{omega_1} is omega_1-dense then 2^{aleph_0} = 2^{aleph_1}, so CH fails. A uniform normal omega_1-dense ideal on omega_1 is nevertheless consistent with CH (Woodin, from an almost huge cardinal). Eskew showed that minimal generic hugeness principles cannot hold at adjacent cardinals, so generic large cardinals do not form one coherent axiom system deciding CH.",
+   "attribution": "M. Foreman; W. H. Woodin; M. Eskew",
+   "confidence": "medium",
+   "source": "Foreman, 'Generic large cardinals: new axioms for mathematics?', Doc. Math. Extra Vol. ICM 1998 II; Foreman, 'Has the continuum hypothesis been settled?', Logic Colloquium '03 (2006); Eskew, 'Generic large cardinals as axioms', https://arxiv.org/abs/1901.02074; Eskew, 'Incompatibility of generic hugeness principles', https://arxiv.org/abs/2102.11080; Woodin, The Axiom of Determinacy, Forcing Axioms, and the Nonstationary Ideal (1999). The definition of minimal generic hugeness and the attribution of the omega_1-dense implication are from memory.",
+   "year": "1998–2023"
+  },
+  {
+   "id": "POS-21",
+   "statement": "CH as a decisive hypothesis in analysis and operator algebras. Phillips and Weaver proved that CH implies the Calkin algebra has outer automorphisms (2^{aleph_1} automorphisms against only 2^{aleph_0} inner ones). Farah proved that Todorcevic's Open Coloring Axiom implies all automorphisms of the Calkin algebra are inner, so the Brown–Douglas–Fillmore question is independent of ZFC. This mirrors Rudin (CH gives nontrivial automorphisms of P(omega)/Fin) against Shelah (consistently all are trivial). CH also works as a uniqueness principle: for a separable infinite-dimensional C*-algebra or separable II_1 factor, CH is equivalent to all ultrapowers over nonprincipal ultrafilters on N being isomorphic (Ge–Hadwin; Farah–Hart–Sherman). These results show CH gives a uniform saturation-based theory and forcing axioms a rigidity-based one; they establish independence and are not evidence for the truth of CH.",
+   "attribution": "N. C. Phillips and N. Weaver; I. Farah; I. Farah, B. Hart, D. Sherman; W. Rudin; S. Shelah",
+   "confidence": "high",
+   "source": "Phillips–Weaver, 'The Calkin algebra has outer automorphisms', Duke Math. J. 139 (2007), https://arxiv.org/abs/math/0606594; Farah, 'All automorphisms of the Calkin algebra are inner', Ann. of Math. 173 (2011), https://arxiv.org/abs/0705.3085; Farah–Hart–Sherman, 'Model theory of operator algebras I: stability', Bull. LMS 45 (2013). Journal volumes and the ultrapower equivalence are from memory.",
+   "year": "1956–2013"
+  },
+  {
+   "id": "POS-22",
+   "statement": "Exacting cardinals: a conditional threat to the program. Aguilera, Bagaria and Lücke (2024) introduced exacting and ultraexacting cardinals. The existence of an exacting cardinal implies V is not HOD. An exacting cardinal above an extendible cardinal delta forces the 'HOD is far from V' side of the HOD Dichotomy (every regular cardinal >= delta is omega-strongly measurable in HOD). Hence if ZFC + 'there is an extendible cardinal below an exacting cardinal' is consistent, the HOD Conjecture and the Ultimate-L Conjecture, including their weak forms, are false. That consistency is so far derived only from the consistency of ZF with certain large cardinals beyond choice. In ZFC, ultraexacting cardinals are consistent relative to I0 and exacting cardinals lie between I3 and I2 (with Goldberg, 2025), but the models built have no extendible below the exacting cardinal; I2 gives the consistency of Vopěnka's Principle + an exacting cardinal + the HOD Hypothesis, so an extendible above an exacting cardinal refutes nothing. Both conjectures therefore remain open.",
+   "attribution": "J. P. Aguilera, J. Bagaria, P. Lücke; with G. Goldberg for the 2025 paper",
+   "confidence": "medium",
+   "source": "Aguilera–Bagaria–Lücke, 'Large cardinals, structural reflection, and the HOD Conjecture', https://arxiv.org/abs/2411.11568; Aguilera–Bagaria–Goldberg–Lücke, 'Large cardinals beyond HOD', https://arxiv.org/abs/2509.10254; Lücke lecture notes, https://www.math.uni-hamburg.de/home/luecke/talks/Gdansk_2025_1.pdf. Based on abstract snippets and memory of the abstract; secondary summaries use 'above' and 'below' inconsistently, so the ordering should be rechecked against the papers.",
+   "year": "2024–2025"
+  },
+  {
+   "id": "POS-23",
+   "statement": "Most recent authoritative statement of the program. Woodin's 'The AD+ duality program, the HOD conjecture, and the Ultimate-L conjecture' (Japanese Journal of Mathematics 21 (2026), published 26 August 2026) expands his 25th Takagi Lectures given in Tokyo on 18–19 October 2025. Its abstract says set theory has reached a critical stage where it may be possible to essentially eliminate independence obtained through Cohen's method of forcing, by adding the axiom V = Ultimate-L to ZFC; that the axiom is compatible with large cardinal axioms; and that the key conjecture that has emerged is the Ultimate-L Conjecture, closely related to the AD+ Duality Program. The paper presents the Ultimate-L Conjecture as a conjecture, not a theorem. My searches found no credible announcement of a proof or refutation of it or of the HOD Conjecture as of 28 November 2026; self-published 2025–2026 items claiming to prove V = Ultimate-L are not credible.",
+   "attribution": "W. H. Woodin",
+   "confidence": "medium",
+   "source": "Woodin, Japan. J. Math. 21 (2026), doi:10.1007/s11537-026-2541-4, https://link.springer.com/article/10.1007/s11537-026-2541-4 (abstract seen in snippets; Springer and the journal site give different page ranges, 1–90 against 165–254); Takagi Lectures page, https://www.ms.u-tokyo.ac.jp/~toshi/jjm/JJM_HP/contents/takagi/25th/TL-Woodin.html",
+   "year": "2025–2026"
+  },
+  {
+   "id": "POS-24",
+   "statement": "Recent descriptive-inner-model-theoretic results bear on the plausibility of the inner model route. Sargsyan and Trang showed that Sealing, Woodin's generic-absoluteness principle for the universally Baire sets, is equiconsistent with 'LSA-over-uB' and is strictly weaker in consistency strength than a Woodin cardinal that is a limit of Woodin cardinals. Müller and Sargsyan present Sealing and V = Ultimate-L as rival candidate scenarios for completing Gödel's program. Blue, Larson and Sargsyan (2025–2026) showed via Nairian models that the failure of square at all uncountable cardinals has consistency strength below a Woodin limit of Woodin cardinals, and report a ZFC forcing extension in which every regular cardinal is omega-strongly measurable in HOD. That model has no extendible cardinal, so it does not refute the HOD Conjecture.",
+   "attribution": "G. Sargsyan and N. Trang; S. Müller and G. Sargsyan; D. Blue, P. Larson, G. Sargsyan",
+   "confidence": "medium",
+   "source": "Sargsyan–Trang, Forum Math. Sigma 12 (2024) e12, doi:10.1017/fms.2023.127; Müller–Sargsyan, 'Gödel's Program in Set Theory', https://arxiv.org/abs/2412.07325, Monatsh. Math. (2025); Blue–Larson–Sargsyan, https://arxiv.org/abs/2501.18958 and https://arxiv.org/abs/2602.13077. The 2026 item rests on a search snippet only.",
+   "year": "2024–2026"
+  },
+  {
+   "id": "POS-25",
+   "statement": "Goldberg and Hathaway (2025) proved that if there is a proper class of Woodin cardinals then every (Sigma^2_1)^{uB} statement true in V is true in HOD, using Woodin's Sigma^2_1 basis theorem for AD+ and Vopěnka's theorem. The converse direction holds if HOD has a proper class of Woodin cardinals, but they show that this upward absoluteness from HOD to V cannot be implied by any large cardinal axiom consistent with V = Ultimate-L. This illustrates that the Ultimate-L framework makes concrete predictions about the relation between V and HOD that large cardinals alone cannot deliver.",
+   "attribution": "G. Goldberg and D. Hathaway",
+   "confidence": "medium",
+   "source": "Goldberg–Hathaway, 'On (Sigma^2_1)^{uB} absoluteness between V and HOD', https://arxiv.org/abs/2505.01393 (abstract seen in snippets).",
+   "year": "2025"
+  }
+ ],
+ "recent_developments": [
+  "2022: Goldberg's monograph The Ultrapower Axiom (De Gruyter) and Steel's A Comparison Process for Mouse Pairs (Lecture Notes in Logic 51) appeared. One search snippet reports that Steel's publications page carries a September 2025 note about a Jensen–Schindler–Zeman-type anomaly overlooked in the mouse-pairs comparison arguments; a second search did not confirm it (low confidence).",
+  "2023: Goldberg, 'Strongly compact cardinals and ordinal definability' (J. Math. Log., online 2023), weakens the hypothesis of the HOD Dichotomy from extendible to strongly compact.",
+  "2024: Sargsyan–Trang (Forum Math. Sigma 12, e12) show Sealing is equiconsistent with LSA-over-uB and weaker than a Woodin limit of Woodin cardinals.",
+  "November 2024: Goldberg–Osinski–Poveda, 'On the optimality of the HOD dichotomy' (arXiv:2411.03558), give consistency results showing how far HOD can be from V at and below an extendible even under the HOD Hypothesis (medium confidence on details).",
+  "November 2024, revised through 2026: Aguilera–Bagaria–Lücke (arXiv:2411.11568) introduce exacting and ultraexacting cardinals. If ZFC plus an extendible below an exacting cardinal is consistent, the HOD and Ultimate-L Conjectures fail; that consistency is so far obtained only from choiceless large cardinals.",
+  "2025: Woodin, 'The equivalence of Axiom (*)^+ and Axiom (*)^{++}' (J. Math. Log. 25 no. 3): (*)^+ fails in all known models of MM^{++}, and the AD+ Conjecture holds under MM^{++}(c).",
+  "2025: Müller–Sargsyan, 'Gödel's Program in Set Theory' (Monatsh. Math.), survey V = Ultimate-L against Sealing.",
+  "May 2025: Goldberg–Hathaway (arXiv:2505.01393) prove (Sigma^2_1)^{uB} absoluteness from V down to HOD under a proper class of Woodin cardinals, and show the upward direction is not implied by any large cardinal axiom consistent with V = Ultimate-L.",
+  "2025: Goldberg–Poveda, 'Compactness phenomena in HOD' (Forum Math. Sigma 13, e118), prove Silver-type compactness theorems for HOD.",
+  "2025: Schlutzenberg, 'Ordinal definability in L[E]' (arXiv:2012.07185, v2 May 2025) and 'The definability of E from E restricted to aleph_1' (J. Symb. Log. 2024): tame iterable mice satisfy V = HOD_x for a real x and have no proper grounds via strategically sigma-closed forcing. This matches the V = HOD and no-grounds behaviour predicted for Ultimate-L, at levels far below a supercompact.",
+  "September 2025: Aguilera–Bagaria–Goldberg–Lücke, 'Large cardinals beyond HOD' (arXiv:2509.10254): ultraexacting cardinals are equiconsistent with I0, exacting cardinals lie between I3 and I2, and I2 gives the consistency of Vopěnka's Principle + an exacting cardinal + the HOD Hypothesis.",
+  "January 2025 and February 2026: Blue–Larson–Sargsyan, 'Nairian Models' (arXiv:2501.18958) and a follow-up (arXiv:2602.13077): failure of square at all uncountable cardinals is weaker than a Woodin limit of Woodin cardinals; a forcing extension is reported in which every regular cardinal is omega-strongly measurable in HOD, with no extendible present (medium to low confidence on the second paper).",
+  "October 2025 and August 2026: Woodin's 25th Takagi Lectures (Tokyo) and the resulting paper in Japan. J. Math. 21 (2026) restate the program; the Ultimate-L Conjecture is still presented as open.",
+  "Autumn 2026 preprints surfaced by search with details unverified (low confidence): 'Compactness phenomena in HOD and the optimality of Magidor's covering theorem' (arXiv:2608.24190), 'Compactness beyond choice and HOD' (arXiv:2609.25291), 'The effects of forcing on exacting and ultraexacting cardinals' (arXiv:2609.32338; a snippet says the weak HOD Conjecture yields Lévy–Solovay-type theorems for exacting cardinals), 'On cover exacting cardinals' (arXiv:2611.20299), and a PNAS brief report 'Large infinities and definable sets' (doi:10.1073/pnas.2528175123)."
+ ],
+ "open_problems": [
+  "The Ultimate-L Conjecture: does ZFC prove that for every extendible delta there is a weak extender model N for the supercompactness of delta with N contained in HOD and N satisfying V = Ultimate-L?",
+  "The HOD Conjecture: does ZFC plus an extendible (or supercompact) cardinal prove there is a proper class of regular cardinals not omega-strongly measurable in HOD?",
+  "Is 'there is an extendible cardinal below an exacting cardinal' consistent with ZFC relative to large cardinals compatible with the Axiom of Choice? If so, the HOD and Ultimate-L Conjectures are false. Equivalently, are the relevant choiceless large cardinals consistent with ZF?",
+  "The inner model problem for one supercompact cardinal: prove iterability and comparison for fine-structural long-extender models at the finite levels of supercompactness. Unconditional iterability is currently known only up to a Woodin limit of Woodin cardinals.",
+  "Does V = Ultimate-L imply GCH, or must GCH be added as a separate clause?",
+  "Is the Ultrapower Axiom consistent with a supercompact cardinal? Does UA + the Ground Axiom + a supercompact cardinal imply V = Ultimate-L (Goldberg)? Under UA, is the second strongly compact cardinal supercompact?",
+  "Is there a Sigma^2_2 analogue of Sigma^2_1 absoluteness: under large cardinals, is ZFC + diamond Omega-complete for Sigma^2_2 (Steel, Woodin)?",
+  "The Omega Conjecture and the AD+ Conjecture in ZFC plus large cardinals. They are tied to both the earlier not-CH argument and the Ultimate-L program.",
+  "Does MM^{++} refute Axiom (*)^+ (Woodin 2025)? More broadly, is there a principled way to choose between V = Ultimate-L (CH) and MM^{++} or (*) (2^aleph_0 = aleph_2), given that each would be compatible with all large cardinals?",
+  "Justification: even if the Ultimate-L Conjecture is proved, on what grounds is V = Ultimate-L true and not merely a consistent, forcing-immune completion, as against Sealing-type or forcing-axiom scenarios? This is where 'resolving CH' ultimately rests."
+ ]
+}

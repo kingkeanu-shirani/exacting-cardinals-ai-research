@@ -1,0 +1,212 @@
+{
+ "script": "/root/.claude/projects/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/workflows/scripts/set-theory-attack-wave-wf_b726ce26-c28.js",
+ "transcripts": "/root/.claude/projects/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/subagents/workflows/<runId>/journal.jsonl",
+ "r1_saved": "scratchpad/r1/{attack_cover-upgrade,attack_choiceless-transfer,attack_ubh-uniqueness,referee_cover-upgrade}.json",
+ "runs": [
+  {
+   "task": "w2n2dbij0",
+   "run": "wf_b726ce26-c28",
+   "args": {
+    "routes": [
+     "embedding-uniqueness",
+     "zf-kunen-supercompact"
+    ]
+   }
+  },
+  {
+   "task": "w6p3ste3h",
+   "run": "wf_87a61d7b-066",
+   "args": {
+    "routes": [
+     "alternating-chains",
+     "length-omega-reduction"
+    ]
+   }
+  },
+  {
+   "task": "wjokaqp1h",
+   "run": "wf_b7011e48-d8c",
+   "args": {
+    "routes": [
+     "persistence-prove",
+     "persistence-refute"
+    ]
+   }
+  },
+  {
+   "task": "wc3kp5rsa",
+   "run": "wf_63f2381f-560",
+   "args": {
+    "routes": [
+     "cover-vs-ultra",
+     "exacting-limits"
+    ]
+   }
+  },
+  {
+   "task": "wy40rn8et",
+   "run": "wf_449731f5-4d4",
+   "args": {
+    "routes": [
+     "weak-cover-consistency",
+     "hod-properties"
+    ]
+   }
+  },
+  {
+   "task": "wscc1c0yj",
+   "run": "wf_0f75dfea-d2a",
+   "args": {
+    "routes": [
+     "ketonen-counting",
+     "abl-conjecture-6-9"
+    ]
+   }
+  },
+  {
+   "task": "w1vi7ptlg",
+   "run": "wf_1a283dc9-e3c",
+   "args": {
+    "routes": [
+     "far-side-structure",
+     "reflection-strengthening"
+    ]
+   }
+  },
+  {
+   "task": "wj8i710tf",
+   "run": "wf_05a232d0-bf6",
+   "args": {
+    "routes": [
+     "counterexample-normalization",
+     "strategy-without-uniqueness"
+    ]
+   }
+  },
+  {
+   "task": "wd0o4u9jy",
+   "run": "wf_e7b072e1-021",
+   "args": {
+    "referee": [
+     {
+      "key": "choiceless-transfer",
+      "file": "/tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/r1/attack_choiceless-transfer.json"
+     }
+    ]
+   }
+  },
+  {
+   "task": "wdem73ym6",
+   "run": "wf_b059b0a3-174",
+   "args": {
+    "referee": [
+     {
+      "key": "ubh-uniqueness",
+      "file": "/tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/r1/attack_ubh-uniqueness.json"
+     },
+     {
+      "key": "cover-upgrade",
+      "file": "/tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/r1/attack_cover-upgrade.json",
+      "lenses": [
+       "lit"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "task": "wo4dp4krp",
+   "run": "wf_88973034-f9b",
+   "args": {
+    "routes": [
+     "ground-reduction",
+     "weak-to-exact"
+    ]
+   }
+  },
+  {
+   "task": "wkpriuwp6",
+   "run": "wf_fc300449-496",
+   "args": {
+    "routes": [
+     "stacks-from-normal",
+     "closure-strengthening"
+    ]
+   }
+  },
+  {
+   "task": "wxfdpln0n",
+   "run": "wf_33153310-8f8",
+   "args": {
+    "routes": [
+     "strength-of-failure",
+     "weakest-sufficient-iterability"
+    ]
+   }
+  },
+  {
+   "task": "wran15c2a",
+   "run": "wf_57fa85ec-c65",
+   "args": {
+    "routes": [
+     "extendible-above-ultraexacting",
+     "merimovich-zfc-model"
+    ]
+   }
+  },
+  {
+   "task": "wj54hi4og (resumed after limit failure)",
+   "run": "wf_edba5152-91f",
+   "args": {
+    "routes": [
+     "homogeneously-berkeley"
+    ]
+   }
+  },
+  {
+   "task": "wi8fevujg",
+   "run": "wf_6fba2135-579",
+   "args": {
+    "routes": [
+     "abl-conjecture-6-9"
+    ]
+   }
+  },
+  {
+   "task": "w8e1k5ooq",
+   "run": "wf_25290ce3-3af",
+   "args": {
+    "routes": [
+     "exacting-limits"
+    ]
+   }
+  },
+  {
+   "task": "ww2ona4v9",
+   "run": "wf_f1b28389-080",
+   "args": {
+    "routes": [
+     "alternating-chains"
+    ]
+   }
+  },
+  {
+   "task": "w2pmrmlha",
+   "run": "wf_7c8b405a-f74",
+   "args": {
+    "routes": [
+     "goldberg-meets-trees"
+    ]
+   }
+  }
+ ],
+ "superseded": [
+  "wf_04233611-7a9 (R1 exacting, stopped)",
+  "wf_5db791da-412 (R1 iterability, stopped)",
+  "wf_7dfdd50b-c7e (ketonen prompt fixed, stopped)"
+ ],
+ "notes": [
+  "05:12 UTC: Fable usage limit rejected 4 agents (abl-conjecture-6-9 in wf_0f75dfea, exacting-limits in wf_63f2381f, alternating-chains in wf_87a61d7b, homogeneously-berkeley); those routes were relaunched as separate runs; do NOT resume the three original runs for those routes (would duplicate).",
+  "05:45 UTC: referee reports saved in scratchpad/w2/*.json (choiceless-transfer x2, ubh-uniqueness x2, cover-upgrade lit). New lead: Woodin Thm 3.4 / Goldberg Thm 3.5, 4.19 (uniq.txt) applied to branch embeddings -> route goldberg-meets-trees."
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "step_verdicts": [
+  {
+   "id": "K1",
+   "verdict": "sound",
+   "note": "Real theorem (Woodin, Suitable Extender Models I; Woodin-Davis-Rodriguez arXiv:1605.00613), stated in the standard form with 'regular kappa >= delta'. I am relying on memory plus a search snippet; the snippet's intro version says 'above delta', and I could not fetch the paper to confirm the kappa = delta case verbatim. Only P11 uses kappa = delta, and that case follows anyway: if delta is not omega-s.m. in HOD, then applying j: V_{lambda+1} -> V_{mu+1} (lambda in C^(2)) and HOD^{V_mu} subset HOD gives that j(delta) > delta is not omega-s.m. The three-way 'equivalently' in (a) is correct given the dichotomy and P5(a). Citation slip: arXiv:2411.03558 is Goldberg-Osinski-Poveda, not Goldberg-Poveda."
+  },
+  {
+   "id": "K2",
+   "verdict": "sound",
+   "note": "Covers (i)-(vi); (vii) is judged separately below. From memory: Fodor/Solovay; small forcing preserves extendibility; uniform definability of grounds (Fuchs-Hamkins-Reitz Thm 5, after Laver/Woodin) and parameter-free mantle; the collapse-absorption lemma (Jech 26.7; attributing it to Kripke is loose but harmless) and HOD^{V[H]} subset HOD^V for weakly homogeneous OD forcing; Woodin's consequences of V = Ultimate-L (CH, V = HOD, no proper grounds); Usuba's theorem that an extendible makes the mantle a ground. All correctly stated with the right hypotheses. I cannot confirm the theorem numbers."
+  },
+  {
+   "id": "K2(vii)",
+   "verdict": "unverifiable",
+   "note": "Aguilera-Bagaria-Luecke. My search confirmed only at slide/abstract level: Luecke's slides state an exacting lambda is singular and regular in HOD_{V_lambda} (Goldberg's slides say 'regular in HOD'), and that a super Reinhardt cardinal yields a ZFC model with an exacting cardinal above an extendible. The paper's abstract says only 'certain large cardinals beyond choice'. I could not check the paper itself. Used only in the hardness discussion, so no proof step depends on it."
+  },
+  {
+   "id": "P1",
+   "verdict": "sound",
+   "note": "Checked line by line. Fineness plus delta-completeness puts {tau : sigma subset tau} in U, and it meets N cap P_delta(gamma). The cofinality corollary is right. This is Woodin's delta-cover property for weak extender models."
+  },
+  {
+   "id": "P2",
+   "verdict": "sound",
+   "note": "Checked. T is OD so in HOD; the 'unbounded coordinate' claim uses mu < kappa and kappa-completeness of the club filter correctly; Fodor in V applied to a function in HOD gives fibres that lie in HOD; Gamma is an OD set of ordinals. Standard Solovay splitting run inside HOD. Cosmetic point: the definition of omega-strongly measurable needs lambda >= 1 (lambda = 0 makes it vacuous)."
+  },
+  {
+   "id": "P3",
+   "verdict": "sound",
+   "note": "Checked all four parts. F and the set of atoms are OD subsets of HOD; the binary splitting tree is built in HOD; level lambda has at most |(2^lambda)^HOD| < kappa nodes, so a stationary branch exists and yields lambda disjoint stationary sets in HOD. This is Woodin's lemma. The author stops short of the standard extra fact that each atom's ultrafilter is normal in HOD (Fodor in V applied to a regressive f in HOD)."
+  },
+  {
+   "id": "P4",
+   "verdict": "sound",
+   "note": "Correct via Fodor + P2 + P3(1). It is strictly weaker than what normality of the atom measures gives immediately: club-many alpha < kappa of cofinality omega are inaccessible (indeed Mahlo and more) in HOD."
+  },
+  {
+   "id": "P5",
+   "verdict": "sound",
+   "note": "(a) Correct: P1 gives cf^HOD(alpha) < delta for every alpha of cofinality omega, then Fodor and P2. Correctly restricted to kappa > delta. Uses N subset HOD, not K1. (b) Correct given K1 and P4."
+  },
+  {
+   "id": "P6",
+   "verdict": "sound",
+   "note": "Checked. A_alpha is an OD set of ordinals, hence in HOD and stationary; the atom property makes B_{i(alpha)} minus A_alpha nonstationary; pigeonhole on i over kappa many alpha; a union of rho^+ < kappa nonstationary sets is nonstationary; the final pigeonhole on |Pp| <= rho < rho^+ contradicts disjointness. No gap. It is Vopenka's genericity argument in disguise: s* is generic over HOD for the rho^+-c.c. algebra of OD subsets of Pp."
+  },
+  {
+   "id": "P7",
+   "verdict": "sound",
+   "note": "Correct: reflection gives a defining V_theta, Pp is OD of size <= |V_{rk(x)+1}|, then P6. The W[g] corollary is right. The L(R)[G] sanity check is right (HOD^{L(R)[G]} = HOD^{L(R)}, and the club filter on omega_1 is an ultrafilter on sets in L(R)). Not new in substance: V = HOD_{x} for a set x iff V is a set-generic extension of HOD (Vopenka), and then HOD has the cover property for large kappa. Consistent with Blue-Larson-Sargsyan: their model cannot be HOD_{x}."
+  },
+  {
+   "id": "P8",
+   "verdict": "sound",
+   "note": "Both directions check. Forward: Pp = {s^{r'}} is OD in V[G], small, and contains a sequence of V-stationary sets that stay stationary because |P| < kappa; then P6 and K1 in V[G]. Backward: absorb into Col(omega,|P|), apply the forward direction to V[G], then P4 in V with HOD^{V[H]} subset HOD^V gives the contradiction. Per a search snippet, Woodin-Davis-Rodriguez already state that alternative (2) of the dichotomy is absolute for forcing, so this re-proves a known remark."
+  },
+  {
+   "id": "P9",
+   "verdict": "sound",
+   "note": "I checked the cardinal arithmetic factor by factor: the bound on |QQ_{<alpha}|, closure of QQ_{>alpha}, the chain condition and collapse behaviour of Add(theta^+, nu), the nice-name count for the small factor, and preservation of the list of strong limits. Parameter-free definability of A follows, and the omega_2 Cohen reals land in HOD. Correct. Standard McAloon-style coding."
+  },
+  {
+   "id": "P10",
+   "verdict": "sound",
+   "note": "(a) follows from P8, P9 and Woodin's 'V = Ultimate-L implies CH'. (b) The X_q argument is correct (|g| < delta and delta-completeness); U cap N[c] is definable in N[c] from U cap N and g. The closing consequence needs c not in N, and the weak Sigma_2-definability clause is not checked (the author says 'clause (i)-type'). The slogan that the weak-extender property 'carries no canonical content' is already witnessed by N = V."
+  },
+  {
+   "id": "P11",
+   "verdict": "sound",
+   "note": "Correct. OD is Sigma_2, so HOD^{V_lambda} = HOD cap V_lambda for lambda in C^(2); j(HOD cap V_lambda) = HOD^{V_mu} subset HOD, and non-existence of a partition passes to the smaller model. Trivial, and weaker than the literature: by Goldberg's strongly-compact dichotomy, on the far side all sufficiently large regular cardinals are omega-strongly measurable in HOD (from memory, the threshold is below delta)."
+  },
+  {
+   "id": "P12",
+   "verdict": "sound",
+   "note": "Correct, immediate from Usuba plus P7: V = M[g] with M parameter-free definable, so V = HOD_{(y,g)}. Equivalent to: under an extendible, if V is a set-generic extension of its HOD then side (a) holds."
+  },
+  {
+   "id": "G1",
+   "verdict": "unverifiable",
+   "note": "Correctly labelled as an unproved gap. This is Woodin's HOD Conjecture in its extendible form, open. The statement is precise and the listed reformulations are correct given K1, P5(b), P6 (for the third, restrict the OD family to its members that are kappa-sequences of pairwise disjoint sets). Nothing in the attempt bears on its truth."
+  },
+  {
+   "id": "G2",
+   "verdict": "unverifiable",
+   "note": "Correctly labelled as a gap; no candidate N is offered, so the iterability question never arises. One stated worry is unnecessary: an extendible delta gives a proper class of Woodin cardinals above delta in V, and by Woodin's universality theorem (weak extender models inherit large cardinals above delta, via delta-cover and delta-approximation) these are Woodin in N. That is from memory. The real content of G2 is the Sigma_2-reflection clause, which requires fine structure and iterability at the level of a supercompact; no unconditional theory exists there."
+  }
+ ],
+ "is_complete_proof": false,
+ "gap_diagnosis_correct": true,
+ "gap_notes": "The attempt claims no proof, and that is accurate. G1 is the first unproved statement on the HOD route, it is stated precisely, and it is exactly the HOD Conjecture (extendible form), which is open.\n\nQualifications to the diagnosis:\n1. G1 is a necessary consequence of the conjecture, not a step toward it. Woodin's programme goes the other way: build N, then deduce G1 by universality. Proving G1 would leave essentially all of the difficulty in G2 (a canonical, iterable N with a supercompact). The attempt does say this.\n2. The hardness explanation is accurate where I can check it. P4 and P6 correctly show that Solovay splitting and small-parameter variants fail on side (b). The reflection remarks are right. The exacting-cardinal constraint is correctly used: an exacting lambda above an extendible is singular in V and regular in HOD, so side (b) holds. The 'super Reinhardt' hypothesis is confirmed only from talk slides. The Blue-Larson-Sargsyan model (arXiv:2602.13077, abstract seen via search) does show ZFC alone cannot prove the HOD Hypothesis.\n3. Omissions. Goldberg's equivalents are not mentioned (the HOD Hypothesis holds iff every regular cardinal above the first strongly compact carries an OD omega-Jonsson algebra; the strongly-compact dichotomy). Neither is the Aguilera-Bagaria-Goldberg-Luecke follow-up 'Large cardinals beyond HOD' (arXiv:2509.10254). Normality of the atom measures is missed. The remark that the Vopenka algebra 'gives no covering' is right in general, but P7 is exactly the case where it does.\n4. Sanity constraints. No argument here derives the HOD Hypothesis from an extendible, so nothing has to break without one, and nothing claims to refute an exacting cardinal above an extendible. P7 uses no large cardinal, but its hypothesis V = HOD_{x} fails in every known or putative counterexample, so there is no conflict. No N is constructed, so there is no iterability claim to audit.\n\nVerification limits: 4 searches used. www.math.cmu.edu and ar5iv.labs.arxiv.org are not reachable from this session (they would have to be allowed in its network settings), so the Woodin-Davis-Rodriguez statements rest on memory and search snippets.\n\nSources (search results):\n- https://arxiv.org/abs/2411.11568v4\n- https://www.helsinki.fi/assets/drupal/2025-08/8WGDST_Luecke.pdf\n- https://math.berkeley.edu/~goldberg/Slides/CoverExact.pdf\n- https://arxiv.org/html/2509.10254v1\n- https://arxiv.org/abs/2602.13077\n- https://www.math.cmu.edu/users/eschimme/Appalachian/WoodinDavisRodriguez.pdf\n- https://arxiv.org/pdf/2107.00513\n- https://arxiv.org/html/2411.03558v1\n- https://arxiv.org/pdf/1911.04568",
+ "salvage_verdicts": [
+  {
+   "claim": "P1: weak extender models have the delta-cover property for sets of ordinals",
+   "verdict": "correct_and_known",
+   "note": "Woodin's covering lemma for weak extender models (Woodin-Davis-Rodriguez section 3). The proof given is the standard one."
+  },
+  {
+   "claim": "P2: a stationary set of cofinality-omega points with constant HOD-cofinality mu < kappa gives kappa disjoint stationary sets in HOD",
+   "verdict": "correct_and_known",
+   "note": "Solovay splitting carried out inside HOD. Standard; it is how the cover property is shown to defeat omega-strong measurability in Woodin's and Goldberg's work."
+  },
+  {
+   "claim": "P3: omega-strong measurability gives fewer than lambda atoms and measurability of kappa in HOD",
+   "verdict": "correct_and_known",
+   "note": "Woodin's lemma. The atom decomposition also appears in Ben-Neria-Hayut's analysis (from memory). The author omits that the atom measures are normal in HOD."
+  },
+  {
+   "claim": "P4: omega-strongly measurable kappa has club-many cofinality-omega points regular in HOD",
+   "verdict": "correct_and_known",
+   "note": "Immediate from normality of the atom measures, which gives more: those points are inaccessible, even Mahlo, in HOD."
+  },
+  {
+   "claim": "P5: N subset HOD a weak extender model implies no regular kappa > delta is omega-s.m.; the conjecture implies the HOD Conjecture; side (a) iff stationarily many cofinality-omega alpha are singular in HOD",
+   "verdict": "correct_and_known",
+   "note": "That the Ultimate-L Conjecture implies the HOD Conjecture is Woodin's observation. The equivalence in (b) is the cover-property form of the dichotomy (compare Goldberg's 'HOD has the kappa-cover property'). The direct proof is clean but routine."
+  },
+  {
+   "claim": "P6: a small OD family containing one good kappa-partition refutes omega-strong measurability",
+   "verdict": "correct_possibly_new",
+   "note": "The proof is correct. I know no reference for this exact wording, but the novelty is negligible: it is a three-line corollary of Vopenka's theorem plus Woodin's lemma (s* is generic over HOD for a rho^+-c.c. forcing). Folklore-level."
+  },
+  {
+   "claim": "P7: V = HOD_{x} for a set x implies the HOD Hypothesis; it holds in set-generic extensions of models of V = HOD; size restriction needed",
+   "verdict": "correct_and_known",
+   "note": "Correct. It is equivalent to the folklore fact that the HOD Hypothesis holds whenever V is a set-generic extension of HOD (V = HOD_{x} iff V = HOD[G] for set-generic G, by Vopenka). I have no page reference, so treat 'known' as folklore. Useful as a constraint: every counterexample universe, including the Blue-Larson-Sargsyan model and any exacting-above-extendible model, is not set-generic over its HOD."
+  },
+  {
+   "claim": "P8: under an extendible delta, the side of the dichotomy is invariant under forcing in V_delta",
+   "verdict": "correct_and_known",
+   "note": "The proof here is correct. A search snippet of Woodin-Davis-Rodriguez states that alternative (2) of the dichotomy holds in V iff it holds in generic extensions by a poset P, so this is already recorded. I could not open the paper to confirm exact scope or proof."
+  },
+  {
+   "claim": "P9: a small set forcing after which HOD fails CH",
+   "verdict": "correct_and_known",
+   "note": "McAloon-style continuum-pattern coding; standard. The GCH-free bookkeeping here is correct, and I checked it factor by factor."
+  },
+  {
+   "claim": "P10: on side (a), HOD can be a weak extender model yet fail V = Ultimate-L after small forcing; N[c] is a weak extender model for small generic c",
+   "verdict": "correct_and_known",
+   "note": "(a) is an immediate corollary of P8, P9 and Woodin's CH theorem; it is why the conjecture asks for N inside HOD and not N = HOD. (b) is a routine Levy-Solovay-type lift. No specific reference, but neither part would be accepted as new."
+  },
+  {
+   "claim": "P11: on side (b), measure-one many kappa < delta are omega-strongly measurable in HOD",
+   "verdict": "correct_and_known",
+   "note": "Trivial reflection (Sigma_3-correctness of V_delta already gives unboundedly many). Superseded by Goldberg's theorem that on the far side of the strongly-compact dichotomy all sufficiently large regular cardinals are omega-strongly measurable in HOD (from memory)."
+  },
+  {
+   "claim": "P12: extendible plus mantle = HOD_{y} of the mantle implies side (a)",
+   "verdict": "correct_possibly_new",
+   "note": "Correct, a one-line corollary of Usuba's theorem and P7. I have not seen it stated. Equivalent to: under an extendible, if V is a set-generic extension of its own HOD then the HOD Hypothesis holds. Mild interest as a constraint: on side (b) the mantle is not HOD_{y} for any y."
+  }
+ ],
+ "overall": "This is not a proof of the Ultimate-L Conjecture or of any part of it, and it does not claim to be. Its self-assessment of \"no progress\" is accurate.\n\nI checked every \"proved_here\" step line by line and found no mathematical error. P1 to P12 are correct ZFC lemmas, or correct given the cited theorems. The cited theorems are real and correctly stated, with two caveats: the exacting-cardinal details rest on talk slides, and arXiv:2411.03558 is by Goldberg, Osinski and Poveda.\n\nAlmost nothing is new:\n- **P1 to P5** are Woodin's cover lemma, Solovay splitting inside HOD, and Woodin's measurability lemma. P4 is weaker than the standard normality consequence.\n- **P6 and P7** are Vopenka's theorem in disguise: V = HOD_{x} exactly when V is a set-generic extension of HOD.\n- **P8** re-proves a forcing-absoluteness remark already in Woodin-Davis-Rodriguez.\n- **P9 and P10** are standard coding and its obvious corollary.\n- **P11** is superseded by Goldberg's dichotomy.\n\nWhat survives is expository. P6, P7 and P12 give a clean constraint: any universe where the HOD Hypothesis fails is not a set-generic extension of its HOD, and under an extendible its mantle is not HOD_{y} of itself. That covers side (b), an exacting cardinal above an extendible, and the Blue-Larson-Sargsyan model. P9 and P10 verify explicitly that N cannot be HOD in general.\n\nThe gap diagnosis is right. G1 is the open HOD Conjecture, and any proof of it would have to refute a choiceless large-cardinal theory. G2 holds the inner-model-theoretic core and is untouched. The sanity constraints hold vacuously: no step uses the extendible to produce an ordinal definable object, and no N is constructed."
+}

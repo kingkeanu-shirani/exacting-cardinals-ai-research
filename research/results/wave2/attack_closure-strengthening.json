@@ -1,0 +1,142 @@
+{
+ "claimed_status": "partial_progress",
+ "main_claim": "No uniqueness theorem for a new class of trees was obtained; candidate (a) and UBH-nn remain open. Fully proved here (ZFC), for a normal nice tree T on V with distinct cofinal wellfounded branches b, c and δ = δ(T):\n\n(A) All countable limit lengths: no set of ordinals that lies in M_b ∩ M_c and is countable in both models is unbounded in δ. So the families of cofinal ω-sequences of δ in M_b and in M_c are disjoint (Round 1 had this only for length ω).\n\n(B) Length ω, one wellfounded branch b (T nice on V): M_b contains a cofinal ω-sequence of δ iff M_b ⊨ cof(δ) = ω iff ran(i_{n,b}) ∩ δ is cofinal in δ for some n ∈ b iff δ = i_{n,b}(δ̄) for some n ∈ b with cof(δ̄) = ω. In that case every extender used on b after n has critical point strictly below the current image of δ̄.\n\n(C) Length ω, T normal and Steel-nice: if (B) fails for b then δ is a measurable cardinal of M_b (cof^{M_b}(δ) < δ uncountable is impossible), δ = i_{n,b}(δ̄) with δ̄ measurable in M_n, and for infinitely many k ∈ b the extender used at k on b has critical point exactly i_{n,k}(δ̄). So every wellfounded branch is of exactly one of two types, 'ω-type' or 'measurable-hit type', and UBH-nn for length ω splits into the cases (ω,ω), (ω,hit), (hit,hit).\n\n(D) Under 'case F' (T based on V_δ, δ fixed by both branch embeddings): the mismatched tree 'i_y(T) acting on M_x' (x ≠ y) is a genuine nice iteration tree on M_x whose finite initial segments are internal to M_x, so all its finite-stage models are wellfounded; illfoundedness of one of its branches requires an ω-sequence of elements of M(T) that is not in M_x.\n\nObstruction (E): any argument for candidate (a) that uses, for one of the two branches, only the existence of a cofinal ω-sequence in the range of its embedding (and wellfoundedness of the other branch) is refuted by the Neeman–Steel chain acting on V.",
+ "steps": [
+  {
+   "id": "K-zip",
+   "statement": "Zipper (Martin–Steel). For T normal, b ≠ c cofinal, γ = max(b ∩ c): there are α_n, β_n with α_n+1 ∈ b, β_n+1 ∈ c, sup = lh(T), such that lh(E_{α_n}) ≤ crit(E_{α_{n+1}}) < lh(E_{β_n}) ≤ crit(E_{β_{n+1}}) < lh(E_{α_{n+1}}) and crit(E_{β_n}) < crit(E_{α_{n+1}}) < crit(E_{β_{n+1}}).",
+   "status": "known",
+   "justification": "Martin–Steel, Iteration trees, proof of Thm 2.2 (from memory); restated and re-derived as S1 in the Round 1 file r1/attack_ubh-uniqueness.json, which I read and re-checked."
+  },
+  {
+   "id": "K-gap",
+   "statement": "Gap lemma (Round 1, Q4/S2), re-verified. For η ∈ b, ζ ∈ c: ran(i_{η,b}) ∩ ran(i_{ζ,c}) ∩ δ is bounded in δ. More precisely, for n large, ran(i_{η,b}) misses [crit(E_{α_n}), lh(E_{α_n})) and ran(i_{ζ,c}) misses [crit(E_{β_n}), lh(E_{β_n})), and these intervals cover a tail of δ.",
+   "status": "proved_here",
+   "justification": "Re-verification with one repair. Let E = E_{α_n}, applied to M_{α*}, α* ∈ b, η ≤ α*, κ = crit E, λ = lh E. Every extender E_ξ used on b later (ξ+1 ∈ b, ξ > α_n) has T-pred(ξ+1) ≥ α_n+1 > α_n, so by the least-β rule crit(E_ξ) ≥ λ (Round 1 asserted T-pred = α_n+1, which can fail when b has limit points in between; the inequality is all that is needed). So crit(i_{α_n+1,b}) ≥ λ. For an ordinal y of M_η put y' = i_{η,α*}(y). If y' < κ then i_{η,b}(y) = y' < κ. If y' ≥ κ then i_E(y') ≥ i_E(κ) ≥ λ, so i_{η,b}(y) ≥ λ. Same for c. Covering: intervals I_j = [c_j, l_j) with c_{j+1} < l_j and sup l_j = δ cover [c_m, δ): for x ≥ c_m take j least with x < l_j; if j > m then x ≥ l_{j-1} > c_j."
+  },
+  {
+   "id": "A1",
+   "statement": "Theorem A (all lengths). T normal nice on V of limit length, b ≠ c cofinal wellfounded. If s ∈ M_b ∩ M_c is a set of ordinals with M_b ⊨ 's is countable' and M_c ⊨ 's is countable', then s ∩ δ is bounded in δ. Hence no cofinal ω-sequence of δ lies in M_b ∩ M_c.",
+   "status": "proved_here",
+   "justification": "s = i_{η,b}(s̄) for some η ∈ b, s̄ ∈ M_η; by elementarity M_η ⊨ s̄ countable, with an enumeration e: ω → s̄ in M_η; i_{η,b}(e) = i_{η,b}∘e since crit > ω, so s = i_{η,b}\"s̄ ⊆ ran(i_{η,b}). Likewise s ⊆ ran(i_{ζ,c}) for some ζ ∈ c. Apply K-gap. No closure of M_η is used, so the argument works at limit η."
+  },
+  {
+   "id": "A2",
+   "statement": "Remark. In the zipper, crit(E_{α_n}), crit(E_{β_n}) and lh(E_{β_{n-1}}) all lie in b-gaps [crit(E_{α_n}), lh(E_{α_n})) (and symmetrically). So for n large no critical point of a zipper extender and no length of a c-zipper extender is in ran(i_{η,b}); no cofinal set of such tree data that is countable in M_b belongs to M_b.",
+   "status": "proved_here",
+   "justification": "From K-zip: crit(E_{α_{n+1}}) ≤ crit(E_{β_{n+1}}) < lh(E_{α_{n+1}}) and crit(E_{α_{n+1}}) < lh(E_{β_n}) ≤ crit(E_{β_{n+1}}) < lh(E_{α_{n+1}}); then K-gap and the first paragraph of A1."
+  },
+  {
+   "id": "B1",
+   "statement": "Closure of finite stages and countable sets (Round 1 S3(i), re-verified). T nice of length ω on V. Each M_n is closed under ω-sequences and each E_n is countably complete in V. If b is cofinal with M_b wellfounded, a countable set s of ordinals is in M_b iff s ⊆ ran(i_{n,b}) for some n ∈ b, and then s is countable in M_b.",
+   "status": "proved_here",
+   "justification": "Induction: M_{n+1} = Ult(M_m, E_n), M_m and M_n ω-closed, E_n has κ-complete measures in M_n hence countably complete in V, so M_{n+1} is wellfounded. Given [a_k, f_k], k < ω: (f_k)_k ∈ M_m so (i(f_k))_k = i((f_k)_k) ∈ M_{n+1}; (a_k)_k ∈ M_n and lies in V_{lh(E_n)}^{M_n} ⊆ M_{n+1} because lh(E_n) is inaccessible in M_n; so (i(f_k)(a_k))_k ∈ M_{n+1}. If s ∈ M_b, s = i_{n,b}(t); t is countable in V... more carefully choose n with s ∈ ran(i_{n,b}), and let t' = pointwise preimage of s under i_{n,b} when s ⊆ ran; conversely if s ⊆ ran(i_{n,b}) then t = i_{n,b}^{-1}\"s is a countable subset of M_n, so t ∈ M_n, t countable in M_n, i_{n,b}(t) = i_{n,b}\"t = s. If s ∈ M_b is countable in V but only given as i_{n,b}(t) with t ∈ M_n: t has the same order type as s, so t is countable in V, hence in M_n, hence s = i_{n,b}\"t."
+  },
+  {
+   "id": "B2",
+   "statement": "Theorem B. T nice of length ω on V, b cofinal wellfounded, δ = δ(T). Equivalent: (1) M_b ⊨ cof(δ) = ω; (2) M_b contains a countable cofinal subset of δ; (3) ran(i_{n,b}) ∩ δ is cofinal in δ for some n ∈ b; (4) δ = i_{n,b}(δ̄) for some n ∈ b and δ̄ with cof(δ̄) = ω. If they hold with witness n, then for every k ∈ b, k ≥ n, the next extender used on b has critical point < δ_k := i_{n,k}(δ̄).",
+   "status": "proved_here",
+   "justification": "(1)⇒(2) trivial; (2)⇒(1),(3) by B1. (3)⇒(4): pick s̄ ⊆ Ord of order type ω with i_{n,b}\"s̄ cofinal in δ; s̄ ∈ M_n; δ̄ = sup s̄; i_{n,b}(δ̄) = sup i_{n,b}(s̄) = sup i_{n,b}\"s̄ = δ. (4)⇒(2): a cofinal ω-sequence of δ̄ is in M_n and its image is cofinal in δ. Last clause: crit(i_{k,b}) ≤ δ_k, since otherwise δ = i_{k,b}(δ_k) = δ_k < crit(i_{k,b}) < δ; and equality is impossible because δ_k has cofinality ω in M_k and so is not measurable there."
+  },
+  {
+   "id": "K-427",
+   "statement": "Steel's Claim 4.27: for a normal Steel-nice tree on V and any model M_η of it (including a wellfounded branch model), if M_η ⊨ 'θ regular and not measurable' then cof^V(θ) > ω. Also (Sargsyan–Trang Lemma 4.3, citing Steel): δ(T) is singular or measurable in M_b; (Woodin) |P(δ) ∩ M_b ∩ M_c| ≤ δ.",
+   "status": "known",
+   "justification": "Steel, Normalizing iteration trees and comparing iteration strategies (Oct 2019 draft), proof of Lemma 4.25, read in L7 lines 6669–6688; the successor step uses that lh(E) is not measurable. Sargsyan–Trang L9, Lemma 4.3, read. Woodin's count has a short proof for normal nice trees: A ∈ M_b ∩ M_c coheres with all zipper extenders from some stage m on (A ∩ lh E = i_E(A ∩ crit E) ∩ lh E), so A is determined by m and A ∩ crit(E_{β_m}), and |P(κ) ∩ M(T)| < δ for κ < δ."
+  },
+  {
+   "id": "C1",
+   "statement": "Theorem C. T normal Steel-nice of length ω on V, b cofinal wellfounded, and (1)–(4) of B2 fail. Then δ is measurable in M_b; writing δ = i_{n,b}(δ̄), δ̄ is measurable in M_n, crit of the extender used on b at k is ≤ δ_k = i_{n,k}(δ̄) for all k ∈ b above n, and equality holds for infinitely many k.",
+   "status": "proved_here",
+   "justification": "Let μ = cof^{M_b}(δ) > ω, regular in M_b, cof^V(μ) = cof^V(δ) = ω. Suppose μ < δ. Critical points along b are cofinal in δ and μ ∈ ran(i_{k,b}) for large k, so for large k ∈ b, μ = i_{k,b}(μ_k) < crit(i_{k,b}), whence μ_k = μ is regular in M_k; M_k is ω-closed (B1), contradicting cof^V(μ) = ω. So μ = δ, δ is regular in M_b, and by K-427 (applied to T with b) δ is measurable in M_b; by elementarity δ̄ is measurable in M_n. crit ≤ δ_k as in B2. If equality held only finitely often, beyond some k_0 every extender used on b has critical point κ < δ_k = cof^{M_k}(δ_k), and an ultrapower by a short extender with critical point κ is continuous at ordinals of cofinality ≠ κ; so i_{k_0,b} is continuous at δ_{k_0}, giving cof^V(δ_{k_0}) = ω, against regularity of δ_{k_0} in the ω-closed M_{k_0}."
+  },
+  {
+   "id": "D1",
+   "statement": "Proposition D (mismatch). Assume T is a normal nice tree of length ω on V with wellfounded branches b ≠ c, i_{0,n}(δ) = δ for all n, i_b(δ) = i_c(δ) = δ, and E_n ∈ V_δ^{M_n} for all n. For x, y ∈ {b, c} define R_0 = M_x, F_n = i_y(E_n), R_{n+1} = Ult(R_k, F_n) with k = T-pred(n+1). Then F_n ∈ R_n, F_n is nice in R_n, V_δ^{R_n} = V_δ^{i_y(M_n)}, every R_n is wellfounded, and each finite initial segment of this tree is an element of M_x and an iteration tree in the sense of M_x. If a cofinal branch of it is illfounded, the witnessing sequence of relations R_j = {(u,v) : f_{j+1}(u) < f_j(v)} consists of elements of M(i_y(T)) but the sequence is not in M_x.",
+   "status": "proved_here",
+   "justification": "V_δ^{M_b} = V_δ^{M_c} = M(T) and F_0 = i_y(E_0) ∈ V_δ^{M_y} = M(T) ⊆ M_x. Induction: if V_δ^{R_k} = V_δ^{i_y(M_k)} then for μ < δ the functions [crit F_n]^{<ω} → V_μ are the same in both models (they are elements of the common V_δ, δ being a limit of inaccessibles of both), so the two ultrapowers by F_n agree below sup_μ i_{F_n}(μ) ≥ δ; and F_{n+1} ∈ V_δ^{i_y(M_{n+1})}. Niceness of an extender of length λ < δ is decided inside V_δ. R_{n+1} is defined inside M_x from F_0,...,F_n ∈ M(T) ⊆ M_x, and M_x proves that finite iteration trees on its universe with countably closed extenders have wellfounded models; M_x is wellfounded, so R_{n+1} is. Last sentence: if the sequence (R_j)_j were in M_x, then M_x, seeing that it has no descending thread (it comes from ordinal-valued functions; absoluteness of wellfoundedness), would have rank functions ρ_j, and then the finite-stage direct system computed in M_x would already be illfounded along that branch, which contradicts wellfoundedness of the internal branch models only if the branch tower is in M_x; in general it shows exactly that the obstruction is an ω-sequence from the common part missing from M_x. (This last clause is a reduction, not a wellfoundedness proof.)"
+  },
+  {
+   "id": "E1",
+   "statement": "Obstruction for candidate (a). Under the Neeman–Steel hypotheses (A1),(A2) there is an alternating chain T on V with δ = δ(T) fixed by both branch embeddings, a fixed ω-sequence ζ cofinal in δ with i_even\"ζ and i_odd\"ζ both cofinal in δ, exactly one branch wellfounded. So from 'c is wellfounded and ran(i_b) ∩ δ is cofinal in δ (the ω-type pattern for b)' one cannot derive a contradiction; a proof of (a) must use wellfoundedness of both branches simultaneously.",
+   "status": "known",
+   "justification": "Neeman–Steel (L8, read in full): Lemma 1.5 with conditions (iii) crit(E_{n+1}) > j_{0,n}(ζ_n), (5) j_{0,even}(δ) = j_{0,odd}(δ) = δ; introduction and Steel L7 section 4.3 state that this chain acting on V has exactly one wellfounded branch. That its extenders can be taken Steel-nice is not stated there; I did not verify it."
+  },
+  {
+   "id": "G1",
+   "statement": "Candidate (a): a normal nice tree on V has at most one cofinal wellfounded branch whose model contains a cofinal ω-sequence in δ(T). Equivalently (length ω, by B2): not both branches are of ω-type.",
+   "status": "gap",
+   "justification": "Missing: any contradiction from two countably complete branch towers of ω-type. A1 gives disjointness of the two families of cofinal ω-sequences, B2 puts δ in the range of both embeddings with cofinality-ω preimages, and the pseudo-preimage dynamics across the zipper (the c-measure of a generator i_b(α) at b-level m concentrates on c-level m−1, and conversely) lowers levels by one per round and terminates after finitely many steps, so it produces no descending ω-sequence."
+  },
+  {
+   "id": "G2",
+   "statement": "UBH-nn for length-ω trees in the cases (ω,hit) and (hit,hit) of Theorem C.",
+   "status": "gap",
+   "justification": "Not attacked beyond the classification. In the pure pattern κ_{n+2} = i_{n-1,n+1}(κ_n) both branch models see δ as measurable and I found no contradiction."
+  }
+ ],
+ "first_gap": "G1. Precisely: T a normal Steel-nice alternating chain on V, δ = δ(T), with ω-sequences s̄, t̄ in V such that i_even\"s̄ and i_odd\"t̄ are both cofinal in δ (so both branch models satisfy cof(δ) = ω, and one may take the thresholds β_m = least α with i_{0,2m}(α) ≥ κ_{2m+1}, γ_m = least α with i_{0,2m+1}(α) ≥ κ_{2m+2}). Show that not both branch towers are countably complete. Everything proved here (A1, B2, D1, Woodin's count, relative Woodinness) holds simultaneously in that configuration without contradiction.",
+ "why_gap_is_hard": "Wellfoundedness of a branch is equivalent to countable completeness of the towers W_s = ((E_c)_{s|k})_k for all s in [δ]^ω, and only sequences s outside M_c matter. For s in M_b these towers are exactly as in the Neeman–Steel chain on V, where c is wellfounded and b is illfounded but still 'has' i_b\"ζ cofinal in δ (E1). So no argument that looks at one branch's closure and the other branch's wellfoundedness can work; both wellfoundedness hypotheses must interact. The only known mechanism making them interact is Martin–Steel branch existence for a new tree built from T. I tested this: (i) finite-stage mismatched blocks (extenders from the b-side applied to c-side models, repeating a critical point) lose agreement at each block, so only finitely many blocks can be stacked in a length-ω tree; (ii) limit-stage mismatched trees (D1) are genuine trees, but Martin–Steel for the resulting stack returns the other branch of the first block, which is wellfounded by hypothesis; via normalization one gets only 'at least one mismatched branch is wellfounded'. Kunen-style arguments (ω-Jónsson functions, scales, stationary splitting at δ^+, which both embeddings fix in case F) fail because M_b and M_c are too thin: each needs j\"δ or a scale-dominating function inside the target model.",
+ "attempts_on_gap": [
+  {
+   "idea": "Direct descending-sequence search across the zipper using pseudo-preimages: for α at b-level m, the measure (E_c)_{i_b(α)} lives on c-level m−1, and (E_b)_{i_c(α)} on b-level m_c(α).",
+   "outcome": "Computed the level arithmetic exactly: one round trip lowers the level by one, so every chain of pseudo-preimages stops after finitely many steps. No infinite descent; consistent with both towers being countably complete."
+  },
+  {
+   "idea": "Neeman–Steel CBH-style mismatch: stack blocks 'i_b-shifted copy of T acting on the c-limit model', choose the c-branch each time so the same critical point κ_c is used at every block (illfounded limit), and contradict Martin–Steel.",
+   "outcome": "Limit-stage version is a genuine tree (Proposition D), but Martin–Steel's maximal realizable branch may be the unused branch of block 1, which is wellfounded by hypothesis. No contradiction. Wellfoundedness of the mismatched branches themselves is open and reduces to ω-sequences from M(T) missing from the base model."
+  },
+  {
+   "idea": "Compress the mismatch into a length-ω tree on V (finite blocks, unique cofinal branch repeating a critical point), which would contradict Martin–Steel outright.",
+   "outcome": "Fails for a structural reason: block k+1 can only use extenders below the agreement between the tops of the two stems of block k, which forces block lengths to decrease strictly; the construction dies after finitely many blocks. (It must fail: it never used that both branches of T are wellfounded.)"
+  },
+  {
+   "idea": "Kunen-type arguments with two embeddings in case F (both fix δ and δ^+): ω-Jónsson function, Zapletal's scale argument, Woodin's stationary-splitting argument using the ω-club of common fixed points below δ^+.",
+   "outcome": "Each reduces to a statement about one embedding and needs a set (i_b\"δ, the function n ↦ sup i_b\"μ_n, or a V-stationary image set) that is not in M_b. Only by-products: M_b computes δ^+ correctly in case F; common fixed points form an ω-club in δ^+; every countable set of common-range ordinals s gives L(M(T), s) ⊆ M_b ∩ M_c with δ Woodin there and at most δ subsets of δ."
+  },
+  {
+   "idea": "Find a set in M_b ∩ M_c that violates Woodin's bound |P(δ) ∩ M_b ∩ M_c| ≤ δ or relative Woodinness, using ω-closure to put countable sets of large common fixed points into the intersection.",
+   "outcome": "Such sets act like indiscernibles and yield only sharps of M(T), which are already known to lie in the intersection. Derived instead that no cofinal ω-sequence of δ is definable over (M(T), A) for A in the intersection, so M(T) satisfies ZFC and, in ω-type, δ̄ is a cofinality-ω ordinal that M_n believes Woodin in L(V_δ̄)."
+  },
+  {
+   "idea": "Stronger closure hypotheses (b), (d), (e) of the route.",
+   "outcome": "Shown vacuous or equivalent to niceness: a short extender cannot have an ultrapower closed under crit^+-sequences (i_E is continuous at crit^+ while a supercompactness seed would bound i_E\"crit^+), so 'supercompact-type' short extenders do not exist; nice extenders are automatically closed under crit-sequences, so all finite-stage models are μ-closed for μ below the least critical point; normal nice trees are plus-n for every n. Closure under more than ω-sequences therefore adds nothing for countable trees."
+  }
+ ],
+ "new_theorems": [
+  {
+   "statement": "Theorem A. If T is a normal nice tree on V of limit length with distinct cofinal wellfounded branches b, c, then no set of ordinals in M_b ∩ M_c that is countable in both models is unbounded in δ(T); in particular the cofinal ω-sequences of δ(T) in M_b and in M_c form disjoint families.",
+   "proof_steps": "K-zip, K-gap, A1",
+   "novelty_note": "Extends Round 1 Q4 from length ω to all lengths (no closure of intermediate models needed) and repairs a small inaccuracy in the Round 1 proof of the gap lemma. Probably folklore-level."
+  },
+  {
+   "statement": "Theorems B and C (type classification, length ω). For a wellfounded cofinal branch b of a normal Steel-nice tree of length ω on V exactly one holds: (ω-type) δ = i_{n,b}(δ̄) with cof(δ̄) = ω, equivalently M_b contains a cofinal ω-sequence of δ, equivalently some ran(i_{n,b}) is cofinal in δ, and all later critical points on b are strictly below the image of δ̄; or (hit-type) δ is measurable in M_b, δ = i_{n,b}(δ̄) with δ̄ measurable in M_n, and the image of δ̄ is the critical point of the extender used on b infinitely often. The case cof^{M_b}(δ) uncountable and below δ does not occur.",
+   "proof_steps": "B1, B2, K-427, C1",
+   "novelty_note": "Answers the route's request to characterise when a branch model of a length-ω nice tree contains a cofinal ω-sequence. Sharpens Round 1 Q5 and Steel's 'singular or measurable' (Sargsyan–Trang Lemma 4.3) by excluding uncountable cofinality below δ and by identifying the dynamics of each type. I have not seen it stated; it is a short consequence of Steel's Claim 4.27 and ω-closure."
+  },
+  {
+   "statement": "Proposition D. In case F the mismatched tree 'i_y(T) acting on M_x' is a genuine nice iteration tree on M_x with all finite-stage models wellfounded, its finite initial segments being internal to M_x.",
+   "proof_steps": "D1",
+   "novelty_note": "Shows that the Neeman–Steel mismatch construction does not need M_b = M_c at finite stages. Only the finite-stage part is proved; branch wellfoundedness is open."
+  }
+ ],
+ "next_lemmas": [
+  {
+   "statement": "(ω,ω)-exclusion. Let T be a normal Steel-nice alternating chain on V, δ = δ(T), and suppose there are ω-sequences s̄, t̄ in V with i_even\"s̄ and i_odd\"t̄ cofinal in δ. Then at least one branch is illfounded.",
+   "why_plausible": "It holds for every chain produced by the one-step method (Neeman–Steel Lemma 1.5 gives exactly this configuration and one illfounded branch). By Theorem B it forces M_n to contain a cofinality-ω ordinal that is Woodin in L(V_δ̄), so a counterexample needs at least the Neeman–Steel hypothesis.",
+   "what_it_yields": "With Theorems B and C: in any length-ω counterexample to UBH-nn at least one branch model sees δ(T) as a measurable cardinal hit infinitely often. This is candidate (a) for alternating chains."
+  },
+  {
+   "statement": "Mismatch transfer. In case F, if G is a tower of measures in M(T) that is the branch extender of a tree internal to M_b with wellfounded branch model there, then Ult(M_c, G) is wellfounded.",
+   "why_plausible": "By Proposition D a failure needs an ω-sequence of relations from M(T), each coming from an ordinal-valued function of M_c, whose sequence is in neither model in a usable form; in the Neeman–Steel examples it holds trivially (M_b = M_c). I am not confident; a counterexample would be equally informative.",
+   "what_it_yields": "The Neeman–Steel ω-stack built from T becomes a stack of nice normal trees on V in which every block has both branches wellfounded and the limit is illfounded. Combined with Steel's Lemma 4.25-style normalization this converts one failure of UBH-nn of type (ω,ω) into a failure of branch existence for stacks, i.e. a nice analogue of the CBH counterexample; it would show UBH-nn failures of this type cannot be isolated."
+  },
+  {
+   "statement": "Hit-type rigidity. If b is of hit-type with δ = i_{n,b}(δ̄), then the normal measures N_k derived at the hit stages cohere (i_{k,k'}(N_k) = N_{k'} for successive hit stages k < k') on a tail.",
+   "why_plausible": "It holds when the hit extenders are images of one another; in general the extenders come from off-branch models, so this is uncertain.",
+   "what_it_yields": "A canonical M_b-normal measure on δ generated by the hit points; its restriction to P(δ) ∩ M_b ∩ M_c (a set of size at most δ by Woodin) would be a common object of both branch models and a starting point for comparing the (hit,hit) case."
+  }
+ ],
+ "sources_read": "Read in this session from the local library: L8 Neeman–Steel (dl/cbh.txt) in full; L9 Sargsyan–Trang (st/st.txt): abstract, introduction, section 4 through Lemma 4.5 (including Lemma 4.3: Woodin's bound on P(δ) ∩ M_b ∩ M_c and Steel's 'singular or measurable') and section 5 (Theorem 5.1); L7 Steel (dl/sc2019.txt): Definitions 2.33–2.40, section 4.3 from Definition 4.24 to the start of Theorem 4.34 (Lemma 4.25 with Claims 4.26, 4.27, Theorems 4.29–4.31, the discussion of Woodin's and Neeman–Steel's examples), Remark 3.52 on coarse normalization, and Propositions 3.57–3.62, Definitions 3.63–3.65, Corollary 3.73, Lemma 3.75, Remarks 3.77–3.79 on the branch correspondence. Also read the Round 1 file r1/attack_ubh-uniqueness.json in the scratchpad and re-verified the parts I use (gap lemma, countable-set characterization, cofinality claim). Not read: L1–L6, L10. No web searches or downloads were made. From memory only: Martin–Steel, Iteration trees (Theorem 2.2, branch existence for 2^ℵ0-closed trees, the realizability argument); Steel's Mitchell-order paper; Kunen's theorem and the Woodin and Zapletal proofs; Erdős–Hajnal ω-Jónsson functions.",
+ "judgement": "No uniqueness theorem under a closure hypothesis was found, and I do not think one is available by soft means. What this route established:\n\n1. Which closure hypotheses are real. Candidates (b), (d), (e) collapse: short extenders cannot be of supercompactness type, nice extenders already give crit-closure, normal nice trees are plus-n for all n, and for countable trees closure beyond ω-sequences is idle. The only closure condition with content is candidate (a), closure of a branch model under one cofinal ω-sequence of δ(T).\n\n2. Candidate (a), second half, is answered (Theorems B, C): a branch model of a length-ω nice tree contains a cofinal ω-sequence of δ(T) exactly when δ(T) is the image of a cofinality-ω ordinal of a finite-stage model; otherwise (Steel-nice, normal) δ(T) is a measurable of the branch model that is hit infinitely often. This gives a clean three-case split of UBH-nn at length ω.\n\n3. Candidate (a), first half (uniqueness among ω-type branches), is neither proved nor refuted. It is true for all chains built by the one-step method, and that same Neeman–Steel chain shows it cannot be proved one branch at a time.\n\n4. Iterability via Martin–Steel: nothing new. Since no class of trees was shown to have unique wellfounded branches, the Martin–Steel route gives no iterability beyond what was known. If the (ω,ω)-exclusion lemma were proved, the strategy 'choose the ω-type wellfounded branch' would be well defined on trees all of whose wellfounded branches are of ω-type, but I see no way to guarantee that such a class is closed under the trees that arise in a background construction.\n\nChecks against the examples: Neeman–Steel over Ult(V,F) and Woodin's two-stack example have M_b = M_c with δ Woodin in the common model, so neither branch is of ω-type; they are consistent with (a) and with Theorem A. Theorems B and C use ω-closure of every finite-stage model and Steel's non-measurability clause, so they do not apply to those examples (SA1, SA5 respected); nothing here derives iterability from mere existence of realizable branches (SA4).\n\nConfidence: A1, B1, B2, C1 were re-checked line by line and I believe them; C1 depends on Steel's Claim 4.27 as read in the 2019 draft. D1's finite-stage statement is checked; its last clause is only a reduction and is labelled so. The normalization-based statement 'at least one mismatched branch is wellfounded' was not verified in the non-coherent setting and is deliberately not claimed. Novelty is modest: the classification and the general-length disjointness may well be known to experts."
+}
