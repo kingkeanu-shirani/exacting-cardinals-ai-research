@@ -82,7 +82,17 @@ The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldbe
 - **Small erratum to the 2019 draft:** an extender can satisfy the 2019 definition of nice while its length is measurable in its own ultrapower, so one sentence of the 2019 proof does not follow; the 2022 definition avoids this.
 - **Defect the referees found:** the corollary on iterability for finite stacks (given UBH for normal trees) omitted successor steps in later rounds; it holds with the Martin–Steel branch theorem and is essentially Steel's Lemma 7.3.5.
 
-### 7. Smaller refereed results
+### 7. What iterability can actually be proved today
+
+**Status:** checked by two independent referee agents. Source: `results/wave2/attack_weakest-sufficient-iterability.json`; reports `referee-proof_weakest-sufficient-iterability.json` and `referee-lit_weakest-sufficient-iterability.json`.
+
+The attack proved three unconditional baseline theorems for countable hulls of V. The referees found them correct but already known, and weaker than a 1993 theorem the attack had not read.
+- **Strongest unconditional result in print:** Andretta–Steel, *How to win some simple iteration games* (1993), Theorem 4.1. In ZFC, player II wins an iteration game of length ω1+1 on every countable hull of V for countable 2^ℵ0-closed non-overlapping trees, in which player I may even return below limits where II had a choice of branches, subject to a quasi-linearity condition.
+- **What the attack reproved:** iterability for internal iterations (classical); unique branches and realizable models for normal nice trees in which every extender is applied to an ancestor of the current model; and the weak game of length ω1+1 (Martin–Steel).
+- **Correction the referees made:** the Martin–Steel realizability theorem is about "plus two" trees, not about closed ones; the uses were repaired by lifting the tree to V first.
+- **What it means for the target:** nothing unconditional reaches trees with a genuinely ambiguous limit followed by an unrestricted return. That is exactly Steel's conjecture, and it is where the supercompact level would need it.
+
+### 8. Smaller refereed results
 
 **Iterability**
 - **Branch types at length ω** (both referees of `attack_closure-strengthening` checked): every wellfounded branch of a length-ω normal nice tree on V is one of two types. Either it is "ω-type" (δ(T) has cofinality ω in the branch model), or δ(T) is measurable there and infinitely many extenders on the branch hit the image of a fixed measurable.

@@ -1,0 +1,140 @@
+{
+ "step_verdicts": [
+  {
+   "id": "P0",
+   "verdict": "sound",
+   "note": "Conventions and (F1)–(F4) are standard and correctly stated. I rechecked: the θ = κ+κ example (the map g(ξ) = κ+ξ is unbounded, so Łoś fails for functions in V_θ) is right; (F1) is the usual realization lemma (well-definedness needs u order preserving, which is assumed); (F2) generators of M_α lie below ν_α because λ_η ≤ κ_ξ for η < T-pred(ξ+1); (F3) the copied tree is normal because Steel-nice gives lh(E) < i_E(crit E), so σ_ξ(λ_η) = σ_η(λ_η) for ξ > η. Restricting to V_θ ⊨ ZFC is honest and is needed (refereed correction W1). Caveat: the cited Martin–Steel/Andretta–Steel theorems are stated for coarse premice (M,δ) with all extenders in V_δ; for ZFC models with extenders cofinal in the ordinals this bound is harmless, but I did not check the original proof for that."
+  },
+  {
+   "id": "P1",
+   "verdict": "misstated",
+   "note": "The hypotheses do not match the use. Martin–Steel Theorem 4.3 is a theorem about countable PLUS TWO trees (Neeman–Steel L8 Remark 1.2: strength(F_α) ≥ sup{crit(F_ξ) : ξ > α, pred(ξ+1) ≤ α} + 2; Schlutzenberg, arXiv 2406.02727, cites 4.3 only for plus 2 trees and his 2012 preprint 'Plus 0 iteration trees on countable substructures of V' otherwise). It needs no closure; closure belongs to Theorem 5.6 (trees on V). A normal Steel-nice tree on a COUNTABLE hull need not be plus two: lh(E_β) has V-cofinality ω, and infinitely many later extenders applied to models ≤ β can have critical points cofinal in lh(E_β). That is exactly the fan that TB2(a) must exclude. Repair (I checked it): lift T by π to V_θ as far as possible; successor models are wellfounded by L3; by Steel's Claim 4.27 (L7; it uses the Steel-nice clause 'lh(E) not measurable') every lh(F_α) of the lift has uncountable V-cofinality, so the countable lift IS plus two; collapse a countable X ≺ H_χ containing the lift (and, if the lift breaks at a limit η, a witness of illfoundedness along [0,η)); apply 4.3 to the collapsed tree on (P,τ); compose τ_e with the copy maps of π̄ = τ^{-1}∘π to get a π-realization of a maximal branch e of T (the case e = [0,η) is excluded by the collapsed witness). So P1 is true for Steel-nice trees over V_θ ⊨ ZFC, but not by the citation given, and the repair genuinely uses the non-measurability clause. 'Maximal' must mean limit order type (confirmed by Andretta–Steel's 'necessarily cofinal' remark for height ω). I could not read Martin–Steel in the original."
+  },
+  {
+   "id": "I1",
+   "verdict": "sound",
+   "note": "Checked against the library. Neeman–Steel (equicons.txt): SBH_δ is quoted verbatim; Definition 2.1 (strictly short F* of inaccessible strength plus h), Claim 2.3, Lemma 2.4, Remark 2.6 and the §5 statements ('backgrounds F* are always strictly short', 'the proof is restricted to non-overlapping trees') are as reported. Steel L7: 4.24–4.31, 4.34 are as reported; note 4.28 gives (ω1,ω1), not ω1+1, and Steel says 'for iterations of uncountable length we need UBH in the collapse extension'. The conclusion (same coarse hypothesis at a subcompact and at finite levels of supercompactness; tree order unrestricted; target supercompactness idle) is a fair reading. Not checked: item (d) on Woodin is from memory; a search only confirms that Woodin's hypotheses are about countable strongly closed trees on (V_Θ,δ) (McCarty's 2014 Berkeley thesis). Omission that matters for part (iii): Andretta–Steel (How to win some simple iteration games) and Schlutzenberg's plus-0 preprint are not mentioned, although they are the unconditional results closest to the target."
+  },
+  {
+   "id": "L1",
+   "verdict": "sound",
+   "note": "Redone line by line; all four parts are correct. (a) induction on α′; (b) every cofinal branch equals S_λ; (c) m(ξ) ∈ S_λ and m is eventually constant when S_λ is bounded; (d) consecutive returns satisfy α_k+1 ≤_T α_{k+1}. Literature: clause 'T-pred(i+1) ∈ [0,i]_T' is clause (a) of Schindler's 'almost linear' (arXiv math/0002089, Definition 2.1); his clause (b), finitely many immediate successors, is what excludes the fans of L1(c), and his Lemma 2.2 is the uniqueness statement. So L1(b) is known; (c),(d) make explicit that failure of existence is exactly a fan."
+  },
+  {
+   "id": "L2",
+   "verdict": "sound",
+   "note": "Correct. Only ⟨B_n⟩, ⟨p_n⟩ ∈ N is used, which follows from P(μ) ⊆ N by coding; N′ = Ult(N,F) is truly wellfounded because N is a transitive ZFC model that can collapse it; ⟨c_n⟩ is a branch of i(S) in V since each finite piece is in N′; absoluteness of illfoundedness for the transitive model N′ and elementarity give the fiber. Folklore."
+  },
+  {
+   "id": "L3",
+   "verdict": "sound",
+   "note": "Correct, redone: the covering of countable sets by sets of N_β-size ≤ ν_β ≤ μ uses only ω-closure of V_θ and (F2); D is coded by a subset of μ in N_β, hence lies in V_{lh(F_β)} of N_β = of N_α; R ∈ N_α is illfounded in V, hence in N_α; the rank function of ⊏ turns the N_α-internal R-descending sequence into a descending sequence in Ult(N_α,F) inside N_α. Not new: this is Steel, The wellfoundedness of the Mitchell order, Theorem 1.2, in the form of Andretta–Steel Lemma 3.1 (countable, non-overlapping trees; 'for the first ω models non-overlapping is not needed'). Normal + lh = strength gives non-overlapping in their sense."
+  },
+  {
+   "id": "L4",
+   "verdict": "sound",
+   "note": "Correct. Y ∩ ω1 can be chosen unambiguous by stationarity; P[h] ⊨ ZFC⁻ sees an infinite branch of the tree of attempts by absoluteness; its downward closure is a cofinal branch (closure under limits follows from the iteration-tree-order axioms), hence equals b; mutual genericity gives b ∈ P for sets of ordinals (works over ZFC⁻ collapses of H_{ω2}); elementarity gives B; wellfoundedness by uncountable cofinality. Note that a tree order on ω1 has at most one cofinal branch anyway (two would be club and disjoint on a tail). Standard technique, statement probably folklore."
+  },
+  {
+   "id": "TA",
+   "verdict": "sound",
+   "note": "Correct. For β <_T α, ν = crit(i_{β,α}) is the least critical point used on (β,α]_T, V_ν is common, and every set measured by E_α is fixed by i_{β,α}, so σ_β and σ_α agree on them and a fiber (or a point of the countable intersection) for σ_α(E_α) realizes Ult(M_β,E_α) over σ_β. The fan argument is right: c_{k+1} < crit(i_{ρ,α_{k+1}}) ≤ c_k. Length-independence by reflection is right because all models are countable. Class covered: trees whose every step is in effect an internal ultrapower (all measures used lie in the model they are applied to and are fixed by the branch embedding); this contains all linear iterations by countably complete measures, including supercompactness measures, and nothing that overlaps a branch embedding (not even the second step of an alternating chain). This is the classical iterability of countable hulls for internal iterations plus a trivial extension."
+  },
+  {
+   "id": "TB1",
+   "verdict": "sound",
+   "note": "Correct, and genuinely independent of Martin–Steel. Checked: the induction is on α for all hulls simultaneously; in the limit case the re-rooted pieces T^(ξ)↾[ξ,ξ⁺] have length ≤ ξ⁺+1 with ξ⁺ < α; in the successor case the lifted tree U = σ_βT′ has wellfounded successor models by L3 and wellfounded limit models by reflection to a strictly shorter tree (η ≤ γ−β < α) on another hull; μ = σ_β(κ_γ) < σ_β(λ_β) and V_{σ_β(λ_β)} ⊆ N give P(μ) ⊆ N, so L2 applies to F = ψ(E_γ); ψ(A) = σ_β(A) for A ⊆ [κ_γ]^{<ω} by agreement of copy maps; (F1) is applied to P = M_β, σ = σ_β with u = v∘ψ. No elementarity or parameter error found."
+  },
+  {
+   "id": "TB2",
+   "verdict": "sound",
+   "note": "Sound given P1 in the repaired form. (a) existence is exactly the exclusion of fans (Schindler's clause (b)); this is where the plus-two mismatch of P1 bites, since a fan with critical points cofinal in lh(E_ρ) is not plus two on the hull; after lifting it is plus two and Martin–Steel 4.3 or 5.6 applies. (b),(c),(d) are routine reflections to TB1 and (a). Class covered: normal Steel-nice trees in which every extender is applied to an ancestor of the model it comes from; such trees never have an ambiguous limit, so (c) is a special case of TC and of the weak iteration game."
+  },
+  {
+   "id": "TT",
+   "verdict": "sound",
+   "note": "The argument is correct, but the statement is a special case of Martin–Steel Theorem 5.6 as quoted by Andretta–Steel: every countable 2^ℵ0-closed tree on a 2^ℵ0-closed premouse has a maximal wellfounded branch, with no thinness hypothesis. Normal nice trees on V_θ are 2^ℵ0-closed (D1(1)). The 'countably many branches' restriction is only an artefact of using a countable hull instead of a hull of size 2^ℵ0."
+  },
+  {
+   "id": "TC",
+   "verdict": "sound",
+   "note": "Sound given the repaired P1. Checked: under (R) every node ≥ an ambiguous limit c is T-above c; limits of ambiguous limits have a unique branch; at other limits P1 applied to T^(c)↾[c,λ) can only return a cofinal branch because the intermediate limits are unambiguous; successor steps via the lift by σ_c (L3) and reflection; stage ω1 by cofinality or L4. Two corrections. (1) 'Contains the weak iteration game' is true only for the author's restricted reading (stacks in which II never rejects); the standard weak game lets I play a whole tree that continues past an ambiguous limit and lets II answer with a non-cofinal maximal branch; II wins that directly by 4.3 but it is not an instance of (R). (2) It is not new: Andretta–Steel §2 records that 4.3 gives II a win in WG(M, ω1+1), and their Theorem 4.1 is strictly stronger about returns (see G1). The only additions here are that I cannot produce illfounded models inside a round (L3 = Steel/Andretta–Steel Lemma 3.1) and the single round of length ω1 (L4)."
+  },
+  {
+   "id": "D1",
+   "verdict": "sound",
+   "note": "All three parts are correct and standard. (1) closure under κ-sequences needs V_λ ⊆ Ult with cof(λ) > κ; failure for κ⁺-sequences is the usual continuity of i at κ⁺ and holds for every short extender. (2) is the usual commutation of an internal ultrapower with a sufficiently closed one; the computation k∘i^P_F = i^Q_F∘i^P_E is right. (3) follows. The side remark that supercompactness measures can only return inside the closure of the earlier ultrapower is right under GCH-type assumptions only (P(P_μ(ν)) of V must lie in the ultrapower)."
+  },
+  {
+   "id": "G1",
+   "verdict": "misstated",
+   "note": "The gap is real in general, but it is not located where the attempt puts it. Andretta–Steel Theorem 4.1 (1993) gives II a winning strategy on every countable M embeddable in some V_η in the game G(M, ω1+1) for countable 2^ℵ0-closed non-overlapping trees, in which I MAY apply an extender of the current model to an earlier model, below limits where II chose among several branches, infinitely often, provided the returns are quasi-linear (after a return to node κ the interval from κ to the current node is forbidden). In particular the play 'T↾ω ambiguous, II chooses b, I applies E_ω ∈ M_b to some M_n and continues above' is covered, and so are finitely many returns below ω with strictly decreasing targets. Their Theorem 5.1 further shows I has no winning strategy in G⁺ (full game with distinct integers played on the side). What remains open is the non-quasi-linear pattern: after a return to M_n, a later extender applied to a node in [n, current], for example twice to the same M_n, to M_m with n < m < ω, or to M_ω itself. The statement about the ω1-th move is accurate (Steel 4.28 is (ω1,ω1) only)."
+  }
+ ],
+ "main_claim_established": true,
+ "gap_diagnosis_correct": false,
+ "gap_notes": "Right in kind, wrong in location. The obstruction named (realizations of models on different branches do not agree, so a return below a limit where II had a choice is not controlled by the realization kept at that limit) is the classical one; Andretta–Steel state it in the same words in 1993. But the claims 'first configuration not covered: an extender applied below an ambiguous limit', 'smallest open instance: the game of length ω·2+1' and 'this is the true extent of what the realizability method gives without a uniqueness theorem' are contradicted by Andretta–Steel Theorem 4.1: with intermediate models N_α containing HC, supports and 2^ℵ0-closure, the realizability method does handle quasi-linear returns below ambiguous limits, including any single return. The first configuration that is actually open is a non-quasi-linear return (a second extender applied into the forbidden interval, e.g. twice to the same M_n below the ambiguous limit, or back to the limit model after a return); the ω·2+1 game is open only for such patterns. The attempt is also internally inconsistent on successor steps: 'successor steps never fail (L3)' holds only while a full copy on V_θ exists; after II picks a branch that is realizable but not wellfounded in the copy, the attempt's own 'one-step safety' question is exactly whether a successor step can fail. The second gap (ω1-th move) is correctly diagnosed; Steel says explicitly that uncountable lengths need UBH in the collapse extension, and I see no way to get it from UBH-nn alone (in a fine-structural test model such as M_1 the branch at ω1 is in the model whenever a proper Q-structure exists, so any counterexample must be a maximal tree; I could not decide that case).",
+ "theorem_verdicts": [
+  {
+   "claim": "Theorem A: on a countable hull of V_θ ⊨ ZFC, II wins the game of every length for countably complete short extenders or ultrafilters applied to the current model or to a T-ancestor with all measured sets below crit(i_{β,α}); unique cofinal branches; commuting realizations for countable trees.",
+   "verdict": "correct_and_known",
+   "significance": "minor",
+   "note": "Proof verified. It is the classical iterability of countable elementary hulls for internal iterations by countably complete measures and extenders (realization by fibers; Gaifman, Kunen; Martin–Steel §3–4), extended to 'low returns', which are internal ultrapowers of the ancestor because every measure used belongs to it and is fixed by the branch embedding. The forced uniqueness of branches (L1 plus descending critical points) is elementary. It involves supercompactness measures only in the trivial sense that any countably complete ultrafilter is allowed."
+  },
+  {
+   "claim": "Theorem B: every model of a countable normal Steel-nice tree with T-pred(α+1) ≤_T α on a countable hull is π-realizable; unique cofinal branch at every limit; II wins the game of every length; V_θ itself is iterable for such trees.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Correct once P1 is repaired (existence of the branch = exclusion of fans). In substance a corollary of Martin–Steel 4.3 for trees with no ambiguous limits, combined with Schindler's uniqueness lemma for almost linear trees (math/0002089, Lemma 2.2); the content beyond Schindler is that his clause (b) is automatic for normal nice trees on realizable hulls. The Martin–Steel-free proof of realizability (TB1: re-root, lift, transfer countable completeness) is correct and I have not seen it, but it proves nothing that 4.3 does not."
+  },
+  {
+   "claim": "Theorem C: on every countable hull II wins the game of length ω1+1 for normal Steel-nice trees provided I never plays a critical point below δ(T↾λ) after a limit λ with more than one cofinal branch.",
+   "verdict": "correct_and_known",
+   "significance": "minor",
+   "note": "Correct given the repaired P1. Known in substance: Martin–Steel 4.3 ⟹ II wins the weak iteration game WG(M, ω1+1) (Andretta–Steel §2), and Andretta–Steel Theorem 4.1 (game G, quasi-linear returns allowed) is strictly stronger about returns. New only in bookkeeping: forced moves inside a round and a single round of length ω1 via L4."
+  },
+  {
+   "claim": "L4: an iteration-tree order on ω1 with stationarily many countable limits having a unique cofinal branch has a cofinal branch, wellfounded if all countable-stage models are.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Proof verified. It is the purely combinatorial case of the standard 'unique branch plus absoluteness gives the ω1-th move' argument; likely folklore. Useful as a clean statement of why the ω1-th move is free without ambiguous limits."
+  },
+  {
+   "claim": "L2 and L3: an extender of a wellfounded iterate N with P(crit) ⊆ N is countably complete in V; in a normal nice tree on V_θ every successor ultrapower is wellfounded.",
+   "verdict": "correct_and_known",
+   "significance": "none",
+   "note": "L3 is Steel, The wellfoundedness of the Mitchell order (J. Symbolic Logic 1993), Theorem 1.2, restated as Andretta–Steel Lemma 3.1; the proof here is a correct variant. L2 is folklore."
+  },
+  {
+   "claim": "TT: a countable normal nice tree on V_θ with wellfounded models and at most countably many maximal branches has a maximal wellfounded branch.",
+   "verdict": "correct_and_known",
+   "significance": "none",
+   "note": "Special case of Martin–Steel Theorem 5.6 (every countable 2^ℵ0-closed tree on a 2^ℵ0-closed premouse has a maximal wellfounded branch), which has no thinness hypothesis."
+  },
+  {
+   "claim": "D1: the ultrapower by a nice extender is closed under exactly crit-many sequences; a return within the closure is internal and factors through the linear step.",
+   "verdict": "correct_and_known",
+   "significance": "none",
+   "note": "Standard facts about short extenders and commuting ultrapowers. The conclusion drawn (closure gives no leverage for strictly short backgrounds) is fair."
+  }
+ ],
+ "next_lemma_verdicts": [
+  {
+   "statement": "UBH_ω: a normal Steel-nice tree of length ω on V_θ (V_θ ⊨ ZFC) has at most one cofinal wellfounded branch.",
+   "verdict": "plausible_open",
+   "note": "This is the length-ω case of Steel's nice-UBH conjecture; open, and Steel calls it plausible. The stated yield checks out and is stronger than claimed: with Martin–Steel 5.6 on the lifted tree, UBH_ω gives II the game of length ω·2+1 on every countable hull with no thinness assumption (a maximal wellfounded branch of the lift of length ω·2 that is not cofinal would be a second wellfounded branch at ω). The further claim that it would give UBH-nn rests on an unrefereed Round 1 'length-ω reduction' that I could not verify; a support-style reduction to order type ω is not automatic."
+  },
+  {
+   "statement": "Hull-condensing selection: for every countable hull (M,π) a function Σ choosing, for each countable normal nice tree by Σ all of whose models are π-realizable, a cofinal π-realizable branch, with the Σ-trees closed under pseudo-hulls.",
+   "verdict": "ill_posed",
+   "note": "As stated Σ is not an iteration strategy: nothing says that a successor step from a Σ-tree stays in the domain (realizable, or even wellfounded; this is the attempt's own undecided 'one-step safety'), so Steel's Theorem 4.34, which needs a complete (1,θ,F)-strategy with F coarsely coherent, does not apply and the claimed yield does not follow. Repair: 'there is a winning strategy Σ for II in the length-ω1 game for normal nice trees on M with strong hull condensation'. In that form it is plausible and open, weaker than UBH-nn (under UBH-nn the wellfounded-in-the-copy choice works: by reflection and 4.3 that branch is π-realizable, and strongly unique strategies have strong hull condensation, Steel 4.21). The observation that π-realizability pulls back along tree embeddings (s_0 = id) is correct. Selecting among merely realizable branches is doubtful given the refereed report W2 that distinct realizable branches occur."
+  },
+  {
+   "statement": "ω1-th move: assume UBH-nn; if T is a normal nice tree of length ω1 on a countable hull whose countable limit branches are the ones wellfounded in the lift, then T has a cofinal branch.",
+   "verdict": "plausible_open",
+   "note": "Known true with a Woodin cardinal below all critical points (Woodin; Steel 4.29–4.30) and when stationarily many countable limits are unambiguous (L4). From UBH-nn alone no proof is known, and Steel states that UBH in the collapse extension is what is needed, so this should not be expected as a ZFC consequence of UBH-nn. Where to test: in a fine-structural model such as M_1 the branch at ω1 lies in the model whenever a proper Q-structure exists (Σ^1_1 absoluteness after collapsing ω1, plus homogeneity), so a counterexample has to be a maximal tree with δ(T) = ω1 equal to the image of the Woodin cardinal; I could not decide that case. Safer formulation for the programme: add 'a Woodin (or supercompact) cardinal below the critical points', which is then known."
+  }
+ ],
+ "best_surviving_result": "For V_θ ⊨ ZFC and every countable elementary hull π: M → V_θ, player II wins the iteration game of length ω1+1 on M for normal Steel-nice trees in which, after any limit stage λ at which T↾λ had more than one cofinal branch, player I only plays extenders with critical point ≥ δ(T↾λ) (in particular all normal Steel-nice trees with T-pred(α+1) ≤_T α, which have exactly one cofinal branch at every limit and all models π-realizable); this follows from Martin–Steel Theorem 4.3 applied through the lifted tree and is weaker than Andretta–Steel's 1993 theorem for the game G.",
+ "overall": "Verdict: the baseline (A)–(C) is correct and I would sign the proofs, with one repair, but none of it is new and it is not the strongest unconditional result available; the attempt's description of the frontier is wrong. Nothing here bears on Target A itself, which the attempt correctly says is not settled.\n\nWhat I verified. I redid L1, L2, L3, L4, TA, TB1, TB2, TT, TC and D1 line by line and found no error in elementarity, parameters, cardinal arithmetic, closure or choice. The one real defect is P1: Martin–Steel 4.3 is a theorem about plus two trees, and a normal Steel-nice tree on a countable hull need not be plus two (critical points returning to a model can be cofinal in an extender length of V-cofinality ω). This matters exactly where Theorem B needs it (excluding fans) and in Theorem C. It is repairable: lift to V_θ, where L3 and Steel's Claim 4.27 make the countable lift plus two, reflect, and pull the realization back through the copy maps; alternatively cite Schlutzenberg's plus-0 preprint. The repair uses the Steel-nice clause 'lh(E) is not measurable', so (B) and (C) should be stated for Steel-nice trees only. With that, main_claim_established is true in the sense that (A), (B), (C) and the tools hold as stated, conditional on Martin–Steel 4.3 for plus two trees.\n\nClass of trees covered. (A): trees whose every step is in effect an internal ultrapower (linear steps, and returns to an ancestor whose measured sets lie below the critical point of the branch embedding); all linear iterations by supercompactness measures are included, nothing overlapping is. (B): normal Steel-nice trees in which each extender is applied to an ancestor of its own model (Schindler's clause (a)); no limit is ever ambiguous. (C): normal Steel-nice trees of length ≤ ω1+1 that never go back below a limit where II had a choice; this is a form of the weak iteration game.\n\nLiterature. (A) is the classical iterability of countable hulls for internal iterations. L3 is Steel's Mitchell-order Theorem 1.2 (Andretta–Steel Lemma 3.1). TT is a special case of Martin–Steel 5.6. (C) is Martin–Steel 4.3 ⟹ II wins the weak game (Andretta–Steel §2). Most important: Andretta–Steel Theorem 4.1 proves, for every countable M embeddable in some V_η and countable 2^ℵ0-closed non-overlapping trees, that II wins a game G(M, ω1+1) in which I may return below earlier branch choices in a quasi-linear pattern, and Theorem 5.1 shows I has no winning strategy in the continuously coded full game G⁺. So a report to a non-specialist of 'what can actually be proved' should cite Andretta–Steel, not (C); the attempt's 'first uncovered configuration' and its belief that (C) is the limit of the realizability method are both wrong. Neeman–Steel (subcompacts) proves nothing unconditional; the attempt's account of its hypothesis SBH_δ, of the strictly short certificates, and of Steel's 4.24–4.34 is accurate, and the conclusion that the supercompactness of the target cardinal is idle in the coarse hypothesis is fair.\n\nUseful residue for the next round: the Martin–Steel-free realizability proof for almost linear trees (TB1), the clean ω1-branch lemma L4, the observation that realizability pulls back along tree embeddings, and the corrected frontier (non-quasi-linear returns; the ω1-th move needs large cardinals below the critical points or generic absoluteness).\n\nNot checked: Martin–Steel, Iteration trees, in the original (I relied on Andretta–Steel, Neeman–Steel and Schlutzenberg arXiv 2406.02727 quoting it, which agree); Steel's Mitchell-order paper directly; Schlutzenberg's plus-0 preprint; Woodin's Suitable extender models and Ultimate-L lectures and McCarty's thesis (not on an allowed host); the Round 1 length-ω reduction; whether the cited theorems need the bound δ(M) on extenders for ZFC base models. Four web searches used; fetched arXiv math/0002089 and 2406.02727 into /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/ref2_weakiter_dl (scratch only; the repository and library were not modified)."
+}
