@@ -51,13 +51,14 @@ The claim: from an I2 embedding there is a ZFC model with an exacting λ such th
 
 ### 4. Equal-model obstruction for iteration trees
 
-**Status:** found independently by me and by one attack; unrefereed. Source: `results/wave2/attack_counterexample-normalization.json`, item (3).
+**Status:** checked by two independent referee agents; both found it correct and could not find it in print; both rated it minor. Source: `results/wave2/attack_counterexample-normalization.json`, item (3); reports `referee-proof_counterexample-normalization.json` and `referee-lit_counterexample-normalization.json`.
 
-The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldberg, arXiv:2103.13961, Thms 3.4, 3.5, 4.19).
-- **In ZFC:** if two cofinal wellfounded branches of a tree on V have the same direct limit, the two branch embeddings agree on all ordinals and on HOD, so they have equal critical points. In particular, an alternating chain on V whose branches start with different critical points cannot have two wellfounded branches with the same limit model.
-- **Above the least extendible:** distinct cofinal branches of a normal tree with strong short extenders and critical points above it never have the same limit model.
-- **Why it matters:** equal limit models are how the known examples certify two wellfounded branches.
-- **Limit:** this does not prove unique branches. A counterexample could still have different limit models that agree up to δ(T). The local version of the uniqueness argument was the next planned attack (route `goldberg-meets-trees`, stopped before it reported).
+The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldberg, arXiv:2103.13961, Thms 3.3, 3.4, 3.5, 4.18, 4.19, 5.2).
+- **Theorem (ZFC).** Let T be a normal iteration tree on V in which every extender E satisfies, in its model, "lh(E) = strength(E) is strongly inaccessible and lh(E) < i_E(crit E)". If b ≠ c are cofinal branches, the branch embeddings i_b and i_c are different.
+- **Consequence.** Two cofinal wellfounded branches of such a tree have different limit models whenever V = HOD, or the Ultrapower Axiom holds, or the Ground Axiom holds with a proper class of strongly compact cardinals, or crit(i_b) lies above the least extendible cardinal.
+- **For arbitrary trees on V (ZFC):** equal branch models force the two branch embeddings to agree on all ordinals and on HOD.
+- **Correction from the referees:** it is not true that all known examples certify two wellfounded branches through equal models. Only the Neeman–Steel stack is known to; Martin–Steel use realizability, and by this very result Woodin's normal examples have different branch models under V = HOD.
+- **Limit:** this does not prove unique branches. A counterexample could still have different limit models that agree up to δ(T). Still open in ZFC: that two wellfounded branches of such a tree differ on some ordinal.
 
 ### 5. One form of the iterability target is false
 
