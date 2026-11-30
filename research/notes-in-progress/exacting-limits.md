@@ -128,3 +128,69 @@ Then R cap delta is bounded in delta or contains C cap cof(omega) for a club C o
 - Does T1 imply lambda in C^(2)? Does T1 imply (lambda^+)^{HOD}<lambda^+ ? (Solovay at lambda^+ blocked: no simultaneous reflection at X cap lambda^+.)
 - Prikry route to Con(T1): if kappa = crit of I2-embedding, U derived measure, kappa limit of exacting cardinals that are exacting RELATIVE TO U, then Prikry forcing with U makes kappa an exacting limit of exacting cardinals
   (ABGL Thm 5.4 + homogeneity). Unknown whether exacting mu<kappa are exacting relative to U.
+
+## 12. NEW MAIN THEOREM (W): stationary closure-exactness on the far side (proved; re-checked twice)
+
+Definitions. For alpha limit and a family AA of subsets of V_alpha: cl(AA) = { x subset V_alpha : for all beta<alpha some z in AA has z cap V_beta = x cap V_beta }.
+alpha (cf omega) is CEP ("closure-exacting with parameters") iff for every a in V_alpha and every nonempty AA subset P(V_alpha), AA in OD_a, there are x,y in cl(AA)
+and a nontrivial elementary i:(V_alpha,in,x)->(V_alpha,in,y) with crit(i)>rank(a).
+exacting => CEP (ABGL Thm 3.4 with parameters) => WEP (weakly exacting with parameters: every OD_a Y subset V_alpha has a nontrivial self-embedding of (V_alpha,Y) with crit>rank a; take AA={Y})
+=> alpha regular in HOD_{V_alpha} (alpha in R), by Goldberg's Observation 1(2).
+
+THEOREM W. Let k:V_lambda->V_lambda be an I3_wf(0)-embedding (ABGL Def 5.2; e.g. any I2 or I1 embedding restricted to V_lambda) with critical point kappa,
+and suppose kappa is omega-strongly measurable in HOD. Then for every club D' of kappa there is a CEP alpha in D' with cf(alpha)=omega. So CEP cardinals are stationary below kappa.
+
+Proof sketch (full details in final answer).
+1. Atoms: HOD has a partition (B_i : i<tau), tau<eta<kappa, of S^kappa_omega into V-stationary sets each of which is an atom of (club filter of V) restricted to HOD.
+   [eta-step binary splitting tree in HOD; (2^eta)^HOD<kappa; no partition into eta stationary sets.]
+2. For alpha in S^kappa_omega: a in V_alpha is BAD at alpha if some nonempty AA in OD_a has no x,y in cl(AA) with an embedding of crit>rank a; AA^a_alpha = OD_a-least such.
+   r_alpha = least rank of a bad parameter; Z_{alpha,beta} = { (a,z) : a bad at alpha, rank a = r_alpha, z = x cap V_beta for some x in AA^a_alpha }  (an OD subset of V_{beta+2}).
+   On each atom B_i the OD data (bad_alpha, r_alpha, Z_{alpha,beta}) are constant mod NS: values bad^i, r^i, Z^i_beta; diagonal union N^i of the exceptional sets is nonstationary;
+   for alpha in B_i - N^i and bad a of rank r^i: cl(AA^a_alpha) = { x : for all beta<alpha (a, x cap V_beta) in Z^i_beta }.
+3. Zbar = code of all Z^i_beta (i<tau, beta<kappa) subset V_kappa. D subset D' club avoiding all N^i at cofinality omega. Tree T of triples (p, nu-vector, s):
+   p:V_{nu_{n-1}}->V_{nu_n} partial elementary map of (V_kappa,Zbar), identity on V_{nu_0}, p(nu_m)=nu_{m+1}, nu_m in D, nu_0 > max(tau, sup r^i)+omega, (V_{nu_m},Zbar) elementary in (V_kappa,Zbar),
+   s subset V_{nu_{n-1}} whose sections s_{i,a} satisfy (a, s_{i,a} cap V_beta) in Z^i_beta for all beta<nu_{n-1}.
+4. A branch gives lambda'=sup nu_n in D (cf omega), i:V_lambda'->V_lambda' elementary for (V_lambda',Zbar), s_infty, and y = i_+(x) for x=(s_infty)_{i*,a}; both in cl(AA^a_lambda') when lambda' in B_{i*}-N^{i*};
+   i:(V_lambda',x)->(V_lambda',i_+(x)) is elementary ([AD19 Lemma 3.3]); crit(i)=nu_0>rank(a): contradiction with badness. So lambda' is CEP.
+5. T is ill-founded: let Z_infty = union_n k^n(Zbar), D_infty = union_n k^n(D); k_+(Z_infty)=Z_infty; T_infty = union_n k^n(T) is the same tree for (V_lambda,Z_infty,D_infty).
+   Pick (by DC, using surjectivity of restrictions) eps subset V_lambda with sections in the closed sets defined by Z_infty; then (k|V_{kappa_{n-1}}, (kappa_m)_{m<=n}, eps cap V_{kappa_{n-1}}) is a branch of T_infty.
+   If T were well-founded with rank map pi:T->(kappa,e), e a well-order of kappa of type <kappa^+, then union_n k^n(pi) maps T_infty order-reversingly into (lambda, union_n k^n(e)),
+   which is well-founded because j_{0,omega}(otp e) lies in the well-founded part (this is exactly I3_wf(0); note j_{0,n}=k^n on V_lambda). Contradiction.
+NOTE: exactness of lambda is NOT used in Theorem W; only I3_wf(0) + omega-strong measurability of kappa in HOD.
+
+COROLLARY W1. If lambda is ultraexacting and on the FAR side (e.g. a limit of exacting cardinals), (X,j) an ultraexact pair (zeta in C^(2)), kappa=crit(j):
+  kappa is omega-s.m. in HOD (far side + beta(empty) fixed by j) and k=j|V_lambda is I1 (ABGL proof of Thm 3.1), hence I2, hence I3_wf(0) (ABGL Thm 5.10/[AD19]).
+  So stationarily many alpha<kappa are CEP; if lambda is a limit of exacting cardinals they can be taken to be limits of exacting cardinals.
+  => every ultraexacting limit of exacting cardinals is a limit of closure-exacting (in particular weakly exacting) limits of exacting cardinals.
+COROLLARY W2. If "weakly exacting => exacting" (Round-1 P8 question) were a ZFC theorem, then every ultraexacting limit of exacting cardinals lambda would have E cap kappa stationary and
+  be a limit of exacting limits of exacting cardinals; the least exacting limit of exacting cardinals would not be ultraexacting and would carry no I2 embedding with far-side critical points...
+  Conversely: if the least exacting limit of exacting cardinals carries an I2-embedding, then there are CEP (hence weakly exacting) cardinals that are not exacting (E is discrete there, so E cap kappa'_n is nonstationary).
+THE GAP IS NOW EXACT: exactness = "x,y in AA" versus closure-exactness = "x,y in cl(AA)". For AA = set of diagrams Theta^< of (V_zeta,in,<) over V_alpha cup {alpha} (< a well-order of V_zeta),
+cl(AA) = boundedly realizable complete theories; exactness needs the limit theory to be realized by a genuine well-order of V_zeta (a second-order saturation property), which no tree argument sees.
+
+## 13. THEOREM X (characterisation; proved from Theorem W + Woodin's dichotomy)
+Assume delta extendible and some lambda>delta carries an I2-embedding (take an iterate with critical point kappa>delta; its restriction to V_lambda is I3_wf(0)). TFAE:
+ (1) the HOD Hypothesis fails; (2) some cardinal above delta is weakly exacting (every OD Y subset V_alpha has a nontrivial self-embedding of (V_alpha,Y));
+ (3) every club of kappa contains a CEP cardinal.
+(1)=>(3): far side => kappa omega-s.m. in HOD => Theorem W. (3)=>(2): CEP => weakly exacting. (2)=>(1): weakly exacting alpha>delta has cof omega and is regular in HOD (Goldberg Obs 1(2)) so HOD is not a weak extender model (R4).
+So over ZFC + extendible + I2 above: "HOD Hypothesis" <=> "no weakly exacting cardinal above the extendible". The weak-exactness shadow of CONF is exactly the far side.
+If moreover "CEP => exacting" (or "weakly exacting => exacting", Round-1 P8) held, then extendible + I2 above + not-HOD-Hypothesis would give exacting cardinals stationary below kappa, i.e. CONF and T1;
+so Q2-positive would give the I2-form of the HOD Conjecture, and Q2 would be equivalent to Target B in the presence of I2 above.
+
+## 14. FINAL STATUS (for whoever resumes)
+Proved (complete proofs written in the structured answer): order-type theorem; equivalences for 'limit of exacting'; Solovay lemma (STAR); Fodor step; R-dichotomy and 0-1 law;
+placement theorem + Goedel obstruction; models M1 (from I2), M2 (from ultraexacting limit), M3; atom lemma; Theorem W (stationary closure-exactness); Cor W1-W3; Theorem X; target lemma.
+NOT proved: non-existence of exacting limits of exacting cardinals (would refute super Reinhardt, LP1 Cor 4.2; also C^(3)-Reinhardt+supercompact via ABL Thm 6.5 since Sigma_3-correct exacting => limit of exacting).
+Exact remaining gap: CEP (x,y in cl(AA)) versus exacting (x,y in AA) at omega-cofinal limits of exacting cardinals; and iterability (I3_wf(0)) of exacting embeddings on the far side.
+Next lemmas: NL1 "CEP limits of exacting cardinals are exacting"; NL2 "far-side exacting cardinals have exacting pairs whose restriction is I3_wf(0)"; NL3 "exacting limit of exacting => limit of supercompacts (Sigma_2-correct)".
+NL1+NL2 => ZFC refutes T1 (apply Theorem W at the least exacting limit of exacting cardinals, where E is discrete).
+
+## 15. Checks done before submitting (2026-11-30)
+- j_{0,n} = k^n (n-fold composition) on V_lambda: induction with j_{n,n+1}=k_+(j_{n-1,n}) and k(f(z))=k_+(f)(k(z)). In the write-up I use ABGL Prop 5.1(2) instead (A_infty = union_n j_{0,n}(A) is k_+-invariant and represents j_{0,omega}(A)).
+- Theorem W node t_n=(k|V_{kappa_{n-1}}, (kappa_0..kappa_n), eps cap V_{kappa_{n-1}}) lies in j_{0,n+1}(T) (not j_{0,n}(T): kappa_n must be below the height).
+- Atom lemma: binary splitting tree of height eta in HOD; levels have at most (2^eta)^HOD < kappa nodes; sibling sets along a surviving branch give eta disjoint stationary sets.
+- OD maps on atoms: only need each fibre f^{-1}{w} to be an OD subset of kappa and fewer than kappa values (kappa inaccessible) -- f itself need not be in HOD.
+- M1 uses: LP1 Lemma 2.6, Lemma 3.2, Thm 2.4(2) (Laver criterion is a statement about V_{lambda+1}, unchanged by lambda^+-closed forcing), Cor 2.21(1); coding point above lambda^{+omega} survives Prikry forcing of size 2^lambda in M_omega.
+- Goedel obstruction: uses R7 (T1 => V_lambda |= ZFC+CONF) and formalised soundness.
+- CEP is only the CLOSED part of exactness (e.g. for AA = cofinal omega-sequences, cl(AA) contains the empty set); do not oversell.
+- Structured answer submitted with status partial_progress.

@@ -45,3 +45,23 @@ Conjecture 6.9 (ABL): ZFC + 'lambda ultraexacting, kappa < lambda extendible' ==
 (O3) Obstruction to canonical candidates (known technique, Schlutzenberg Lemma 5.1): if M |= ZF + V = L(V_{lambda+1},E), E subset V_{lambda+1}, then M has no elementary
      j: V_{lambda+2} -> V_{lambda+2} with j(E) = E (ultrapower by mu_j is M itself and definable: Suzuki). So L(V_{lambda+1}), L(V_{lambda+1}, E) for E OD (iterated sharps etc.)
      cannot be the model of Conj 6.9; neither can the minimal sharp-closed model over V_{lambda+1}.  The model must contain "generic" objects: the measures mu_k.
+
+## 3. Analysis of the level lambda+3 (thinking log, 2nd block)
+- Goldberg notes (dl/CoverExact.txt) read in full. Sec 4.1: "Perhaps j: V_{lambda+3} -> V_{lambda+3} is consistent relative to a reasonable ZFC-large cardinal.
+  Maybe this pattern persists up to a rank Berkeley cardinal."  So lambda+3 from ZFC-compatible hypotheses is OPEN (also Schlutzenberg Question 2).
+- REDUCTION via Schlutzenberg Thm 4.2 at the even ordinal lambda+2 (his theorem is for arbitrary even ordinals, ZF background):
+  (H3) a transitive class L* |= ZF with L* = L(V_{lambda+3}^{L*}) and an elementary i: L* -> L*, crit(i) < lambda, with i|V_{lambda+2}^{L*} in L*
+  ==> V_{lambda+4}^{L*[i']} = V_{lambda+4}^{L*} for i' = i|V_{lambda+4}^{L*}, so L*[i'] |= "there is an elementary V_{lambda+4} -> V_{lambda+4}".
+  So it suffices to find a "relevant triple at lambda+2" inside a ZFC universe with CONF_ultra: D = V_{lambda+2}^{L*} subset V_{lambda+2}, P = V_{lambda+3}^{L*} subset P(D).
+- OBSTRUCTIONS found (Suzuki-type; each is a short proof, see final report):
+  (S1) L* cannot be of the form L(V_{lambda+1}, A) with A a set such that i(A)=A... more precisely if L* = L(V_{lambda+1},E,UU) with E subset V_{lambda+1}, UU a family of
+       D-ultrafilters indexed by V_{lambda+1}, i(E)=E, i(UU)=UU and the measure U_i derived from i (seed i|V_lambda) is in L* and V_{lambda+2}^{L*}=D, then Ult(L*,U_i)=L*
+       with a definable ultrapower map: contradiction with Suzuki. Hence: for the full OD family UU of Icarus measures of L(V_{lambda+1},E), the model L(V_{lambda+1},E)[UU]
+       must ADD subsets of V_{lambda+1} (presumably it contains (V_{lambda+1},E)^#), or the measure is not in it.
+  (S2) single-measure models: Ult(L[U_k],U_k) = L[U_{k.k}] is a proper submodel; L[U_k] has no elementary V_{lambda+3} -> V_{lambda+3}.
+  (S3) In a true relevant triple at lambda+2: P = V_{lambda+3}^{L*} is NOT a surjective image of Ord x V_{lambda+1} in L*; L* does not satisfy V = HOD_{V_{lambda+1} u {a}}.
+- FACT (from Schlutzenberg Prop 3.3(2) + Cor 4.3): in L[j] = L(V_{lambda+1})[j|Theta], Theta is regular so j|L_Theta is the UNIQUE elementary self-map of L_Theta(V_{lambda+1})
+  extending k = j|V_lambda; hence L[j] |= "V = HOD_{V_{lambda+1}}" (every set definable from ordinals and elements of V_{lambda+1}), and still has j: V_{lambda+2}->V_{lambda+2}.
+  So "V = HOD_{V_{lambda+1}}" does not obstruct lambda+2; the question is lambda+3.
+- Uniqueness => internalization idea: if V = M[G], G generic for a weakly homogeneous poset in M adding no elements of V_{lambda+1}, and in V the elementary embedding of
+  V_alpha^M extending k is UNIQUE, then it is in M. Uniqueness at odd->even steps is exactly what fails (GS periodicity), so this is not enough by itself.

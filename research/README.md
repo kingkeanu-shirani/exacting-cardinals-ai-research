@@ -1,14 +1,15 @@
 # Research log: exacting cardinals above an extendible, and iterability at a supercompact
 
-Saved 2026-11-29, 06:20 UTC. Work was stopped at the user's request; the session had also hit its usage limit for the model the agents were running on.
+Saved 2026-11-30, 01:30 UTC, to continue on Tuesday. All agents were stopped at the user's request; nothing was lost except the half-finished work of the attacks listed under "Unfinished when stopped", whose progress notes are saved in `notes-in-progress/`.
 
 ## Bottom line
 
 - **Neither target was proved or refuted.**
   - Target B was a ZFC refutation of an exacting cardinal above an extendible.
   - Target A was an iterability theorem at the level of a supercompact.
-- **What survived** is a set of correct partial results, two corrections to how the targets should be stated, and one short argument that answers two open questions from a September 2026 paper (finding 1).
-- **How results were checked.** Every attack was meant to be checked by two independent referees: one redoing each proof line by line, one checking the literature and trying to build counterexamples. Results marked *unrefereed* were not checked that way.
+- **What survived:** correct partial results, two corrections to how the targets should be stated, a ZFC answer to two open questions from a September 2026 paper (finding 1, emailed to the authors), and a positive answer to a third (finding 2, written up in full).
+- **How results were checked.** Each result was checked by independent referee agents: one redoing each proof line by line, one checking the literature and trying to build counterexamples. The status line of each finding says exactly how it was checked. No human expert has checked any of it.
+- **To continue:** see "How to continue" at the end.
 
 ## Notable findings, most significant first
 
@@ -64,6 +65,12 @@ The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldbe
 - **Correction from the referees:** it is not true that all known examples certify two wellfounded branches through equal models. Only the Neeman–Steel stack is known to; Martin–Steel use realizability, and by this very result Woodin's normal examples have different branch models under V = HOD.
 - **Limit:** this does not prove unique branches. A counterexample could still have different limit models that agree up to δ(T). Still open in ZFC: that two wellfounded branches of such a tree differ on some ordinal.
 
+**Strongest form so far** (checked by one proof referee, who found no flawed step and rated it minor; the literature referee was stopped before reporting). Source: `results/wave2/attack_goldberg-meets-trees.json`; report `referee-proof_goldberg-meets-trees.json`.
+- **Generic-multiverse form of Woodin's theorem (ZFC).** If two extender ultrapowers of grounds of a set-generic extension have a common ground, the two ultrapower maps agree on every ordinal (and on the generic HOD). So two wellfounded branches of a tree on V that leave V with different critical points have branch models in *different generic multiverses*.
+- **Above an extendible (ZFC + an extendible).** For a normal Steel-nice tree on V whose critical points lie above the least extendible and above the size of the forcing from the mantle to V, two distinct cofinal wellfounded branches have models with no common ground, no common set-generic extension and different mantles.
+- **The known examples:** in the Neeman–Steel tree and Woodin's stack the two branch embeddings of V are literally equal, so they satisfy every uniqueness theorem trivially.
+- **Still open (the referee's next lemma):** that two distinct cofinal wellfounded branches of a normal Steel-nice tree on V move some ordinal differently. That would follow from Steel's conjecture and is not refuted.
+
 ### 5. One form of the iterability target is false
 
 **Status:** literature referee; one step unverified. Source: `results/wave2/referee-lit_ubh-uniqueness.json`.
@@ -113,16 +120,16 @@ The attack proved three unconditional baseline theorems for countable hulls of V
 
 ## Unfinished when stopped
 
-**Attacks with no result yet (19 routes)**
-- *Exacting:* embedding-uniqueness, zf-kunen-supercompact, ketonen-counting, abl-conjecture-6-9, ground-reduction, weak-to-exact, reflection-strengthening.
-- *Iterability:* alternating-chains, length-omega-reduction, persistence-prove, persistence-refute, strategy-without-uniqueness, goldberg-meets-trees.
-- *Open questions from the papers:* hod-properties, cover-vs-ultra, extendible-above-ultraexacting, weak-cover-consistency, exacting-limits, homogeneously-berkeley.
+**All earlier attacks now have their referee checks**, except the literature check of `goldberg-meets-trees` (its proof check is done; see finding 4).
 
-**Finished attacks still without both referees**
-- *No referee:* merimovich-zfc-model (findings 1 and 2), stacks-from-normal, counterexample-normalization, weakest-sufficient-iterability.
-- *Literature referee missing:* far-side-structure, strength-of-failure, closure-strengthening.
+**Attacks stopped mid-run (16).** Their progress notes, written as they worked, are in `notes-in-progress/<route>.md`. They are unrefereed working notes, not results; a restarted attack is told to read its notes file and continue from it.
+- *Exacting cardinals:* embedding-uniqueness, zf-kunen-supercompact, abl-conjecture-6-9, ground-reduction, weak-to-exact, reflection-strengthening.
+- *Iterability:* alternating-chains, persistence-refute, strategy-without-uniqueness.
+- *Open questions from the papers:* exacting-limits, cover-vs-ultra, hod-properties, extendible-above-ultraexacting, weak-cover-consistency, homogeneously-berkeley.
 
-**To restart:** run `workflows/wave2-attacks-and-referees.js` with `args: {"routes": [...]}` for attacks, or `{"referee": [{"key": ..., "file": ...}]}` to referee a saved attempt. The script expects copies of the source papers at the scratchpad paths in its LIBRARY block. Those copies are not saved here; download them again from the URLs below.
+The longest notes are `exacting-limits.md` (a structural lemma towards Lücke–Poveda Question 2, and the observation that a full ZFC answer would refute a choiceless hypothesis that their paper uses) and `goldberg-meets-trees.md` (the work behind finding 4).
+
+**Set aside on the referees' advice:** persistence-prove (Persistence is false unless Steel's conjecture fails), ketonen-counting (vacuous as stated), length-omega-reduction (the proposed reduction does not work).
 
 ## Files
 
@@ -139,8 +146,22 @@ The attack proved three unconditional baseline theorems for countable hulls of V
 | `agent-logs/` | Every agent's work trail: its notes and tool calls, with tool output cut to 300 characters (one file per agent, grouped by run) |
 | `sources-downloaded.md` | Every paper the agents read, with download addresses (the copies themselves are not included) |
 | `tools/` | Small helper scripts used to convert the papers to text and to track the runs |
+| `question-9-answer.md` | Full write-up of finding 2, checked line by line by a third referee agent |
+| `email-draft-question-9.md` | Draft follow-up email to the authors about finding 2 (not sent) |
+| `results/verification-question-9/` | The writer's and checker's reports on the Question 9 note |
+| `notes-in-progress/` | Progress notes of the attacks stopped mid-run |
+| `workflows/resume-run-manifest.json` | Run IDs and arguments of the resumed runs of 29–30 November |
 
 Each JSON file has the fields `main_claim`, `steps` (labelled known / proved_here / gap), `new_theorems`, `next_lemmas`, `judgement`. Referee files add `step_verdicts`, `theorem_verdicts` and `best_surviving_result`.
+
+## How to continue
+
+1. **Re-download the papers.** The agents read local text copies, which are not saved here. Download each paper in `sources-downloaded.md` into a scratchpad folder, convert it to text with `tools/html2txt.py` (HTML) or `pdftotext` (PDF), and set the paths in the LIBRARY block at the top of `workflows/wave2-attacks-and-referees.js`.
+2. **Restore the notes.** Copy `notes-in-progress/*.md` to the notes folder named in the script's `notesFor` function, so each restarted attack picks up its own notes.
+3. **Run attacks in small batches.** Use `workflows/wave2-attacks-and-referees.js` with `args: {"routes": ["exacting-limits", "goldberg-meets-trees"]}` (two routes per run). Each attack is followed automatically by two referees. To referee a saved attempt instead, use `args: {"referee": [{"key": "<route>", "file": "<path to attempt JSON>", "focus": "<optional instructions>"}]}`.
+4. **Suggested first batch:** exacting-limits, embedding-uniqueness, alternating-chains, abl-conjecture-6-9, weak-cover-consistency, zf-kunen-supercompact (the ones whose notes show the most progress), plus the literature referee for goldberg-meets-trees.
+5. **Watch the usage limit.** Agents cut off by a limit lose their in-progress work except what is in their notes files. The weekly limit on the model used here resets Dec 1, 8pm UTC.
+6. **Email:** the first email (finding 1) was sent on 29 November. If the authors reply, the follow-up about Question 9 is drafted in `email-draft-question-9.md`.
 
 ## Primary sources
 

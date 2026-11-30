@@ -101,13 +101,20 @@
      "weak-to-exact"
     ]
    }
+  },
+  {
+   "task": "wljnr6zq5",
+   "run": "wf_00fb0852-f2a",
+   "args": {
+    "routes": [
+     "reflection-strengthening",
+     "strategy-without-uniqueness"
+    ]
+   }
   }
  ],
  "queued_attacks_stage2": [],
- "queued_attacks_stage3": [
-  "reflection-strengthening",
-  "strategy-without-uniqueness"
- ],
+ "queued_attacks_stage3": [],
  "deprioritized": [
   "persistence-prove (referee: Persistence false unless UBH-nn false)",
   "ketonen-counting (referee: statement vacuous)",

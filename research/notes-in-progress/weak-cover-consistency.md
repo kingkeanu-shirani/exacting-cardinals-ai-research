@@ -39,3 +39,48 @@ PLAN: Theorem A (ZF): delta supercompact, lambda in C^(3), lambda<gamma<delta, (
    (c) Y_c = union of {B' in Ycal: B' set of ordinals, otp <= tau}.
    Theorem B: (CB) from a Berkeley cardinal with Sigma_3-correct critical points + supercompact above (Goldberg Thm 2.8 proof + fixing ordinal parameters).
    MUST CHECK: LP2 Thm 3.2 proof - does it only use covers of sets of ordinals? If yes it would refute weak cover exactness above omega1-strongly compact.
+
+- [t+~3h] Read L4 (LP2) in full. LP2 Thm 3.2 needs a wellorder of V_alpha as an ELEMENT of Y (Claim 1), so it does not apply to weak cover exactness. Good: no conflict with the planned consistency theorem.
+
+## Detailed proofs worked out (to be transcribed into final answer)
+
+### Lifting lemma (L). ZF, delta supercompact, lambda<delta in C^(3), Q = Woodin forcing (ABL Thm 6.6), zeta a cardinal > delta,
+j: V_zeta -> V_zeta elementary, kappa_omega(j)=lambda, j(delta)=delta, Y in V_delta, j(Y)=Y. Then 1 forces_Q "V[G]_delta |= lambda exacting relative to Y".
+Proof outline (all checked): P=Q_lambda, R-dot, dense d: Q -> P*R-dot (6.6(iv)); p_j master condition; G_0 = G cap P, W=V[G_0] (ZF+DC_lambda), J^ : W_zeta -> W_zeta lift
+(forcing theorem for the set structure V_zeta[G_0]=V[G_0]_zeta, zeta a cardinal); R=R-dot^{G_0}, R'=J^(R)=j(R-dot)^{G_0}; j(d) dense embedding Q -> P*j(R-dot) so V[G]=W[F], F R'-generic.
+Fix limit alpha<delta, alpha > rank(Y), j(alpha)=alpha (cofinal in delta: sup_n j^n(alpha_0), cf(delta)>omega). In V[G]_delta (ZFC) take X elem. submodel of (V[G]_alpha,Y), |X|=lambda,
+V_lambda u {lambda} subset X; collapse (M,Ybar) coded by a subset of lambda so in W (R <lambda^+-closed + DC_lambda). By weak homogeneity of R in W:
+1 forces_R "exists X' elem (V_alpha,Y), V_lambda u {lambda} subset X', collapse(X',Y cap X')=(M,Ybar)". Apply J^ : same with R', (J^(M),J^(Ybar)), Y, alpha.
+So in V[G]=W[F] get X', tau: X' iso J^(M); e = tau^{-1} o J^|M o pi : (X,Y cap X) -> (V[G]_alpha, Y) elementary, e|V_lambda = J^|V_lambda, e(lambda)=lambda.
+Then Goldberg's downward closure (proof of Prop 3.4) gives all beta in (lambda,alpha). Homogeneity of Q removes the assumption p_j in G.
+NOTE: only ONE cardinal zeta>delta is needed per Y. Works for any Y in V_delta (not only sets of ordinals).
+
+### Covering lemma (Cov). From structural properties of Woodin's iteration AS DESCRIBED IN THE ABL PROOF SKETCH (not verified against Woodin SEM I Thm 225/226):
+(W1) Q direct limit of <Q_beta: beta<delta>, kappa_beta increasing cofinal in delta, Q_{beta+1}=Q_beta * Q^{kappa_{beta+1}}_{kappa_beta}, Q_beta in V_{kappa_{beta+1}},
+     kappa_{beta+1} strongly inaccessible in V; (W2) Q_beta forces <kappa_beta-DC; (W3) Q/Q_beta is forced <kappa_beta-closed; (W4) Q^eta_gamma adds surjections gamma -> V_xi, xi<eta;
+(W5) limit beta: kappa_beta = sup if sup strongly inaccessible, else sup^+ (so no V[G]-cardinal strictly between); (W6) in V[G|beta]: kappa_beta regular, kappa_{beta+1} strongly inaccessible.
+Claim: every set of ordinals s in V[G]_delta with theta=|s|^{V[G]} >= kappa_0 is covered by B in V with |B|^{V[G]}=theta.
+Key sublemma (ZF, chain condition without choice): N |= ZF, gamma_0<eta, gamma_0 regular, eta strongly inaccessible, Q=Q^eta_{gamma_0}. For every dense D there is alpha*<eta, cf(alpha*)=gamma_0,
+such that for every p in Q there is q in D with dom(q) subset gamma_0 x alpha* and q u p in Q. (alpha_{i+1} = bound for ranks of extensions in D of conditions with domain in gamma_0 x alpha_i;
+alpha* = alpha_{gamma_0}; p|alpha* has bounded domain since |dom p|<gamma_0=cf(alpha*).) Hence a name for f: gamma_0 -> Ord is covered by a set of ordinals in N of order type < eta.
+Case A theta=kappa_beta' (successor step): f in V[G|beta'+1] by (W2),(W3); cover in V[G|beta'] by sublemma; then cover in V by possible-values argument using Q_beta' in V_eta and strong inacc. of eta in V. otp<kappa_{beta'+1} so V[G]-size theta by (W4).
+Case B theta = sup_{alpha<beta} kappa_alpha < kappa_beta, beta limit: theta singular in V[G] (else strongly inaccessible in V, so kappa_beta=theta). Write s as union of rho_0=cf(theta) pieces of
+regular size, cover each (Case A) by B_i in V, the sequence <B_i> is in V[G|beta_0] for beta_0<beta with kappa_{beta_0}>rho_0 (W2,W3); take union of all possible values of the name: size <= kappa_{beta_0}*theta.
+
+### Theorem A (ZF): delta supercompact, lambda in C^(3), lambda<gamma<delta, (CB) [for all y in V_delta, tau<delta: exist Ycal in V_delta, y in Ycal, V_gamma surjects onto Ycal, a cardinal zeta>delta,
+j: V_zeta->V_zeta elementary with kappa_omega(j)=lambda, j(delta)=delta, j(tau)=tau, j(Ycal)=Ycal]. Then V[G]_delta |= ZFC + lambda limit of extendibles + lambda weakly gamma'-cover exacting,
+gamma' = |V_gamma^V|^{V[G]}; moreover every y in V lies in a set of V[G]-size <= gamma' relative to which lambda is exacting ("ground cover exactness").
+Cover: B in V covering s (Cov), tau=otp(B), Ycal from (CB) for (B,tau), Y_c = union of {B' in Ycal: B' set of ordinals, otp(B')<=tau}.
+
+### Theorem B (ZF, uses Goldberg Lemma 2.9 = well-ordered collection): (Berk+) for delta_B: for all alpha>delta_B>beta and A subset V_alpha there is elementary j:(V_alpha,A)->(V_alpha,A)
+with beta<crit(j)<delta_B and crit(j) in C^(3). delta>delta_B supercompact, gamma in (delta_B,delta) with V_gamma Sigma_2-elementary in V. Then some lambda<delta_B in C^(3) satisfies (CB) (for every cardinal zeta>delta).
+Proof = Goldberg's proof of Thm 2.8 with counterexamples (y,tau,zeta), minimal zeta_0 and tau_0 definable from X, lambda in (V_{zeta**},A), hence fixed by i.
+
+### Obstruction (F5 refined): any family I in V of embeddings i: V_zeta->V_zeta with |I|^{V[G]} <= theta fails: s = theta u {sup i"mu_i : i in I}, mu_i = least V[G]-successor cardinal >theta moved by i.
+ZFC analogue: a set of <= theta exacting pairs with domains of size <= theta cannot witness weak theta-cover exactness.
+
+### Dead ends / negative findings
+- Single Reinhardt j (ABL hypothesis): j_n-fixed ground covers do not exist (F5); cannot decide weak cover exactness of the ABL model from ABL's hypothesis.
+- LP2/Goldberg proofs do not adapt: need wellorder as element of Y / elementary sigma; covers of sets of ordinals cannot carry code (union trick).
+- "Stationary" version for sets of ordinals (E cap [nu]^theta stationary): could neither prove in the model nor refute in ZFC. Open.
+- Least gamma: lower bound lambda (gamma<lambda impossible); construction gives |V_gamma|^{V[G]} with gamma a Sigma_2-correct ordinal above the Berkeley cardinal. Whether gamma=lambda or lambda^+ possible above an extendible: open.

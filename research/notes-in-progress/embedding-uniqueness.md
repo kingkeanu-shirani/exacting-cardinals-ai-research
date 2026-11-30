@@ -52,3 +52,38 @@ Standing: lambda exacting, zeta > lambda with V_zeta |= ZFC (or cf(zeta) large),
    contains a delta-ground, hence equals it). Then MM |= GA + delta extendible + lambda exacting (LP1 Thm 1.6 + U1), and
    by Goldberg Thm 4.9/4.14 HCD^MM is a ground of MM, so MM |= V = HCD. So CONF => Con(CONF + GA + V = HCD).
    [FROM MEMORY: Usuba's theorem; downward absoluteness of extendibility to a ground by forcing of size < delta. To re-check.]
+
+## 3. Further results and dead ends (session 1, continued)
+(O5) OD-INVARIANCE (Osinski-style least counterexample; proof = proof of Osinski L5.2 with an extra OD parameter):
+   for every zeta, alpha<lambda, every X elementary in V_zeta of size lambda containing V_lambda u {lambda}, and every p in X that is OD
+   (in particular every ordinal), there is exacting j on X, crit(j) > alpha, j(p) = p.
+   With (O1): for lambda^+-complete U in X and eps in cap(U cap X) there is exacting j2 on X[eps] with j2(eps)=eps; then
+   eps in cap(U cap X) cap cap(j2(U) cap j2[X]).  (U and j2(U) share the seed.)  Does NOT give j2(U)=U (P5 forbids it for singularizing U).
+(O6) REFLECTION IDENTITY. S = <S_a : a<lambda> in X partition of S^{lambda^+}_omega into stationary sets, eta_X = X cap lambda^+,
+   eta' = sup j[eta_X], cf(eta_X) > omega. Then {a : j(S)_a reflects at eta'} = j[{a : S_a reflects at eta_X}].
+   (j|eta_X is continuous at cof omega, j[eta_X] is omega-club in eta'; T_b cap j[eta_X] empty for b not in ran j.)
+   With delta strongly compact one can choose X with {a: S_a reflects at eta_X} cofinal in lambda (size < delta). No contradiction.
+(O7) STRUCTURE (from ABL Lemma 6.7, read in L1): in the intended model exacting embeddings are tau^{-1} o (j_*|M) o pi with j_* an
+   I1 embedding of V_{lambda+1} and M the collapse of X. In general: C_zeta = {collapses of X elementary in V_zeta, size lambda, containing V_lambda u{lambda}};
+   lambda exacting iff for M in C_zeta some I3 k has Ult(M,E_k) wellfounded and in C_zeta (this is ABGL Thm 3.4 in other words).
+   For plain exacting pairs Ult(V,E_k) is in general ILLFOUNDED (exacting < I2 in consistency strength, ABGL abstract), so there is no
+   embedding of the universe around: Goldberg's framework (embeddings of V) is not available. For ultraexact pairs k is I1 (ABGL Thm 3.1).
+(O8) Ultraexact => no omega-Jonsson function for lambda is OD from a parameter in V_{lambda+1}; V != HOD_{V_{lambda+1}}.
+   Proof via k in X: c' = j(c) = c_{k^+(A0)} in X, H = k[lambda], b in X cap [H]^omega with c'(b) = crit, a = k^{-1}[b], contradiction.
+   NOT NEW in substance: immediate from ABGL Thm 3.1(2) (every OD A subset V_{lambda+1} has an embedding of (V_{lambda+1},A)).
+(O9) ULTRAEXACT FACTORIZATION: k in X => E = E_k in X, Ult(V_zeta,E) wellfounded, M_E inner model of V_zeta, and
+   j = tau o i_E|X where tau = pi'' o pi^{-1}: X cap M_E -> V_zeta is elementary (from the hull in M_E cap V_zeta to V_zeta), tau|H(lambda^+) = id.
+   The non-definable part of an ultraexact embedding is an embedding of a hull of the I2-ultrapower back into V.
+(O10) INTERNAL GOLDBERG: delta extendible < lambda, (X,j),(X,j') ultraexact, crit > delta, V_zeta |= enough ZFC. If Ult(Xbar,E_k) = Ult(Xbar,E_k')
+   (same transitive set) then k = k' (Goldberg Thm 4.19 inside Xbar, both ultrapower maps are definable over Xbar into the same inner model).
+(O11) ULTRAPRODUCT (delta strongly compact < lambda): W fine delta-complete on P_delta(V_zeta), i = i_W, choose exacting c_sigma on
+   X_sigma = Sk(V_lambda u {lambda} u sigma), crit > delta; Jhat = [c_sigma]_W is M-exacting at i(lambda) with domain containing i[V_zeta];
+   J = Jhat o i : V_zeta -> V^M_{i(zeta)} is a TOTAL elementary embedding, J != i|V_zeta on ordinals, crit(J) = delta, J(lambda) = i(lambda) > lambda.
+   DEAD END for contradiction: J is "short" (critical sequence leaves V_zeta), Kunen/Goldberg class arguments do not apply; a class version
+   would need a tower sending delta to Ord. But it shows total definable set embeddings into omega-closed targets are non-unique (conditional on CONF-like hyp).
+(O12) Dead ends: (i) Ketonen order: only o(j(U)) = j(o(U)); (ii) small-completeness U (delta-complete on lambda^+): U cap X is NOT derived
+   from j by any seed (a function g: lambda^+ -> delta in ran j not constant mod j(U) kills the intersection); (iii) self-embedding pairs
+   j[X] subset X exist in Prikry-type models M_omega[g] (tree absoluteness), so the minimal-hull case cannot be refuted without compactness;
+   (iv) (O4) extendibility of delta in HCD / mantle being a delta-ground: could not verify, DROPPED.
+PLAN: write final answer with T1 (seed extension, non-uniqueness), T2 (internal Goldberg for ultraexact + factorization), obstruction
+   example (V_zeta^{M_omega}, id, i) from I2 above an extendible, and the precise list of where Goldberg's proof breaks.
