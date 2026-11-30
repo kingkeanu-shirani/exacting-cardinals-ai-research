@@ -1,0 +1,153 @@
+{
+ "step_verdicts": [
+  {
+   "id": "A1",
+   "verdict": "sound",
+   "note": "Re-derived (F1)–(F3) by induction along the tree. Each uses normality (increasing lengths, T-pred(α+1) = least β with crit(E_α) < lh(E_β)) and lh(E) < i_E(crit E); the third clause of (F1) uses that functions [κ]^n → V_{κ+1} are coded inside V_{κ+1}. 'Strong-short' equals Steel's 2.33(a),(c) plus inaccessible length: a (κ,λ)-extender ultrapower contains only λ many subsets of λ, so strength = λ exactly. Both definitions of nice checked against L7 Def 2.33 and the book's Def 2.9.1 (book.txt line 4308)."
+  },
+  {
+   "id": "A2",
+   "verdict": "sound",
+   "note": "Known (Martin–Steel); (c) confirmed in L7 lines 6723–6725 and in the book before Lemma 7.3.5. Hypothesis check for (b): the branch-existence theorem needs a plus-two tree with countably closed extenders. A countable normal Steel-nice tree qualifies, because cof^V(lh E_α) > ω (C2) keeps the supremum of later critical points below lh(E_α). For trees nice only in the weak sense the sup form of plus-two can fail when cof^V(lh E_α) = ω; this is not used. Exact Martin–Steel formulations not re-read (source not in library)."
+  },
+  {
+   "id": "A3",
+   "verdict": "sound",
+   "note": "Checked against the text of Goldberg's paper (uniq.txt): Thm 3.3 (V = HOD), 3.4 (definable embeddings agree on Ord), 3.5 (arbitrary class embeddings agree on Ord), 4.18 (Ground Axiom plus class many strongly compacts), 4.19 (above the least extendible), 5.2 (UA) are quoted correctly. Def 1.1: 'uniqueness above δ' means at most one elementary j: V → M with crit(j) > δ, which is how the attempt uses it. Re-derived Thm 3.4 including the Gaifman step (cofinal Δ0-elementary implies elementary, so 'defines an elementary embedding into the same target' is a single first-order condition on the parameters) and the passage from Ord to OD. Not used by the attempt: Thm 4.17 (class many strongly compacts ⟹ the two embeddings agree on a ground)."
+  },
+  {
+   "id": "A4",
+   "verdict": "sound",
+   "note": "Classical. Statement ⋂ M_n = M_ω[critical sequence] confirmed as Theorem 14 of Hayut, arXiv:2308.05553 (fetched). Cone homogeneity of Prikry forcing re-derived."
+  },
+  {
+   "id": "B1",
+   "verdict": "sound",
+   "note": "Items (1), (2), (4) and both amendments verified in the sources: L8 (cbh.txt) lines 70–94, 106–110, 185–223, 248–409; L7 Def 2.33, Lemma 4.25, pp.152–154; book Def 2.9.1 and Lemma 7.3.2 (stated for 'a class of nice extenders', no coherence). Equality of the two embeddings of V in the Neeman–Steel tree follows from L8 Claims 2.2–2.3 as claimed. Item (3) (Woodin's normal examples) is unverifiable: Suitable extender models I is not in the library and a search did not give its text; only the descriptions in L8 pp.1–2 and L7 p.153 are available."
+  },
+  {
+   "id": "C1",
+   "verdict": "sound",
+   "note": "(i) Induction is correct: ⟨f_k⟩ ∈ M_m and ⟨a_k⟩ ∈ M_n by ω-closure, ⟨a_k⟩ is bounded in λ, V_λ of M_n lies in Ult(M_m,E_n) by (F1). (For the weak notion of nice one needs λ ≤ i_E(κ) to transfer strength from Ult(M_n,E_n) to Ult(M_m,E_n); fine for strong-short.) (ii) Correct: T ∈ P, same models, branches in P, wellfoundedness absolute by ω-closure, 'there is a countable tree of this kind on the universe with two cofinal wellfounded branches' is first-order, then elementarity of j. The elementary j: V → P is used only in the last line. Trivial but right."
+  },
+  {
+   "id": "C2",
+   "verdict": "sound",
+   "note": "Re-proved both parts. (cov) uses ω-closure of V only through i_{0,ξ}(⟨f_n⟩) = ⟨i_{0,ξ}(f_n)⟩. (cof): the limit case needs that the image of β is never a critical point; this holds because crit(E_η) is measurable in the model E_η is applied to (the derived normal measure lies in V_{κ+2}, which is inside the agreement, lh(E_β) being a limit). The case θ = ν is the only place where non-measurability of lh(E_η) in M_η is used. Matches Steel's Claims 4.26, 4.27."
+  },
+  {
+   "id": "C3",
+   "verdict": "sound",
+   "note": "Checked line by line. E is an M_τ-extender because P([ρ]^n) ⊆ V_ν is common to M and M_τ. The hull H ∋ f_n has M_τ-size < ν, its collapse P lies in H_ν = V_ν of M_τ (ν inaccessible there), hence in M; π is the identity on ρ+1 so S_n is unchanged; each g_n ∈ M (the sequence need not be), giving j(g_{n+1})(a_{n+1}) < j(g_n)(a_n) in M′. No use of continuity of j at ν and no need for ν_τ ≤ ρ. This is Steel's argument in the proof of L7 Lemma 4.25 for arbitrary j."
+  },
+  {
+   "id": "C4",
+   "verdict": "sound",
+   "note": "The mathematical statement about Ult(M_τ, E_b) is proved correctly: cof^V(ν) > ω and cof(δ(U1)) = ω give ρ < ν with δ(U1) ≤ i_b(ρ); then C3 and the natural embedding of Ult(M_τ,E_b) into Ult(M_τ,E). The identification of Ult(M_τ,E_b) with the model of br(b) in W(U0,U1), and of τ with m(b,U0,U1), rests on Steel's Remark 3.61 and the display in the proof of 4.25, both stated without proof in L7 (lines 5409–5411, 6657–6661); I checked them on small examples only. Two wording points. (a) 'This means lh(E_τ) is singular or measurable' is one implication only (cof^V = ω ⟹ singular or measurable in M_τ). (b) Neeman–Steel is not literally an instance: U0 = ⟨F⟩ is not strong-short (lh F singular); the conclusion cof^V(lh F) = ω is merely consistent with the dichotomy. The remark that Steel's 2019 text uses i_b(ν) ≥ δ(U) plus continuity, while the criterion of Remark 3.61 (dom(E_b) ⊆ V_ν) makes continuity unnecessary, is correct."
+  },
+  {
+   "id": "C5",
+   "verdict": "sound",
+   "note": "Verified: |H_ξ ∩ ν̃| ≤ 2^κ·|ξ| < ν̃ (only functions into κ matter since j(κ) > ν̃), C is club, an inaccessible ν ∈ C above κ is non-measurable, the factor map k has critical point ν and k(ν) = ν̃ (ν̃ is the least measurable above κ in M⁺ as well, since V_{ν̃+2} ⊆ M⁺), V_ν ⊆ H_ν via j(w), and ν < i_F(κ). So F satisfies L7 Def 2.33 while Ult(V,F) ⊨ 'lh(F) is measurable'. The sentence 'ν is regular and not measurable in M_∞^T' in the 2019 proof of Lemma 4.25 therefore does not follow from Def 2.33 (coarse coherence does not obviously help either); the book's Def 2.9.1 removes the issue, and C4 repairs the 2019 proof."
+  },
+  {
+   "id": "C6",
+   "verdict": "unverifiable",
+   "note": "(1) Agrees with the sources: L8 p.2 ('regarded as a tree on V, T has exactly one wellfounded branch') and L7 pp.153–154 / book p.316 (W(U0,U1⌢b) = U1⌢b⌢i_b(F), 'only one of the two is actually an iteration tree'). I re-derived that the n-th model of T on Ult(V,F) is Ult(V, j_{0,n}(F)) (finite version of L8 Lemma 3.2; j_{0,n} is continuous at δ and agrees with the map on Ult(V,F) on V_δ). 'Exactly one branch of T on V is wellfounded' cannot be derived from properties (1)–(6) of L8 Lemma 1.5: it is a feature of the one-step construction, asserted but not proved in L8 and L7. If it failed for some such chain, T on V would itself be a counterexample. (2) For Woodin's stack the shape of W (length ω, F absent, τ = ω, branch models Ult(N,E_b), Ult(N,E_c)) is the author's hand derivation; I reproduced the bookkeeping informally and it is consistent with Remark 3.61 and with Steel's 'when acting on N', but the only printed support for 'one normalized branch is illfounded' is Steel's sentence 'in both examples the branches b and c are not equally good' and Remark 4.33/7.3.10."
+  },
+  {
+   "id": "D1",
+   "verdict": "sound",
+   "note": "Checked line by line. (F3) gives i_{γ,b}(x) = i_b(g)(d) because crit(i_{γ,b}) ≥ ν_γ, so i_b = i_c forces i_{γ,b} = i_{γ,c} and equal critical points; (F2) gives crit(i_{α+1,b}) ≥ λ and crit(i_{β+1,c}) > λ, so G = H↾λ ∈ M_β; (F1) puts G in V_{λ+1} of Ult(M_α,G); then Ult(M_α,G) computes the order type i_G(κ) from G and V_{κ+1}, contradicting that i_G(κ) is a strong limit cardinal there above λ. Uses normality and strength = length < i_G(κ) essentially; wellfoundedness and cofinality of the branches are not needed. Remark: the first half (i_b = i_c ⟹ i_{γ,b} = i_{γ,c}) holds for every non-overlapping tree, since tail maps fix the generators of i_{0,γ}. Folklore in substance (the same 'G ∈ N / G ∉ N' device is in L7 Lemma 2.40)."
+  },
+  {
+   "id": "D2",
+   "verdict": "sound",
+   "note": "(a) Correct: branch embeddings of a set-sized tree on V are definable from the tree and the branch (the direct limit is set-like), so Thm 3.4 applies; agreement on Ord gives agreement on OD sets. (b) Correct for chains in which the branch critical points are those of the first two extenders (normal chains); for arbitrary chains read 'crit(i_even) ≠ crit(i_odd)'. (c) Correct; no embedding V → P is needed, only T ∈ P and ω-closure. (d) Correct given Goldberg's theorems; for 4.19 the hypothesis is crit(i_b) > least extendible (one of the two suffices, since equal models force equal critical points by 3.5). It does not cover trees that use a critical point ≤ the least extendible on the common part before the split."
+  },
+  {
+   "id": "D3",
+   "verdict": "sound",
+   "note": "True but trivial, and the two-branch hypothesis is idle: any tree of countable limit length has cof^V(δ(T)) = ω, and regular cardinals of Ult(V,F) above the generators have uncountable V-cofinality by the covering argument. Read 'singular' as 'cof^{Ult(V,F)}(δ(T)) ≤ η'; δ(T) need not be a cardinal of Ult(V,F). Whether Woodin's normal examples have the stated shape rests only on the description in L8 pp.1–2."
+  },
+  {
+   "id": "E1",
+   "verdict": "sound",
+   "note": "Checked: T ∈ M_n for all n by ω-closure of M_n and T ⊆ N; ⋂ M_n = N[g] is ω-closed in V; models, branches and wellfoundedness are absolute between V and N[g]; then genericity of g, cone homogeneity (ground-model parameters only) and elementarity of i_{0,ω}. Depends on Bukovský–Dehornoy (confirmed via Hayut, Thm 14)."
+  },
+  {
+   "id": "E2",
+   "verdict": "sound",
+   "note": "Checked: the concatenation I⌢T is a tree on V; non-overlapping in the sense of L8 p.2 (spt(U_n) = κ_n+1, later critical points larger); the plus-two condition at the measure steps is vacuous (no later extender is applied at or below them); countable closure is internal to each model. Applies to UBH_cc (measures allowed), not to UBH-nn: measures are not nice extenders, so the 'must survive Prikry forcing' constraint in the judgement is established for UBH_cc only."
+  },
+  {
+   "id": "F1",
+   "verdict": "misstated",
+   "note": "(a) is Martin–Steel (A2(c)) and is fine. (b) is a heuristic, not a theorem, and one inference is false: from crit(E_ξ) ≤ κ it does not follow that later critical points on the branch exceed κ (take crit(E_ξ) < lh(E_ξ) ≤ crit(E_η) ≤ κ). What (F2) gives is: critical points of extenders used along a branch of a normal tree are strictly increasing, so no ordinal is the critical point of two branch segments. That suffices against the literal Neeman–Steel witness (crit(k_{α_n,α_{n+1}}) = κ_even for all n, L8 items (i)–(iv)) but not against other witnesses. The 'mismatch' part is excluded only under the hypotheses of D2(d), not in ZFC (gap G2). Repair: 'a normal Steel-nice CBH counterexample yields a UBH-nn counterexample; the specific Neeman–Steel witness has no normal analogue; under V = HOD, UA or above the least extendible the equal-model mismatch is unavailable'."
+  },
+  {
+   "id": "G1",
+   "verdict": "sound",
+   "note": "Correctly labelled as open; nothing is claimed. The test case (a chain on N = M_ω with δ(T) = κ_ω) is exactly the normal form of a Woodin-type stack (C6(2)); as an instance of UBH_cc it needs the unproved normalization lemma for measures, because I⌢T is a stack, not a normal tree, when the chain's critical points lie below κ_ω."
+  },
+  {
+   "id": "G2",
+   "verdict": "sound",
+   "note": "Correctly labelled as open. The statement is implied by UBH-nn, so it cannot be refuted without refuting UBH-nn. With equal models both branches are of hit type and δ(T) is a measurable Woodin cardinal of the common model (refereed W4/W5), and i_b, i_c agree on Ord and HOD; I also found no ordinal separating them."
+  }
+ ],
+ "main_claim_established": false,
+ "gap_diagnosis_correct": true,
+ "gap_notes": "The first gap is located correctly: no counterexample to UBH-nn was produced and none was excluded. For the two stack examples, 'one normalized branch is illfounded' is a feature of the one-step construction, not a consequence of the listed properties of the chain; G2 (equal models in plain ZFC) is a genuinely open weakening of UBH-nn.\n\nOne part of the diagnosis is wrong. 'Equal branch models are the only device by which the known examples certify two wellfounded branches' (main claim (3), why_gap_is_hard, and the last sentence of W3) is verified only for the two stack examples. For Woodin's non-overlapping examples it is unsupported, and the attempt's own tool argues against it:\n- Let U = ⟨F⟩⌢T be non-overlapping in the sense of L8 p.2, with T a chain on Ult(V,F). Every chain extender has critical point ≥ spt(F), so both chain embeddings k_b, k_c fix the generators of F.\n- If N_b = N_c and uniqueness of elementary embeddings holds (for example V = HOD, Goldberg Thm 3.3), then k_b∘i_F = k_c∘i_F, hence k_b = k_c on all of Ult(V,F).\n- That is impossible for a chain whose two branch embeddings have different critical points, as in every chain built by the Martin–Steel or Andretta method.\n- Woodin's theorem needs only a supercompact with a Woodin cardinal above, which is consistent with V = HOD. So in such universes his two wellfounded branches have different models.\nSo a second certification device exists in the literature, which the attempt did not see (Suitable extender models I was unavailable to it and to me). This is conditional on the description of Woodin's examples in L8.\n\nSmaller points. (i) attempts_on_gap item 3 calls I⌢T 'a normal tree' for a chain built along the critical sequence; that is a stack. Only trees above κ_ω concatenate to a non-overlapping tree, and for those δ(T) > κ_ω. (ii) The 'must survive Prikry extensions' constraint is proved for UBH_cc, not for UBH-nn. (iii) D3 does not use two branches.",
+ "theorem_verdicts": [
+  {
+   "claim": "Equal-model obstruction (D1 + D2): distinct cofinal branches of a normal strong-short tree on V induce distinct embeddings; hence different branch models under V = HOD, UA, Ground Axiom plus class many strongly compacts, or with critical point above the least extendible; in ZFC equal models force agreement on Ord and HOD.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Verified in full; the cases beyond V = HOD rest on Goldberg's published theorems, whose statements I checked in the text. D1 is folklore (same device as L7 Lemma 2.40). Goldberg's paper never mentions iteration trees (grep) and one web search found no such application, so the combination appears not to be in print. It is a two-step corollary that closes one certification device; it does not reduce UBH-nn. Precise hypothesis for the extendible case: crit(i_b) above the least extendible. The appended sentence about 'the only device of the known examples' is not part of the theorem and is unsupported (see gap notes)."
+  },
+  {
+   "claim": "Hiding dichotomy (C2–C5): a wellfounded branch of the second tree of a stack has an illfounded normal form Ult(M_τ, E_b) only if cof^V(lh E_τ) = ω; transfer theorem for arbitrary j; a 2019-nice extender can have measurable length in its own ultrapower.",
+   "verdict": "correct_and_known",
+   "significance": "minor",
+   "note": "The argument is Steel's: proof of L7 Lemma 4.25 and of Lemma 7.3.2 in the 2022 book, with Remark 4.33/7.3.10 ('this departure from niceness is essential'). New here: the formulation that isolates cof^V(lh E_τ) = ω as the only use of non-measurability, and the example C5 showing that one sentence of the 2019 proof does not follow from Def 2.33 (repaired by C4; the book's redefinition of nice avoids it). The identification with the normalized tree relies on Steel's unproved Remark 3.61."
+  },
+  {
+   "claim": "Closed base is idle (C1): over an ω-closed inner model P with elementary j: V → P a countable two-branch tree of a first-order kind pulls back to V; finite nice trees have ω-closed models.",
+   "verdict": "correct_and_known",
+   "significance": "none",
+   "note": "Three-line elementarity and absoluteness argument; the point is made informally in L8 p.2 ('too close to V to hide the distinction') and for the same tree in L8 Prop 2.6. Correct and useful as the answer to route question (ii), but trivial."
+  },
+  {
+   "claim": "D3: for an extender F over V and a tree on Ult(V,F) above the generators of F with two cofinal wellfounded branches, δ(T) is singular in Ult(V,F).",
+   "verdict": "correct_possibly_new",
+   "significance": "none",
+   "note": "True, but the two-branch hypothesis is idle for trees of countable limit length: cof^V(δ(T)) = ω always, and regular cardinals of Ult(V,F) above the generators have uncountable V-cofinality. No constraint specific to failures of UBH."
+  },
+  {
+   "claim": "Prikry reformulation (E1, E2): countable trees on the ω-th iterate N in V are the countable trees on N in N[g]; a two-branch tree of a given kind exists on N iff Prikry forcing forces one on the ground model; UBH_cc implies its absoluteness to Prikry extensions for ground-model trees above κ.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Verified; a short corollary of Bukovský–Dehornoy, cone homogeneity and elementarity. Unlike Woodin's absoluteness theorem (L7 Thm 4.30) it covers new trees on the ground model, but only above κ and only for the class with measures allowed (UBH_cc). It gives a search space, not a reduction."
+  }
+ ],
+ "next_lemma_verdicts": [
+  {
+   "statement": "ZFC equal-model obstruction: distinct cofinal wellfounded branches b, c of a countable normal strong-short tree on V have i_b(α) ≠ i_c(α) for some ordinal α, hence M_b ≠ M_c.",
+   "verdict": "plausible_open",
+   "note": "Implied by UBH-nn, so not refutable short of refuting UBH-nn. With equal models both branches are of hit type and δ(T) is a measurable Woodin cardinal of the common model; G and H↾lh(G) are Mitchell-comparable extenders agreeing on OD sets. Woodin's theorem that distinct normal measures can have the same ultrapower shows no soft argument works; a proof must use the tree. Yield is limited: it removes one device, and at least one known example (Woodin's non-overlapping one) evidently does not use that device."
+  },
+  {
+   "statement": "Normalization with measures: for the ω-iteration I of a normal measure and a countable normal tree T on its last model with countably closed extenders, W(I,T) exists as a non-overlapping tree on V with countably closed extenders, and cofinal wellfounded branches of T map injectively to cofinal wellfounded branches of W(I,T).",
+   "verdict": "plausible_open",
+   "note": "The wellfoundedness transfer goes through by the C3 argument: if m(b,I,T) = n is finite, Ult(M_n,E_b) is wellfounded because cof^V(κ_n) > ω and countable subsets of M_n are covered by sets of size < κ_n; otherwise the normal form is M_b itself. What needs work is the existence and shape of W for non-nice steps: measures have strength κ+1, embedding normalization need not coincide with full normalization (L7 Remark 4.42), and 'countably closed in the model it comes from' must be checked for extenders moved to a different model of W. Injectivity should follow from the zipper argument (L7 Lemma 4.38)."
+  },
+  {
+   "statement": "Extender version of Bukovský–Dehornoy: for a Steel-nice extender G with ω-th iterate N, ⋂_n M_n = N[g] for g generic over N for a cone-homogeneous extender-based Prikry forcing.",
+   "verdict": "plausible_open",
+   "note": "Not what is in print as stated. Hayut, arXiv:2308.05553, Theorem 42 (after Merimovich) proves M_ω[G] = ⋂_n M_n[H_n], where H is V-generic for the direct-extension forcing {f: λ ⇀ κ^{<ω}, |f| ≤ κ}; without H there is in general no reason for V to contain an N-generic for the extender-based Prikry forcing, so the literal statement in V is doubtful. The route can probably be rerun in V[H] (the forcing is κ⁺-closed, so countable trees are unchanged, and M_ω[G] is ω-closed by Hayut's Lemma 43), provided cone homogeneity of the relevant extender-based forcing is established; I did not verify that."
+  }
+ ],
+ "best_surviving_result": "In ZFC, if b ≠ c are cofinal branches of a normal iteration tree on V each of whose extenders E satisfies in its model 'lh(E) = strength(E) is strongly inaccessible and lh(E) < i_E(crit E)', then i_b ≠ i_c; consequently two cofinal wellfounded branches of such a tree have different models whenever V = HOD, or UA holds, or the Ground Axiom holds with a proper class of strongly compact cardinals, or crit(i_b) lies above the least extendible cardinal, while for an arbitrary tree on V equal branch models force i_b and i_c to agree on Ord and on HOD.",
+ "overall": "Verdict: honest partial progress with no false claim of proof. Target A is neither proved nor refuted. I set main_claim_established to false because the main claim asserts six items as fully established and three of its sentences fail that standard; the theorem-level content of (1)–(5) is correct.\n\nWhat I verified line by line: C1, C2, C3, C4, C5, D1, D2, D3, E1, E2. All are correct.\n- Elementarity is used with the right structures and parameters. The Woodin argument is applied to embeddings of V, or of an ω-closed P containing the tree, never to tail maps from M_γ.\n- The only cardinal arithmetic is the hull-size bound in C3, the bound on H_ξ ∩ ν̃ in C5 and the order-type count in D1. All three check.\n- ω-closure of V enters exactly at i(⟨f_n⟩) = ⟨i(f_n)⟩ (covering), at T ∈ P (C1, D2(c), E1) and in Martin–Steel branch existence.\n\nWhat fails or is unsupported:\n- F1(b): one inference is false, and 'the Neeman–Steel CBH mechanism cannot occur in a normal tree' is a heuristic. A repaired weaker statement is in the step note.\n- The 'only device' sentence: verified only for the two stack examples, and in tension with D2 for Woodin's non-overlapping examples (argument in gap notes). The corresponding sentence of W3 in the update block should be withdrawn or restricted to the stack examples.\n- 'Exactly one normalized branch is wellfounded' (C6): for Neeman–Steel it is stated in print (L8 p.2; L7 p.154; book p.316) but rests on the one-step construction. For Woodin's stack it rests on one sentence of Steel plus the author's hand derivation.\n\nReferee focus (3), equal-model obstruction: correct as stated. Theorems 3.3, 3.4, 3.5, 4.18, 4.19, 5.2 of Goldberg match their use; 4.19 needs the critical point above the least extendible. 'Distinct branches induce distinct embeddings' is proved correctly and is folklore in substance. I found no statement of the application to tree branches in the literature (Goldberg's paper does not mention iteration trees; one web search). Significance: minor.\n\nReferee focus (1), hiding dichotomy: correct. It is Steel's argument (L7 Lemma 4.25, book Lemma 7.3.2 and Remark 7.3.10) in sharper form. C5 exposes a small gap in the 2019 proof, which C4 repairs and the book's definition of nice avoids. The Neeman–Steel stack normalizes to T on V, as both L8 and L7 say. The Woodin stack normalizes to a length-ω tree with branch models Ult(N,E_b), Ult(N,E_c); this is consistent with Remark 3.61 but not proved in print.\n\nOther observations:\n- D3 is trivial (two branches not used).\n- E2 concerns UBH_cc, not UBH-nn.\n- The book's Lemma 7.3.2 does remove the coherence hypothesis, so that Round 1 next lemma is already in the literature.\n- The suggested extender Bukovský–Dehornoy lemma is known only in the form with an extra generic H (Hayut, Thm 42).\n\nRecommendation: obtain Woodin's Suitable extender models I and extract how the non-overlapping example certifies two wellfounded branches, since by the argument above it cannot be equal models in universes with unique embeddings. That device, not the equal-model one, is what an ω-closed counterexample or a proof of UBH-nn has to confront.\n\nCould not check: Woodin's Suitable extender models I; Martin–Steel and Andretta originals (one-step construction, exact plus-two hypotheses); proofs of Goldberg's 4.18, 4.19, 5.2 (statements only); Steel's Remark 3.61 (stated without proof); cone homogeneity of extender-based Prikry forcing.\n\nResources used: 3 web searches, 2 fetches from arxiv.org. Nothing was written in the repository; I added one new directory under the library base and changed no existing file.\n\nFiles:\n- Attempt: /home/user/hi/research/results/wave2/attack_counterexample-normalization.json\n- Sources read: /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/dl/cbh.txt (in full)\n- /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/dl/sc2019.txt (lines 1760–1870, 5369–5470, 6620–6880, 6975–7115)\n- /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/B5_uniqueness/uniq.txt (lines 1–345, 520–700)\n- /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/A2_counterexample/book.txt (Def 2.9.1, Lemma 7.3.2, pp.315–316)\n- Fetched by me: /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/ref_a2_proofs/hayut.txt (Hayut, arXiv:2308.05553)"
+}

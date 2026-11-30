@@ -1,0 +1,132 @@
+{
+ "step_verdicts": [
+  {
+   "id": "L0",
+   "verdict": "sound",
+   "note": "Bibliographic claim confirmed in /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/A7_stacks/book2022.txt. Def. 2.9.1 (p. 66, lines 4308-4311): nice iff (a) strictly short, lh(E) < λ(E); (b) 'for some ν, lh(E) is the least strongly inaccessible η such that ν < η'; (c) V_lh(E) ⊆ Ult(V,E). Lemma 7.3.2 (p. 312, lines 19365-19367): 'Let F be a class of nice extenders, and suppose that F-UBH holds; then whenever s is a stack of F-trees with last tree U, then U has at most one cofinal, wellfounded branch.' §6.5 (pp. 267-268, lines 16618-16680) has the quoted sentence 'We are not assuming the extenders used in T and U come from a coherent sequence, but it is not too hard to show that W(T,U) is normal, provided its models are wellfounded'; §6.6 coarse case and Lemma 6.6.25 (lines 17392-17421), 7.3.5 (19492), 7.3.13 (19692) are as described. 2019 side (dl/sc2019.txt): Def. 2.33 line 1770, Remark 3.52 line 4962, Lemma 4.25 line 6641, the guess at line 6721: all as described. Corrections. (1) The PDF metadata date is 13 May 2022; 'April 2022' is not confirmed by the file (it is the prepublication copy of the CUP book). (2) Lemma 7.3.2 is stated for all stacks; the proof given covers finite stacks and the infinite case is deferred to [54] = Schlutzenberg. Schlutzenberg's paper (arXiv 1811.03880, §3, Remark 3.2, Thm 9.1) does treat coarse structures (wcpms) but needs 'slight coherence' for the stack results, so the phrase 'Schlutzenberg's fine-structural work' is inaccurate and the book's pointer does not literally cover infinite stacks without coherence. (3) 'by the results of Chapter 2' in the 2019 proof is a stale cross-reference (2022: 'Section 6.6'); reading it as Lemma 2.40 via §3.7 is the author's gloss, supported by Remark 3.79. (4) Steel's fitting lemmas 4.37-4.39 are already stated for stacks of nice trees with no coherence, so the injectivity argument is his."
+  },
+  {
+   "id": "F",
+   "verdict": "sound",
+   "note": "Re-derived F1-F6. F1: uses lh(E) < i_E(crit E) to get V_{ℓ+1} of the next model inside M_ξ; correct. F2, F3 standard. F4 needs the base model V (the sequence of the h_n is in V and is moved pointwise). F5 (Steel's Claim 4.27, lines 6676-6687): checked including the point that crit(E_η) is measurable in the model E_η is applied to (the models agree on V_{κ+2} because κ < ℓ_β and ℓ_β is inaccessible in both), which gives continuity at regular non-measurable ordinals; successor case θ > ℓ_η uses F4. F6: re-derived the zipper with exactly the stated inequalities; it also gives cof(lh U) = ω."
+  },
+  {
+   "id": "LA",
+   "verdict": "sound",
+   "note": "All three cases checked. Case 2: 'F is Steel-nice' is decided by V_{λ+2} together with V_{i_F(μ)} of the ultrapower, which is computed from V_{μ+1} and F; both models agree there. Case 3 (equal lengths): F ∈ V_{λ+1} of the last model = V_{λ+1} of M_{α+1} ⊆ Ult(M_α,E') ⊆ M_α; inaccessibility and non-measurability of λ in M_α come from E'; countable completeness transfers because sequences and fibers lie in V_λ. 'strength exactly λ' is automatic since F is not in its own ultrapower."
+  },
+  {
+   "id": "LB",
+   "verdict": "sound",
+   "note": "Redid both Łoś computations and both surjectivity arguments; correct. Unstated but harmless: (i) the ultrapowers Ult(B,F), Ult(A,F), Ult(C,F) must be wellfounded, or the statement read as an isomorphism of possibly illfounded structures (in OS wellfoundedness is supplied by Lemma C and (h3)); (ii) in Case 2 one needs F to be an extender over C, true because V_ℓ^C = V_ℓ^B (strength of E and ℓ ≤ i_E(κ)); (iii) in B1 only cof(ℓ) ≠ μ is used. The hypothesis λ < i_F(μ) is used only in the closing remark."
+  },
+  {
+   "id": "LC",
+   "verdict": "sound",
+   "note": "Checked line by line: supports c_n are bounded below ℓ because cof^V(ℓ) > ω (F5); Y from F4; the hull H is taken inside M, so P ∈ V_ℓ^M = V_ℓ^R; the collapse fixes [μ]^k and is order preserving on ordinals, so the F-measure-one sets witnessing descent are literally the same for the g_n; g_n ∈ R, so Ult(R,F) is illfounded (the sequence of g_n need not be in R, and that does not matter). Uses that S is a tree on V."
+  },
+  {
+   "id": "OS",
+   "verdict": "sound",
+   "note": "Checked: F is an extender over all M_ξ, ξ ≥ β; wellfoundedness from LC and (h3); the least-index rule against all indices of W including (β,α] and α itself; Case 1 (σ ≥ β, B2 Case 1 with A = M_σ, B = M_ξ) and Case 2 (σ ≤ β, B2 Case 2); limit nodes (the branch is forced, closed and cofinal; direct limit equals Ult(M_ξ,F) because crit of the S-branch maps is above μ); (c), (d), (e), T1-T4 by induction (the three subcases σ > β, σ = β, σ < β). By-product worth stating, since Corollary 3 needs it: by LC with R = the last model, a successor step of a normal Steel-nice tree on V never produces an illfounded model."
+  },
+  {
+   "id": "SU",
+   "verdict": "sound",
+   "note": "(h1)-(h3) verified in both cases ν < γ and ν = γ; α*_ν ≤ β_γ ≤ α_ν; α_ν < α_γ for ν < γ; J1-J6 propagate. The formulation of J3 with sup i^U_{0,γ}''ℓ_ξ (not i^U_{0,γ}(ℓ_ξ)) is the right one and makes continuity of i^U at ℓ_ξ unnecessary; the comparisons of critical points with lengths go through with sups."
+  },
+  {
+   "id": "LL1",
+   "verdict": "sound",
+   "note": "(a) coherence of the W_γ↾(α_γ+1) from J2; (c) continuity of π^b_ξ at ℓ_ξ checked. (b) Lemma C': supports a_n ⊆ λ_{γ_n} ≤ sup π''ℓ_ξ give ρ_n < ℓ_ξ; one ρ < ℓ_ξ by cof^V(ℓ_ξ) > ω; P ∈ V_{ℓ_ξ} of M^T_ξ, hence in N; the descent transfers through i^U because π^γ_ξ and i^U_{0,γ} agree on V_{ℓ_ξ} and crit(i^U_{γ_n,γ_{n+1}}) ≥ λ_{γ_n}. Correct; uses M^U_b wellfounded and a single branch."
+  },
+  {
+   "id": "LL2",
+   "verdict": "sound",
+   "note": "No error found; I rederived the stabilisation of the order, the (M)/(Fz) dichotomy, Claims A', B, C and the limit new nodes. Write-up defects to fix. (1) Claim C, case (2): the new successor node may be φ_γ(ε') with ε' = τ_γ (possibly a limit ordinal) when α*_γ is a successor; 'ε+1' is then a misnomer. The same argument works with the next step of b after γ. Proper case (2) needs ε' a successor > τ_γ so that the first stage with τ ≥ ε' is a successor stage (τ at limit stages is a sup). (2) In case (3) no representation of y is needed: when τ_b is attained, M^b_{τ_b} is the direct limit of the F_ρ-ultrapowers along a_b. (3) That the eventual order is a tree order, and the interchange of the two direct limits at limit new nodes, are asserted; both are routine and I checked them. Claim A' type B: checked that the image of E^T_{ε_T} keeps its critical point (Case 2 at all later steps by F2 for U), that T4 has no exception because the node φ(ε_T+1) is above β, and that at the first step with τ > ε_T the node freezes below β with its extender unchanged ((h1) covers extenders of index < β)."
+  },
+  {
+   "id": "T1",
+   "verdict": "sound",
+   "note": "Follows from SU, LL1, LL2. For (b) only the elementary k of Claim C is needed for wellfoundedness of a_b. 'The ultrapower of M^T_{τ_b} by the extender of i^U_b' must be read as the system of measures derived from i^U_{0,b} with supports in δ(U) and spaces [ρ]^n, ρ < ℓ_{τ_b} (legitimate because δ(U) ≤ sup i^U_{0,b}''ℓ_{τ_b}); for τ_b = z0 the model is M^U_b. Tested against the Neeman-Steel stack and Woodin's almost nice stack: in both the inserted extender has length of V-cofinality ω, so LC and LC' do not apply; no conflict."
+  },
+  {
+   "id": "T2",
+   "verdict": "sound",
+   "note": "Redid the overlap argument: with a_b = a_c, F_0 and G_0 fit into extenders of the same branch that overlap, hence into the same H_0; induction gives lh(H_0) ≥ δ(U) = δ(W(T,U)), impossible in a limit-length normal tree. Reduction of finite stacks to 2-stacks by T1(a) is correct, as is the countable version. This is Steel's Lemma 4.38 with Claim A' as his Lemma 4.39 (which he calls 'clear from the construction')."
+  },
+  {
+   "id": "MS",
+   "verdict": "misstated",
+   "note": "The theorem exists but the form quoted (limit length only) does not match its use in C3, where it must also exclude an illfounded ultrapower at a successor step. Not in the local library; checked through a secondary source fetched from arXiv (Andretta-Steel, math/9310212, p. 3-4), which quotes Martin-Steel Theorem 5.6: 'Suppose T is a countable iteration tree on a premouse N, N closed under 2^ℵ0-sequences, and for all α+1 < lh(T), M_α ⊨ ult(V,E_α) is 2^ℵ0-closed; then there is a maximal wellfounded branch b of T', and Theorem 4.3 (realizable maximal branch for countable hulls). Their weak iteration game applies this to putative trees of successor length (a putative tree with illfounded last model has a maximal wellfounded branch with sup below the length). Repair: quote Theorem 5.6 for putative trees of any countable length. I did not see the primary source."
+  },
+  {
+   "id": "C3",
+   "verdict": "flawed",
+   "note": "Repairable gaps; the repaired statement is true modulo Martin-Steel 5.6. (i) Uniqueness (T2) and existence at limit stages are correct as argued (a non-cofinal maximal branch is a second cofinal wellfounded branch of an initial segment of a component tree; I checked the tree order of the concatenation). But 'so the strategy is winning' also needs that no successor step gives an illfounded model. For the first tree this follows from Lemma C (see OS). For later trees of the stack (Ult(M^U_ν,F_γ)) it does not follow from anything proved here ((h3) is an assumption of OS); it needs Martin-Steel 5.6 for the putative concatenated tree of successor length, plus T2. (ii), (iii) are then correct (same pattern as Steel 2022 Thm 7.2.9; the ω-stack has only the main cofinal branch). (iv) must be restricted, per the refereed correction W1, to θ with V_θ ⊨ ZFC or cof(θ) = ω: for other limit θ Łoś can fail for ultrapowers of V_θ formed with functions in V_θ, so the copying construction is not justified."
+  },
+  {
+   "id": "EX",
+   "verdict": "sound",
+   "note": "Checked: V_θ ⊆ Ult(V,E) and k↾V_θ = id (θ a strong limit of M, enumeration argument with ∈-induction); θ = i_E(g)(κ) is fixed by k and measurable in Ult(V,E); θ < i_E(κ) because κ is a limit of measurables; in V' = Ult(V,W) (W of Mitchell order 0) θ is inaccessible and not measurable, V_{θ+1} is unchanged, V_{i_E(κ)} of Ult(V',E) equals that of Ult(V,E), and countable completeness is inherited. So V' ⊨ 'E is Steel-nice (2019) and lh(E) is measurable in Ult(V,E)'. The one-term sequence ⟨E⟩ is even coarsely coherent in V', so the sentence in the 2019 proof of 4.25 is unjustified also under coarse coherence. The repair is correct: for ξ ≥ τ_b each μ_ρ is below the current sup-image of ℓ_ξ, which is regular in the model F_ρ is applied to, so each step is continuous there; in fact the attempt's formulation never needs continuity. Under the 2022 definition the length is the least inaccessible above some ν in every later model, hence not measurable."
+  },
+  {
+   "id": "SH",
+   "verdict": "sound",
+   "note": "The sharp form (Theorems 1 and 2 for trees with weakly nice extenders whose lengths have uncountable V-cofinality) is correct: non-measurability enters only through F5; Lemma A Case 3 gets inaccessibility from E'; the class is closed under the construction because image lengths are sups of images; Steel-nice trees and stacks (2019 or 2022) belong to the class, the second tree via F5 applied to W_γ. The paragraph on Woodin's two-stack example is a description, not a proof: it matches Steel's text (book2022 p. 316, lines 19612-19624: 'we only need cof(δ) = ω to hold in V, it need not hold in N'), but 'τ_b = τ_c is the node N' and the dichotomy were not verified against the example (the finite stages do exist, by elementarity inside N). Note that the first tree there iterates a normal measure, which is not a nice extender; that gloss is Steel's."
+  },
+  {
+   "id": "G1",
+   "verdict": "sound",
+   "note": "Correctly labelled as unproved. Literature correction: for slightly coherent weak coarse premice with a normal strategy having inflation condensation, iterability for stacks of all lengths via normal realization is Schlutzenberg's Theorem 9.1 (wcpm clause; Remark 3.2 says slight coherence is needed exactly there). So the gap is open only in the setting with no coherence at all, and Steel's Remark 7.3.12 flags the same difficulty for ω-limits."
+  }
+ ],
+ "main_claim_established": true,
+ "gap_diagnosis_correct": true,
+ "gap_notes": "Scope of the 'true': Theorems 1 and 2 and the sharp form (the statement assigned to the route) are established; I redid LA, LB, LC, OS, SU, LL1, LL2, T1, T2 and found no error. Target A and UBH-nn are untouched, as the attempt says. Corollary 3 is established only after a repair and only modulo Martin-Steel Theorem 5.6, which I saw quoted in a secondary source, not in the original.\n\nThe diagnosis is right: the assigned statement has no remaining gap; the next unproved statement towards stacks of arbitrary countable length is the ω-stack normalization (G1); the real obstacle is still two cofinal wellfounded branches in one normal Steel-nice tree on V.\n\nDefects the attempt did not flag:\n1. Corollary 3 omits successor steps. For the first tree they are automatic by Lemma C. For later trees of a stack one needs Martin-Steel 5.6 for putative trees of successor length; the step MS quotes only the limit-length form.\n2. Corollary 3(iv) must be restricted to θ with V_θ ⊨ ZFC or cof(θ) = ω (refereed correction W1).\n3. LL2, Claim C case (2): notational slip (the node may be φ_γ(τ_γ) with τ_γ a limit ordinal); same argument.\n4. G1 and L0: Schlutzenberg's paper covers coarse structures under slight coherence (Thm 9.1, Remark 3.2), so ω-stack normalization is open only with no coherence; 'Schlutzenberg's fine-structural work' is inaccurate.\n5. The book file is dated 13 May 2022, not April.\n6. Next lemma 3 is under-hypothesized (see its verdict).\n\nNot checked: the Martin-Steel paper itself (only Andretta-Steel's quotation of Theorems 4.3 and 5.6); Woodin's two-stack example (only Steel's description); Siskind's thesis Theorem 3.2.16 (only Steel's Remark 6.9.3); the proofs in Schlutzenberg §9 (statement and Remark 3.2 only). Web: one search; two arXiv fetches saved under /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/ref_a7_proofs/ (schlutz.txt, as.txt). Nothing written in the repository.",
+ "theorem_verdicts": [
+  {
+   "claim": "Theorem 1: for every stack (T,U) of normal Steel-nice trees on V (2019 notion; more generally weakly nice extenders with lengths of uncountable V-cofinality), all trees W_γ of the embedding normalization exist with wellfounded models, are normal Steel-nice trees on V with last model M^U_γ and embedding i^U_{0,γ}∘i^T, and each cofinal wellfounded branch b of U gives a cofinal wellfounded branch a_b of W(T,U).",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Verified. Steel's 2022 book defines the coarse W(T,U) 'provided its models are wellfounded' and proves wellfoundedness only for the top branch model, using a second branch to get cof(δ(U)) = ω; the unconditional statement for all nodes and stages is a routine extension of his covering claims (4.26, 4.27) with the bound coming from cof^V(lh E) > ω. I did not find it stated in Steel 2019/2022 or in Schlutzenberg (who works with strategies). It fills in details the book leaves to the reader and does not narrow UBH-nn."
+  },
+  {
+   "claim": "Theorem 2 for the 2019 notion and in sharp form: UBH for normal trees on V in the class (Steel-nice, or weakly nice with lengths of uncountable V-cofinality) implies UBH for the last tree of every finite stack in the class, with no coherence.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Verified. For Steel's 2022 notion of nice this is his Lemma 7.3.2 (book p. 312), asserted with the coarse details left to the reader; the 2019 draft has it only for coarsely coherent sequences (Lemma 4.25) and states the general case as a guess. The 2019-notion and cofinality-class versions are a mild generalization with complete proofs; the injectivity argument is Steel's Lemmas 4.38-4.39. Not a new answer to an open question, since Steel 2022 already asserts it."
+  },
+  {
+   "claim": "Consistency example: if κ is (θ+2)-strong for θ the least measurable above κ, then in an inner model there is a 2019-Steel-nice extender whose length is measurable in its own ultrapower, so one sentence of the 2019 proof of Lemma 4.25 is unjustified; the conclusion is recovered from the definition of τ_b.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Verified. The one-term sequence is coarsely coherent, so the remark applies to Lemma 4.25 as stated in 2019. The link to the change of definition in 2022 is the author's inference; Steel's stated reason for clause (b) is Woodin's stack example."
+  },
+  {
+   "claim": "Corollary 3: UBH-nn implies V is strongly uniquely iterable for finite stacks of countable normal Steel-nice trees by a strategy that normalizes well and has strong hull condensation, with wellfounded ω-limits.",
+   "verdict": "correct_and_known",
+   "significance": "minor",
+   "note": "Same content and proof pattern as Steel 2022 Lemma 7.3.5 and Theorem 7.2.9 (there for his notion of nice / coherent pairs), resting on Martin-Steel Theorem 5.6. As written the proof has a gap at successor steps of the second and later trees and (iv) needs the restriction V_θ ⊨ ZFC or cof(θ) = ω; with Martin-Steel 5.6 for putative trees the statement holds for the 2019 notion via Theorem 2."
+  }
+ ],
+ "next_lemma_verdicts": [
+  {
+   "statement": "Normalization of ω-stacks: for a stack T_0, T_1, ... of countable normal Steel-nice trees on V with wellfounded direct limit M_ω there is a countable normal Steel-nice tree on V with last model M_ω and the stack embedding, extending the eventual common part of the finite normalizations.",
+   "verdict": "plausible_open",
+   "note": "Open only without coherence. For slightly coherent weak coarse premice and a normal strategy with inflation condensation, Schlutzenberg (arXiv 1811.03880, Thm 9.1, wcpm clause) gives iterability for stacks of all lengths by normal realization, and Steel 2022 defers the infinite-stack case of Lemma 7.3.2 to that paper; Schlutzenberg's Remark 3.2 says slight coherence is needed for exactly this. Note his realization yields an embedding of the stack limit into the last model of the normal tree; equality (as asked here) is a further claim, plausible in the coarse case. The convergence argument of attempt 5 (descending Mitchell order inside M_Λ, wellfounded for countably closed extenders, absolute to V) looks right. Would not help with UBH-nn."
+  },
+  {
+   "statement": "Associativity: W(W(S,T),U) = W(S,W(T,U)) for normal Steel-nice trees of successor length on V and its iterates.",
+   "verdict": "plausible_open",
+   "note": "For premice this is Siskind's thesis Theorem 3.2.16, cited in Steel 2022 Remark 6.9.3 as 'not at all obvious, even for length 3'; Steel's §6.9 says that without uniqueness of normal trees the various normalizations 'might all be different'. In the coarse case with Mitchell linearity it follows from Lemma 2.9.12. Without coherence it is not covered; both trees use the same extenders in the same length order (U's, F-images of T's, images of S's, the images agreeing by B1 and B2), so a direct proof comparing extenders and limit branches should work, but it is not written. I did not read Siskind's proof."
+  },
+  {
+   "statement": "Onto: for a stack (T,U) of normal Steel-nice trees on V of any cardinality, lh(U) a limit, in which every limit initial segment of T and U has its used branch as only cofinal wellfounded branch, every cofinal wellfounded branch a of W(T,U) is a_b for a cofinal wellfounded branch b of U.",
+   "verdict": "plausible_open",
+   "note": "Under-hypothesized as stated. Two things are missing. (1) The decoding of an arbitrary cofinal branch of W(T,U) into a cofinal branch of U (Steel 6.6.21) is not proved here in the non-coherent coarse case; only b ↦ a_b and its injectivity are. (2) Wellfoundedness of M^U_b needs the limit models M^b_ξ, ξ > τ_b, to be wellfounded; Lemma C' transfers illfoundedness only upward to N, and uniqueness for T and U alone gives no branch of W_b to compare with. What I can confirm: it holds when T is finite (successor steps by B2 and Lemma C); it holds when τ_b = 0 (collapse the ordinal ranges of a witness in V and apply Łoś in Ult(V,E_b)); it holds for countable stacks under UBH-nn via Martin-Steel (take b' from Corollary 3; then a = a_{b'} and b = b' by fitting). The intended uncountable case most likely needs strong unique iterability of V for normal trees (existence as well as uniqueness), as in Steel's Theorem 7.3.17."
+  }
+ ],
+ "best_surviving_result": "In ZFC, for every stack (T,U) of normal iteration trees on V with wellfounded models whose extenders are Steel-nice in the 2019 sense (more generally: short, length = strength inaccessible, length < i_E(crit E), and length of uncountable V-cofinality), every tree W_γ of the embedding normalization exists, is a normal tree of the same kind on V with last model M^U_γ and embedding i^U_{0,γ}∘i^T, and b ↦ a_b maps the cofinal wellfounded branches of U injectively to cofinal wellfounded branches of W(T,U); hence UBH for such normal trees on V implies UBH for the last tree of every finite stack, with no coherence hypothesis (Steel's 2022 Lemma 7.3.2, here for the weaker 2019 notion).",
+ "overall": "Verdict: the route's statement (Steel's guess for finite stacks, 2019 notion of nice, no coherence) is proved. I redid every proved_here step and found no mathematical error in Lemmas A, B, C, the one-step lemma, the successor and limit bookkeeping, Theorem 1 or Theorem 2. It passes the sanity constraints: it uses normality, the clause lh < i_E(crit E), closure of V (covering) and non-measurability (only through cof^V(lh E) > ω), and it does not apply to the Neeman-Steel or Woodin stacks, where the inserted extender has length of V-cofinality ω. This does not settle Target A or UBH-nn, and the attempt says so.\n\nThe bibliographic claim is confirmed: Steel's 2022 book, Definition 2.9.1(b) (p. 66) redefines nice as 'lh(E) is the least strongly inaccessible above some ν', and Lemma 7.3.2 (p. 312) states the stack lemma for any class of nice extenders with no coherence. The book asserts rather than proves the coarse details (normality of W(T,U) 'provided its models are wellfounded'; the branch results 'go over in a straightforward way'). The file is dated 13 May 2022, not April. So the result is not new for the 2022 notion; what is added is a complete proof for the 2019 notion and the cofinality class, the unconditional wellfoundedness of all models of the normalization, and a correct small counterexample to one sentence of the 2019 proof. All of this is minor.\n\nErrors and gaps found:\n- Corollary 3: the proof that the unique-branch strategy wins omits successor steps. For the first tree they follow from Lemma C; for later trees they need Martin-Steel Theorem 5.6 for putative trees of successor length, which the attempt quotes only in limit-length form. Part (iv) needs θ with V_θ ⊨ ZFC or cof(θ) = ω. With these repairs the corollary holds, modulo Martin-Steel, which I checked only through Andretta-Steel's quotation.\n- LL2, Claim C: one case is mislabelled; the argument is unaffected.\n- Literature: Schlutzenberg's stack theorem covers coarse structures under slight coherence, so the ω-stack gap is open only with no coherence; associativity for premice is Siskind's Theorem 3.2.16.\n- Next lemma 3 (onto) is under-hypothesized; it most likely needs branch existence for normal trees on V.\n- The paragraph on Woodin's example is description, not proof.\n\nFor the wider effort: adopt either Steel's 2022 definition of nice or the 2019 one with the remark that only cof^V(lh E) > ω is used; treat 'UBH-nn implies iterability of V for finite stacks' as available modulo Martin-Steel 5.6; do not spend more on this route for Target A.\n\nSources: local library (dl/sc2019.txt, dl/cbh.txt, A7_stacks/book2022.txt); https://arxiv.org/abs/1811.03880 ; https://arxiv.org/abs/math/9310212 ."
+}

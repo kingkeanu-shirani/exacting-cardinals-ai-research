@@ -1,0 +1,129 @@
+{
+ "step_verdicts": [
+  {
+   "id": "K1",
+   "verdict": "sound",
+   "note": "Martin–Steel Thm 2.2 is correctly stated (the theorem number is confirmed by L9, st.txt line 919, which cites 'Theorem 2.2 of [3]' for exactly this; the primary paper is not in the library). I re-derived the zipper inequalities from the normality rule: T-pred of a successor element of a branch is the largest element of the branch below it, so α_n+1 ≤ α*_{n+1} ≤ β_n and lh(E^n) ≤ crit(E^{n+1}) < lh(F^n), symmetrically for F. They also hold at n = 0 in the form crit(F^0) < lh(E^0). The same interleaving is in print in Steel's proof of Woodin's Lemma 4.3 (coremore.txt lines 1918–1928)."
+  },
+  {
+   "id": "K2",
+   "verdict": "sound",
+   "note": "Verified against the text extraction of Steel, Core models with more Woodin cardinals (JSL 67, 2002): introduction theorem at coremore.txt lines 60–63, Thm 4.1 and Cor 4.2 at lines 1876–1896, Lemma 4.3 at 1899–1955, Cor 4.5 at 2036–2047, the three final cases at 2417–2545. Statement, hypotheses (nonoverlapping tree on V; δ ∈ ran(i_b) for the branch with the smaller δ^+) and case structure are as the author reports. 'Normal ⟹ nonoverlapping' is correct. Sections 1–3 of the paper (excellence, (†), Thm 2.16) I did not verify."
+  },
+  {
+   "id": "K3",
+   "verdict": "sound",
+   "note": "Correct quotation of L9 (Main Theorem lines 36–39; tame trees Def 4.1 lines 794–796; Thm 5.1 lines 937–943, stated without proof). Two defects in the surrounding claims. (a) Out of date: Sargsyan–Trang, 'Tame failures of the unique branch hypothesis and models of AD_R + Θ is regular', J. Math. Logic 16 (2016) 1650007, improves the conclusion for tame trees from AD^+ + θ_0 < Θ to AD_R + 'Θ is regular'; the attempt presents the 2012 bound as the best known for tame trees. (b) The remark that S–T Lemma 4.5 'is the special case of P5 for strategy operators' is unsupported: S–T say explicitly (st.txt lines 846–851) that the absoluteness argument of their Lemma 4.4 (which is P5's proof) 'isn't in general true' for F-mice when F is a strategy, because the hull collapses the structure F iterates and the pullbacks F_b^{j_b}, F_c^{j_c} must be matched; they need Neeman's Lemma 2.6 and critical points above |P| for that."
+  },
+  {
+   "id": "K4",
+   "verdict": "sound",
+   "note": "Agreement V_{lh(E_0)} ⊆ all models, hence the same H_{ω1}, P(H_{ω1}) and (ω1+1)-iterability of countable structures: correct (a strategy is a subset of H_{ω2}, and lh(E_0) is inaccessible). ω-closure of M_n for n < ω in a length-ω nice tree: the given argument is right (sequence of functions in M_m, sequence of supports in V_{lh(E_n)}^{M_n} by ω-closure of M_n and inaccessibility of lh(E_n)). Solovay's theorem (□_λ fails for λ ≥ a strongly compact) is correctly stated. Note that ω-closure is not available for M_α, α ≥ ω, which the author respects."
+  },
+  {
+   "id": "P1",
+   "verdict": "sound",
+   "note": "Checked line by line: i_E(X) ∩ lh(E) = Φ_E(X ∩ crit E) for short E; crit(i_{α_n+1,b}) ≥ lh(E^n) by normality; the alternation crit(F^m) < lh(E^m), crit(E^{m+1}) < lh(F^m) carries the determination up to δ. Works for m ≥ 0. But this is not new: it is exactly Woodin's argument as printed by Steel ('A is determined by α, β and A ∩ crit(i_{β,c})', coremore.txt lines 1912–1955), and Steel restates it without the fixed-point hypothesis at lines 2536–2538 ('if A, B ∈ ran(i_{β,b}) ∩ ran(i_{α,c}) and A ∩ crit(i_{β,b}) = B ∩ crit(i_{α,c}) then A = B'). It also holds for non-normal trees, as in Woodin's statement."
+  },
+  {
+   "id": "P2",
+   "verdict": "sound",
+   "note": "Union, monotonicity, the bound ≤ |M(T)| and the no-perfect-subset argument (each F_m has at most 2^k elements) are correct. Test against Neeman–Steel (equal branch models): the statement becomes 'P(δ) ∩ Ult(V,F_ω) is a countable union of uniformly separated families', true because δ is regular in the common model and |P(δ) ∩ Ult(V,F_ω)| ≤ 2^τ·δ = δ. Consequence 'M_b ⊨ cof(δ) = ω ⟹ P(δ) ∩ M_b ⊄ M_c' is right."
+  },
+  {
+   "id": "P3",
+   "verdict": "sound",
+   "note": "Correct. For n = 0 it is the last paragraph of Steel's proof of Thm 4.1 (coremore.txt lines 2513–2545) with the specific family replaced by an arbitrary one; arbitrary n and the perfect-set form are immediate. The n = 0 clause (μ strong limit of cofinality ω, |𝒜| ≤ μ) and the ω-closed clause are right. Test: Neeman–Steel re-rooted at N_1 = Ult(V,F) gives the true statement that P(δ) ∩ N_1 has V-size δ while (δ^+)^{N_1} < δ^+, confirming that P3 at n > 0 yields no contradiction by itself."
+  },
+  {
+   "id": "P4",
+   "verdict": "sound",
+   "note": "Verified: if ν = cof^{M_b}(δ) < δ then ν is fixed by i_{n,b}, the preimage f_n is cofinal in δ_n, so cof^V(ν) = ω and ω-closure of M_n forces ν = ω; if δ is regular in M_b then δ_n is regular in the ω-closed M_n, so i_{n,b} is discontinuous at δ_n, which for a regular cardinal needs an extender on b with critical point the current image, giving measurability. This is the refereed W4 and a refinement, for length ω only, of Steel's Cor 4.5 (singular or measurable) and L7 Claim 4.27. Tests: iterating one nice extender ω times gives the hit type; increasing extenders from V with δ = sup gives the ω type. It does not extend to lengths > ω."
+  },
+  {
+   "id": "P5",
+   "verdict": "sound",
+   "note": "The abstract statement (a)–(d) is correct: tree-of-attempts absoluteness for (a), a single countable hull of V_Θ for (b), transitivity for (c), Martin–Steel for (d). Clarifications needed: 'N̄ ∈ N̄′' must mean membership of the structure; S^V(x) may be a proper class (harmless); for V-definable 𝓜 the three models interpret the definition identically because i_b(𝓜) = 𝓜. The Instance clause is right for first-order mouse operators with (ω1+1)-iterability (I checked the minimality argument for M_k^#(M(T))). What is not justified is the extension, asserted in the novelty note and the judgement, to 'strategy-hybrid closures and every stage of a core model induction': membership of a hull in 𝓜 must depend on the pair (N̄, x̄) alone, and for F-mice with F a strategy for an uncountable base this fails (S–T's own warning before their Lemma 4.5). It can probably be repaired by working in V[g] with the base countable and using hull condensation to see that F_b and F_c are both restrictions of V[g]'s extension, but that is not done here. Content of P5 = Steel's Claims 2–3 (coremore.txt lines 2180–2196) and S–T Lemma 4.4."
+  },
+  {
+   "id": "P6",
+   "verdict": "sound",
+   "note": "(i)–(iv) follow correctly from P3 and P5 (i_b(x(μ)) = x_T because V_δ^{M_b} = M(T); i_b(𝓜) = 𝓜; parameters from V_μ could be allowed in ψ). Instance check: 𝓜 = {(L_ᾱ(x̄), x̄)} gives |P(μ) ∩ L(V_μ)| ≤ μ, true under sharps. Two caveats on significance. First, the hypothesis of (iii) is a covering-plus-condensation principle known only under anti-large-cardinal hypotheses (weak covering for K), so (iii) is vacuous in the context of Target A. Second, nothing in P1–P6 uses ω-closure of the extenders, so P6 applies verbatim to Woodin's non-ω-closed normal trees; therefore P6(iii) can never separate closed from non-closed trees (SA1) and any 𝓜 satisfying its hypothesis would already refute those trees when δ is continuously in both ranges. I could not check whether Woodin's unpublished trees have δ in both ranges."
+  },
+  {
+   "id": "P7",
+   "verdict": "sound",
+   "note": "Correct and trivial: by elementarity (or Solovay inside M_b) □_λ fails in M_b for all λ ≥ κ; a □_δ-sequence of a W with (δ^+)^W = (δ^+)^{M_b} would be one in M_b. The last sentence is conditional on stacks carrying □_δ; note that Schimmerling–Zeman is about pure extender models, so it applies to Steel's stack over K_δ^b but not directly to a stack over the non-wellordered set M(T). Also, under a strongly compact the hypotheses of Steel's Claim 4 (a κ-excellent P, i.e. failure of (†)) are already false and the conclusions of the Steel and S–T theorems are already true in V, so P7 says only that lower-bound theorems are vacuous above large cardinals."
+  },
+  {
+   "id": "P8",
+   "verdict": "sound",
+   "note": "Assembly is correct. (i): uniqueness from Steel Thm 4.1 (normal ⟹ nonoverlapping), existence from Martin–Steel via the maximal-branch argument, as quoted by Steel in L7 (sc2019.txt lines 6723–6725, 'nice-UBH implies that every countable, normal tree on V has a cofinal wellfounded branch'); uncountable lengths need UBH in the collapse extension (L7 Thm 4.29, lines 6733–6739). Nice extenders are 2^ℵ0-closed, so the Martin–Steel hypothesis is met. (ii) is Cor 4.2. (iii) is the S–T Main Theorem but is superseded by Sargsyan–Trang 2016 (AD_R + Θ regular). X = 'inner model with infinitely many Woodin cardinals' is indeed still the best published X for arbitrary normal trees as far as I can find (S–T: 'we still do not know if an arbitrary failure of UBH implies the existence of a non-tame mouse')."
+  },
+  {
+   "id": "G1",
+   "verdict": "misstated",
+   "note": "The case described is genuinely open, but it is not 'the single remaining case'. Two further cases are treated as covered and are not: (1) cof^{M_b}(δ) measurable in M_b with δ ∉ ran(i_b): handled only by the unproved next lemma 1; (2) δ ∈ ran(i_{η,b}) for 0 < η ≤ max(b ∩ c): Steel's theorem needs the root V, and the author's own obstruction (M_η computes cardinals differently from V, the decomposition 𝒜 = ⋃𝒜_m lives in V) applies to every η > 0 whether or not η is a common node. A common node helps only when T↾[η, lh T) is a tree on M_η that belongs to M_η, so that Steel's theorem can be applied inside M_η and pulled back by i_{0,η}; that is exactly the extra hypothesis T_{≥α} ∈ M_α of S–T Thm 5.1 and fails in general (as the author notes, tail extenders need not lie in M_η). Correct statement of the gap: any failure in which δ ∉ ran(i_{0,b}) for the branch b with the smaller δ^+, i.e. Steel's own stated limitation."
+  }
+ ],
+ "main_claim_established": true,
+ "gap_diagnosis_correct": false,
+ "gap_notes": "The mechanism is diagnosed correctly: two wellfounded branches give compatibility of hull-defined stacks plus Woodinness of δ in the shorter one, and a contradiction needs covering by that stack together with a count carried out in a model whose cardinal arithmetic is under control (Steel uses V); above a strongly compact no □-carrying stack covers. The delimitation is wrong. The first unproved case is not G1 but Steel's: δ(T) ∉ ran(i_{0,b}) for the branch with the smaller δ^+. G1 is obtained from it by removing (1) the case where cof^{M_b}(δ) is M_b-measurable, which rests on next lemma 1 (plausible, unproved), and (2) the case δ ∈ ran(i_{η,b}) with 0 < η ≤ max(b ∩ c), for which no argument is given and for which P3 runs into the same obstruction as beyond the last common node (it is covered only under the S–T Thm 5.1 hypothesis T_{≥η} ∈ M_η, a theorem announced without proof). Also missing from the gap discussion: the claim that every stage of a core model induction is computed compatibly (needed for the 'non-tame mouse' programme of next lemma 2) is itself open for strategy-hybrid operators without tameness, by S–T's own remark before their Lemma 4.5.",
+ "theorem_verdicts": [
+  {
+   "claim": "Zipper determination and thinness (P1, P2): P(δ) ∩ M_b ∩ M_c = ⋃_m D_m with distinct members of D_m differing below θ_m < δ; V-cardinality ≤ |M(T)|; no perfect subset.",
+   "verdict": "correct_and_known",
+   "significance": "minor",
+   "note": "The determination statement, without any fixed-point hypothesis, is the proof of Woodin's Lemma 4.3 as printed in Steel, Core models with more Woodin cardinals (JSL 2002), section 4, and is restated there in the last paragraph of the proof of Thm 4.1 ('if A, B ∈ ran(i_{β,b}) ∩ ran(i_{α,c}) and A ∩ crit(i_{β,b}) = B ∩ crit(i_{α,c}) then A = B'); also quoted as L9 Lemma 4.3(1). The author's novelty note is wrong that the uniform-separation form is not in the literature. Only the bound ≤ |M(T)| and the perfect-set phrasing are additions, each a two-line corollary. No counterexample: consistent with Neeman–Steel (equal branch models, δ regular there)."
+  },
+  {
+   "claim": "Pull-back thinness (P3): if i_{n,b}(μ) = δ = sup i_{n,b}″μ and all A in a family 𝒜 ⊆ P(μ)^{M_n} have i_{n,b}(A) ∈ M_c, then 𝒜 is a countable union of uniformly separated families in V; |𝒜| ≤ μ for n = 0; no perfect subset in an ω-closed M_n.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "For n = 0 this is the final paragraph of Steel's proof of Thm 4.1 with an arbitrary family. The versions at n > 0 and the perfect-set form are immediate and, as the Neeman–Steel test at n = 1 shows, cannot give a contradiction without control of V-cardinalities. The 'no perfect subset in M_n' constraint appears consistent (in a Prikry extension the ground-model subsets of δ have no perfect subset either, by a stem-counting argument I checked in outline)."
+  },
+  {
+   "claim": "Compatibility of hull-defined stacks (P5): for every linear 𝓜 ⊆ H_{ω1}, S^{M_b}(x) and S^{M_c}(x) are initial segments of the chain S^V(x); δ is Woodin relative to the shorter stack over M(T); first-order mouse operators agree at M(T).",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "A correct, routine abstraction of Steel's Claims 2–3 in the proof of Thm 4.1 and of S–T Lemma 4.4 (L9); for x^# it goes back to Martin–Steel (δ Woodin in L(V_δ ∪ {V_δ^#}), as quoted in L8). I did not find the abstract formulation in the library. The advertised reach is overstated: for strategy-hybrid operators the class of hulls is not a set of pairs (N̄, x̄) independent of the hull map, and S–T say in print that this absoluteness fails in general; so 'no stage of a core model induction is computed incompatibly' is not proved here."
+  },
+  {
+   "claim": "Covering-failure theorem and conditional UBH (P6): if i_b(μ) = δ = sup i_b″μ and b has the shorter stack then |P(μ) ∩ ⋃S^V(x(μ))| ≤ μ; if some linear hull class covers at every strong limit of cofinality ω there is no failure of UBH-nn with δ continuously in both ranges.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Correct; it is Steel's 'continuous case' with weak covering for K replaced by an abstract covering hypothesis (Steel's own motivating paragraph, coremore.txt lines 1977–2001, is the fixed-point instance). The hypothesis of the conditional UBH is not known to hold outside anti-large-cardinal situations and the theorem uses no closure of the extenders, so it gives nothing for Target A and cannot distinguish ω-closed trees from Woodin's counterexamples."
+  },
+  {
+   "claim": "Obstruction (P7): with a strongly compact below the critical points, M_b ⊨ ¬□_δ, so no □-carrying stack in M_b has height (δ^+)^{M_b}.",
+   "verdict": "correct_and_known",
+   "significance": "none",
+   "note": "Solovay's theorem plus elementarity; the incompatibility of weak covering for □-carrying fine-structural models with strongly compact cardinals is the standard engine behind the ¬□ lower bounds (Schimmerling; Steel, PFA implies AD^{L(R)}; Jensen–Schimmerling–Schindler–Steel, Stacking mice; Sargsyan, Nontame mouse from the failure of square at a singular strong limit cardinal). It restates that 'no inner model with X ⟹ UBH' is vacuous when V has large cardinals beyond X."
+  },
+  {
+   "claim": "Dichotomy for length ω (P4): cof^{M_b}(δ) = ω with continuity of i_{n,b} at the preimage of δ for all large n ∈ b, or δ measurable in M_b with discontinuity at every stage.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Correct (refereed as W4). Refines Steel's Cor 4.5 and L7 Claim 4.27 for length-ω nice trees using ω-closure of the finite-stage models; elementary. False in this form for longer countable trees."
+  }
+ ],
+ "next_lemma_verdicts": [
+  {
+   "statement": "Internal form of Steel's second conclusion: nonoverlapping T on V, b ≠ c cofinal wellfounded, (δ^+)^{M_b} ≤ (δ^+)^{M_c}, cof^{M_b}(δ) measurable in M_b ⟹ an inner model with a strong cardinal that is a limit of Woodin cardinals, with no assumption δ ∈ ran(i_b).",
+   "verdict": "plausible_open",
+   "note": "I traced Steel's proof with M_b and δ in place of V and μ and found no obstruction. Claim 1 internal: S* = the <δ-strong cardinals of M(T) is stationary in L(M(T)); each is λ-strong in M_b for an inaccessible λ < δ, so Lemma 4.6 and Thm 2.16 apply in M_b (which has no inner model with a strong limit of Woodins by elementarity); κ-excellence (Def 2.14, (ω,ω,κ+1)-iterability of K^c(P,θ)) is decided in V_δ^{M_b}, so Fodor in L(M(T)) gives P and S ∈ M_b ∩ M_c. Claims 2–4 are already internal. The final step with a normal measure of M_b on cof^{M_b}(δ) makes δ a limit of Woodin cardinals of K_δ^b above o(P), contradicting clause 3 of Def 2.14. Not known true: sections 2–3 of Steel's paper were not verified by the author or by me, and Steel, who calls his hypothesis unnatural, did not state this. For non-nice trees use the <δ-strongs of M(T), not critical points of nice extenders. This is the one item of the attempt that could become a genuine if modest new theorem."
+  },
+  {
+   "statement": "Thin stacks give strength: μ a strong limit of cofinality ω; if for every core-model-induction operator F on V_μ the stack of countably F-iterable sound F-mice over K^F|μ (or over V_μ) projecting to μ has at most μ subsets of μ, then a set-generic extension has a transitive model of AD^+ + θ_0 < Θ containing ℝ and Ord.",
+   "verdict": "plausible_open",
+   "note": "Plausible in substance but not well formulated. K^F|μ need not exist; with base V_μ the hypothesis holds automatically whenever V is closed under M_1^{#,F}, so it carries no information there. The usable form is 'no K^F computes μ^+ correctly', which by weak covering at a singular strong limit is clause (a) of Proj in S–T Def 2.6. The conclusion additionally needs Lift (extendability of operators; S–T get it from strong cardinals, Lemma 2.8) and clause (b) of Proj (S–T Lemma 3.2); in Sargsyan's ¬□ paper these come from the singular strong limit, not from ¬□, which supports the lemma, but it has to be redone. For the intended application three more things are missing: P6 gives thinness at μ or at μ′ depending on F, so a two-cardinal version is required; P5 must first be proved for strategy-hybrid operators without tameness (S–T's stated difficulty); and for tame trees the yield is weaker than the known AD_R + Θ regular (Sargsyan–Trang 2016). It would amount to proving S–T's announced Thm 5.1 in the continuous case."
+  },
+  {
+   "statement": "Re-rooting: if some normal Steel-nice tree of length ω on V has distinct cofinal wellfounded branches with cof^{M_b}(δ) = ω, then some such tree T′ has δ(T′) = i_{b′}(μ) = sup i_{b′}″μ for some μ.",
+   "verdict": "plausible_open",
+   "note": "No evidence either way and no mechanism is proposed; it is vacuously true if UBH-nn holds, so a counterexample cannot be produced without first refuting UBH-nn. Structure I could establish: with μ least such that i_b(μ) ≥ δ, either i_b(μ) = δ, and then continuity is automatic in the ω-type case (cof μ = ω), or sup i_b″μ < δ < i_b(μ), so ran(i_b) omits an interval around δ. Trees of the second kind exist as soon as counterexamples exist inside Ult(V,E_0) below i_{E_0}(crit E_0) and above lh(E_0) (prepend E_0); for those the lemma holds by elementarity because the tail is a tree in the ω-closed model M_1. The irreducible case is branches diverging at the root with both first extenders sending their critical points above δ, where the tail is a tree on a phalanx; the natural alternating chains (one-step lemma below a Woodin δ) have δ fixed by both embeddings and are not of this kind."
+  }
+ ],
+ "best_surviving_result": "(ZFC) If T is a countable normal nice tree on V with distinct cofinal wellfounded branches b, c and 𝓜 ⊆ H_{ω1} is any linear class of countable structures, then the hull-defined stacks S^{M_b}(x) and S^{M_c}(x) over every common x are initial segments of the single ∈-chain S^V(x), δ(T) is Woodin relative to every subset of δ(T) in the shorter stack over M(T), and whenever i_b(μ) = δ(T) = sup i_b″μ with b on the shorter side, μ is a strong limit of cofinality ω and V has at most μ subsets of μ in the corresponding stack over the V_μ-definable base — an abstraction of the continuous case of Steel's Theorem 4.1 that does not raise the known lower bound (an inner model with infinitely many Woodin cardinals) for a failure of UBH for normal nice trees.",
+ "overall": "Verdict: no step is mathematically wrong, and the attempt is honest that it settles neither Target A nor UBH-nn and does not raise the lower bound. I verified P1–P7 line by line and the cited results against the sources available. The modest main claim (items A–F plus the assembled conditional theorem) therefore stands. Its value is much smaller than the novelty notes suggest.\n\n1. Novelty. P1 and the core of P2/P3 are in print: Woodin's Lemma 4.3 and the last paragraph of the proof of Thm 4.1 in Steel, Core models with more Woodin cardinals (JSL 2002), where the determination statement is stated without the fixed-point hypothesis. P4 is the refereed W4. P7 is Solovay's theorem plus folklore. P5 and P6 are correct routine abstractions of Steel's Claims 2–3 and of his final case; I did not find the abstract formulations in the library or in two arXiv listing searches.\n\n2. Literature omission. The best known bound for tame failures is not the non-tame mouse of the 2012 paper but AD_R + 'Θ is regular' (Sargsyan–Trang, J. Math. Logic 16 (2016) 1650007). K3 and P8(iii) should be updated.\n\n3. Overclaim. 'No stage of a core model induction is computed incompatibly' is proved only for classes 𝓜 of pairs (N̄, x̄), i.e. first-order mouse operators and strategy operators with a countable base fixed by hulls. S–T state that the same absoluteness fails in general for strategy mice and use Neeman's realizability lemma instead; the attempt does not engage with this.\n\n4. Gap. The mechanism (covering plus a count in a model with controlled cardinal arithmetic; no covering above a strongly compact) is right; the delimitation G1 is not. The real first gap is Steel's own: δ ∉ ran(i_{0,b}) for the branch with the smaller δ^+.\n\n5. Sanity constraints. SA1: P1–P6 use no closure of extenders, so the conditional UBH in P6 cannot be the source of a proof for closed trees; it applies equally to Woodin's non-closed trees. SA4, SA5, SA6 are respected (ω-closure is used only for finite-stage models of length-ω trees). Counter-model tests run: Neeman–Steel (P1–P3, P5, P6 give true statements; P3 at a later root gives no contradiction), linear iterations (both types of P4 occur), Prikry extensions (the no-perfect-subset constraint is consistent), strongly compact (P7 and the vacuity of the conditional theorems).\n\n6. Worth pursuing: next lemma 1 (internalising Steel's measurable-cofinality case at δ inside M_b). I found no obstruction in a pass through Steel's section 4; it needs a careful check of his sections 2–3.\n\nNot checked: Martin–Steel, Iteration trees (not in the library; Thm 2.2 confirmed only through L9's citation; the branch-existence theorem only through L7's quotation); Solovay's and Schimmerling–Zeman's theorems (from memory, standard); sections 1–3 of Steel's 2002 paper; the body of the 2016 Sargsyan–Trang paper (abstract-level information from web search only; the host is outside the permitted fetch list); Woodin's unpublished counterexamples, in particular whether δ lies in the range of both branch embeddings there.\n\nFiles read: /home/user/hi/research/results/wave2/attack_strength-of-failure.json; /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/A9_ubh_strength/coremore.txt and /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/A9_ubh_strength/dibr.txt; /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/st/st.txt; /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/dl/sc2019.txt (sections 2.33–2.34 and 4.3); /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/dl/cbh.txt. Nothing was written in the repository; two arXiv search result pages were saved in a new folder /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/ref_a9_lit (no library file was modified). Web searches used: 3 of 6.\n\nSources: https://par.nsf.gov/servlets/purl/10024408 ; https://arxiv.org/abs/1211.0761 ; https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/counterexamples-to-the-unique-and-cofinal-branches-hypotheses/447F6E8AA6106397A5241D386DCE6686 ; https://arxiv.org/pdf/2501.18958"
+}

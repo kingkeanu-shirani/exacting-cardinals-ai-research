@@ -1,0 +1,137 @@
+{
+ "step_verdicts": [
+  {
+   "id": "A0",
+   "verdict": "sound",
+   "note": "Matches LP1 Thm 6.6 proof (L3 lines 1908–1975; the elided formula, recovered from the HTML, is 'M̄ ⊨ ZFC + V = gHOD'; CCA passes to M̄ = j_{0,ω}(V_λ) by elementarity). (iii) checked: N = ⋃{L(tc{z,P}) : z ∈ M̄} is transitive, Gödel-closed and almost universal inside M̄[x⃗], so N ⊨ ZF (Jech 13.9), and every element is definable from P, one element of M̄ and finitely many elements of P. The Mathias criterion for supercompact Prikry forcing is cited by LP1 to [Git10 §1]; I could not open that text, but re-derived it (Rowbottom property for ≺-increasing tuples plus a normal diagonal intersection). Two facts used tacitly later should be recorded here: (a) α^{<λ} = α in M̄ for α ∈ ℛ (Solovay; λ is <μ̄-supercompact in M̄), so P_{U_α} is α⁺-c.c.; (b) cof^V(μ̄) = ω, since μ̄ = ⋃ x_n."
+  },
+  {
+   "id": "A1",
+   "verdict": "sound",
+   "note": "Verified line by line. The four choices p⁰, q⁰, p, q¹ exist because a nonzero c' ∈ B_α below π(b) meets b; t = t¹↾k extends t⁰ and has t↾α = s↾α; the map (s⌢u, C') ↦ (t⌢u, C') is an isomorphism of cones that preserves G_α and all tail-invariant names. This is the classical homogeneity argument for Prikry-type sub-extensions (Kafkoulis; compare Gitik–Merimovich Claim 2.4 and Cor 3.7 in Q7_route/gm_hod.txt), re-proved correctly, not a new idea."
+  },
+  {
+   "id": "A2",
+   "verdict": "sound",
+   "note": "Follows from A0(iii) and A1. (a) and (b) are exactly the facts LP1 quote from Kafkoulis ([Kaf94] Cor 2.1.12, 2.1.13; L3 lines 1977–2012). (c), (d) are correct. Counter-check: a wellorder of P in N would be a set of ordinals, hence in some W_α, which is impossible; so N ⊭ AC, as it should."
+  },
+  {
+   "id": "A3",
+   "verdict": "sound",
+   "note": "Statement true; one unjustified sub-claim. 'code(x⃗_{α'}) ∉ W_α for α' > α in ℛ' needs α' to stay a cardinal in W_α. Repair: α^{<λ} = α in M̄ (Solovay), so P_{U_α} is α⁺-c.c.; or simply take any y ∈ P ∖ W_α, which exists because μ̄ is inaccessible in W_α but equals λ⁺ in N, and use B = {y ⊕ {i} : i < λ}. The cone isomorphism q ↦ q∘(π ∪ id) is correct, and Q is definable in N from λ."
+  },
+  {
+   "id": "A4",
+   "verdict": "sound",
+   "note": "Verified: g_α and F lie in W_α resp. W_{α_0} by A1; μ̄ is regular in every W_α; ⟨D_i ∩ W_{β_{i+1}} : i<δ⟩ and ⟨◁_{β_i}⟩ lie in W_{β_δ}; so the recursion runs inside W_{β_δ} and q_λ ∈ Q. No hidden choice. But this step is also a three-line corollary of known results: N ⊨ DC_{<λ} (Kafkoulis, as cited in LP1 Thm 6.6(1)); DC_{<λ} implies DC_λ for singular λ (Lévy; Jech, The Axiom of Choice, Thm 8.1; I re-proved it); Q is ≤λ-closed in N (unions, μ̄ regular in N); and DC_λ makes a ≤λ-closed poset ≤λ-distributive. The aside in the novelty note that A4 'also gives DC_λ in N' is not proved by A4 as written (it handles only the trees coming from Q); it is true by the citation."
+  },
+  {
+   "id": "A5",
+   "verdict": "sound",
+   "note": "N[H] ⊨ ZF; no new λ-sequences by A4; ⋃H is a bijection μ̄ → P by density; every set of N is a surjective image of Ord × (M̄_ξ ∪ P)^{<ω}, hence wellorderable from H and a wellorder of M̄_ξ in M̄. Uses only genericity over N."
+  },
+  {
+   "id": "A6",
+   "verdict": "sound",
+   "note": "Checked against LP1 (proof of Thm 6.6, L3 lines 2015–2050; Thm 2.19 and Cor 2.20, lines 830–853, proof re-read and correct). The correction to footnote 12 is right: κ = j_{1,ω}(κ) ∈ x_1 and κ < λ ≤ sup(x_0), but κ ∉ x_0 = j_{0,ω}[μ]; so x_0 ≠ x_1 ∩ sup(x_0). Simplest repair: x_0 ∩ α ∈ M̄, so dropping the first entry does not change M̄[x⃗_α]. One line to add: N ⊆ M because x⃗ = ⟨x_0⟩⌢j(x⃗) ∈ M (M is not closed under ω-sequences, so this needs saying)."
+  },
+  {
+   "id": "A7",
+   "verdict": "sound",
+   "note": "This is LP1 Prop 2.18(1) (ZF; L3 line 807) applied to Q over N, then ABGL Thm 3.4 inside N[H] ⊨ ZFC. Citation repair: ABGL Thm 3.4 as printed (L2 lines 378–389) omits 'nontrivial'; the correct form is ABGL Def 3.5 / LP1 Def 2.14 (critical point < λ). Its converse is written only for ζ = the least element of C^(2) above λ; that suffices (the least ζ' with no exacting pair would be below ζ, definable in V_ζ, hence in X and fixed, and X ∩ V_{ζ'} would give a pair), or rerun the argument with A_ζ for each ζ. I checked that j: (V_λ,E) → (V_λ,F) induces i: X_E → X_F with i↾V_λ = j and i(λ) = λ."
+  },
+  {
+   "id": "A8",
+   "verdict": "sound",
+   "note": "Upper bound: homogeneity of the OD^N poset Q plus A2(c),(d). Lower bound: verified that M̄, N[H], M̄[x⃗][H] have the same cardinals and continuum function above ν and the same ℵ-indices from γ_0·ω on (ℵ_{γ_0} = ν⁺), so the padded CCA code of any a ∈ M̄ is read correctly in N[H]. Intermediate model theorem and Lévy–Solovay for extendibles are applied correctly (|RO(P_{U_α})| < μ̄). The lower bound uses that H is generic over M̄[x⃗]; for an H that is only N-generic the same conclusions hold, because by weak homogeneity 1_Q decides every statement with parameters in N. Sanity: HOD^{N[H]} = HOD_{V_λ}^{N[H]} = M̄ has λ measurable, in line with ABL Thm 2.10 (R3); N[H] is a set-generic extension of its HOD, in line with ABGL (exacting + HOD Hypothesis from I2)."
+  },
+  {
+   "id": "A9",
+   "verdict": "sound",
+   "note": "Follows from A5, A7, A8. The bare-I2 corollary inherits LP1's own reduction (Friedman [Fri06, Thm 2] and LP1 Lemma 2.6), which I did not re-verify; the Shoenfield step is fine (existence of a countable transitive model of a recursive theory is Σ^1_2 and class forcing extensions are ZFC outer models). Strengthening the author missed: no forcing is needed. M̄ = ⋃_n Y_n with Y_n ∈ M̄ of M̄-size < λ (Y_n = ⋃_{m≤n} j_{m,ω}[V_{κ_n}], each piece equal to j_{k+1,ω}(j_{m,k+1}[V_{κ_k}])), and P = ⋃_n P_{α_n} for α_n > sup x_n; hence N = ⋃_n E_n with E_n ∈ N the range of a λ-sequence in N. The dense open subsets of Q lying in E_n form a λ-sequence in N, so by A4 their intersection is dense, and an ω-sequence q_0 ≥ q_1 ≥ ... chosen in V generates an N-generic H ∈ V. So under the hypothesis of LP1 Thm 6.6 the ZFC model N[H] is a transitive set in V."
+  },
+  {
+   "id": "B1",
+   "verdict": "sound",
+   "note": "Already refereed twice (U1); I re-ran the argument: c and j(c) are normal cofinal maps ρ → λ in W, they agree on a W-club, and an agreement point above crit(j) is a fixed point of j in [κ_0, λ). Tested against Laver's Col(ω, ω_1) example: an I3 embedding need not send the V-club into V, so no conflict."
+  },
+  {
+   "id": "B2",
+   "verdict": "sound",
+   "note": "Ground-model definability from r = P(δ)^V ∈ V[g]_λ and B1 with W = V. LP1 Thm 1.6(1)(b),(2)(b) become vacuous, which is consistent. Web search and the arXiv record (LP1 has only v1, 26 Sep 2026) show no earlier ZFC proof."
+  },
+  {
+   "id": "B3",
+   "verdict": "sound",
+   "note": "Forward direction is LP1 Lemma 2.11. Backward direction checked: k↾V_γ^V ∈ V by δ-approximation (k↾τ = k(b)∘b^{-1} for small τ), and the tree of approximations lies in V since cof^V(λ) = ω by B2. The ultraexacting case relies on LP1 Thm 1.6(2)(a), not re-proved."
+  },
+  {
+   "id": "C1",
+   "verdict": "sound",
+   "note": "Verified: j_{k+1,k+2}(θ) ≤ j_{k,k+1}(θ) with equality iff θ ∈ ran(j_{k,k+1}) (this is Laver's inequality j(j)(θ) ≤ j(θ)); the intersection claim; the downward induction; the passage from ordinals to arbitrary x via j_{0,ω}(w_0). Spot checks: κ_n is moved and is not in ran(j_{0,ω}); λ = j_{0,ω}(κ) and V_λ = j_{0,ω}(V_κ) are fixed. It follows that the fixed points of j below μ̄ are exactly x_0, and the fixed subsets of λ are exactly j_{0,ω}[P(κ)]. Probably folklore (it is the I2 analogue of the classical fact for iterated ultrapowers); I found no published statement."
+  },
+  {
+   "id": "C2",
+   "verdict": "sound",
+   "note": "Correct: compatibility forces q_𝒜 = j(q_𝒜), so q_𝒜 = j_{0,ω}(r_𝒜) by C1, and the r_𝒜 generate a V-generic filter in V. Tested on the Prikry sequence: (⟨κ_0⟩, A) and its image (⟨κ_1⟩, j(A)) are incompatible, while M_ω[κ⃗] = M_ω[j(κ⃗)]. Scope: it applies to posets in ran(j_{0,ω}) and filters in V; it says nothing about Q ∈ N, which is not in M_ω."
+  },
+  {
+   "id": "C3",
+   "verdict": "sound",
+   "note": "The citations are accurate: Merimovich's 'Aim' and Thms 5.1–5.3 (Q7_route/mer_revisited.txt lines 1004–1085); Gitik–Merimovich Claim 3.1, Cor 3.8, Thm 1 (gm_hod.txt). Not known, and to be removed from any 'known' label: the inference that Thm 5.2 'goes through for an I2-iteration' (Thm 5.2 is for the 2007 non-supercompact poset under GCH and a specific closure hypothesis; [Mer11] was not consulted by the author or by me), and that 'the HOD_x part is in the literature' (Cor 3.8 concerns P_E followed by a coding forcing). LP1 only say that one 'can construct' such a G."
+  },
+  {
+   "id": "C4",
+   "verdict": "unverifiable",
+   "note": "Declared gap. The description of the iteration generic is a heuristic computation not checked against [Mer11]. My partial check agrees with one part: the n-th object for a small d is {(j_{n,ω}(α), α) : α ∈ d_n}, the collapse of x_n ∩ d, and by density and closure of the direct-extension order the stem data on each small d lies in M̄, so M̄[G↾d] = M̄[x⃗↾d]. Nothing in Theorems A or B uses this step."
+  }
+ ],
+ "main_claim_established": true,
+ "gap_diagnosis_correct": true,
+ "gap_notes": "The only gap is C4 (the route through Merimovich's poset), and the author is right that Theorems A and B do not depend on it. The diagnosis 'G and j(G) share the Prikry data up to a shift; the open point is whether the global stem data of G and j(G) construct each other' is reasonable but heuristic, since it was not checked against [Mer11].\n\nOne statement in the gap discussion is wrong in effect. Attempt 4 says an H ∈ V that is Q-generic over N was 'not achieved' because 'dense sets of N cannot be met family by family'. Such an H does exist in V. N is a union of countably many sets E_n ∈ N, each the range of a λ-sequence in N (see A9), so A4 lets one meet all dense sets of N in ω steps. What remains open is only the invariance N[j(H)] = N[H].\n\nObstruction D does not apply to Q, because Q is not in ran(j_{0,ω}). The sentence 'j is never compatible with a generic' should be restricted to posets of the form j_{0,ω}(ℙ).",
+ "theorem_verdicts": [
+  {
+   "claim": "THEOREM A (answer to LP1 Question 9): under the hypothesis of LP1 Thm 6.6, Q = injections from ordinals < (λ⁺)^N into P(λ)^N is OD, weakly homogeneous and adds no λ-sequences over the Lücke–Poveda model N; N[H] ⊨ ZFC + 2^λ = λ⁺ + 'λ is exacting' + HOD = M̄ + 'λ⁺ is extendible in HOD_x for every x ⊆ λ'; hence from an I2-embedding there is a countable transitive model of this theory.",
+   "verdict": "correct_possibly_new",
+   "significance": "real_progress",
+   "note": "I verified A0–A9 and found no error; every counter-check passed (λ regular in HOD_{V_λ}; N[H] is a set-generic extension of its HOD; no conflict with R8, U1 or LP2 Prop 2.5; the pattern 'λ⁺ large in HOD_x for all x ⊆ λ at countable cofinality' is consistent by Gitik–Merimovich and Cummings–Friedman–Magidor–Rinot–Sinapova). Novelty: not in LP1 (only v1 exists, 26 Sep 2026, where it is Question 9), not in LP2, ABGL or Goldberg's notes, and two web searches found nothing. The rating is at the low end of 'real progress': it answers a stated open question, but the method is LP1's own device (Prop 2.18; the Col(<δ, V_δ) step in their §4, L3 line 1483; Prop 6.8) applied to their model N. The one missing ingredient, DC_λ in N, follows from the DC_{<λ} they cite plus Lévy's theorem for singular cardinals. The authors may already know this. It can be strengthened: H can be taken in V, so the ZFC model is a transitive set in V."
+  },
+  {
+   "claim": "THEOREM B (ZFC): if P ∈ H(λ) and some condition forces 'λ is exacting', then cf(λ) = ω and λ is exacting; so small forcing neither creates nor destroys exacting cardinals (LP1 Questions 5 and 3 for exacting cardinals; LP1 Thm 1.7 without the Weak HOD Conjecture).",
+   "verdict": "correct_possibly_new",
+   "significance": "real_progress",
+   "note": "Refereed twice before; I re-checked B1–B3 briefly and tested against Laver's I3 example and LP1 Thm 1.6. No earlier proof found. LP1 prove it only under the Weak HOD Conjecture and expected the opposite might be consistent from choiceless hypotheses."
+  },
+  {
+   "claim": "LEMMA C: if λ is exacting and W is an inner model of ZF definable from ordinals and parameters in V_λ ∪ {λ}, then cf^W(λ) ∈ {ω, λ}; in particular λ is exacting in every ground by forcing in H(λ), including Goldberg's ground when an extendible lies below λ.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "A variant of ABL Thm 2.10 with club agreement in place of a fixed cofinal sequence; its value is the application in Theorem B. The clause on Goldberg's ground is correct given U2 (forcing of size < (2^{2^κ})⁺ < λ)."
+  },
+  {
+   "claim": "LEMMA E and OBSTRUCTION D: for x ∈ M_ω, j(x) = x iff x ∈ ran(j_{0,ω}); j_{k+1,k+2}(θ) ≤ j_{k,k+1}(θ) with equality iff θ ∈ ran(j_{k,k+1}); no filter on j_{0,ω}(ℙ) meeting all j_{0,ω}(D) is compatible with its pointwise j-image.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Proofs verified. The ordinal inequality is Laver's known j(j)(θ) ≤ j(θ). The fixed-point characterisation is the I2 analogue of a classical fact about iterated ultrapowers and is very likely folklore; I found no reference (one web search). Obstruction D is a short corollary. It explains why exact j-coherence fails, but it does not bear on Theorem A."
+  }
+ ],
+ "next_lemma_verdicts": [
+  {
+   "statement": "Next lemma 1: for Merimovich's supercompact extender-based poset, P(λ)^{M̄[G]} = ⋃_d P(λ)^{M̄[x⃗_G↾d]}, the coordinate function β ↦ G^β is generic over N_G = M̄(P(λ)^{M̄[G]}) for the poset of functions from ordinals < μ̄ into P(λ)^{N_G}, and N_G = N for the iteration generic.",
+   "verdict": "likely_false",
+   "note": "False as literally stated. Every G^β is an ω-sequence of ordinals below λ, so the coordinate function never meets the dense set {q : some value of q is ∅} (or any dense set of conditions having a value outside the definable class of such ω-sequences). The first and third clauses are plausible: capturing subsets of λ by small supports is the standard argument (Gitik–Merimovich Cor 3.7), and my check of the objects agrees that N_G = N. Repaired statement, plausible and open: M̄[G] = N[H'] for some H' generic over N for a poset that is OD and weakly homogeneous in N (for instance Q, or the poset of sequences that are generic over M̄ for the restricted extender). Grigorieff's theorem already gives that M̄[G] is a generic extension of N = M̄(P) for some quotient; what must be shown is homogeneity and ordinal definability of that quotient in N."
+  },
+  {
+   "statement": "Next lemma 2: there is H ∈ V, Q-generic over N, with j(H) ∈ N[H] and N[j(H)] = N[H]; 'equivalently' there is an iteration sequence and an automorphism Φ ∈ M_ω of the stem poset with j(t) = Φ(t).",
+   "verdict": "plausible_open",
+   "note": "The first clause is true: an N-generic H ∈ V exists by the ω-covering argument (N = ⋃ E_n, see A9), and the E_n can be chosen with j(E_n) ⊆ E_{n+1}. The invariance N[j(H)] = N[H] is open; I found neither a proof nor an obstruction. No Kunen-type contradiction arises: the fixed points of j below μ̄ are just x_0, which is bounded and not in N[H], and M_ω[κ⃗] is an existing ZFC model inside M that j maps to itself. Any witness π = H^{-1}∘j(H) would have to lie in N[H] although j↾P does not. The 'equivalently' clause is unsupported, since it rests on next lemma 1."
+  },
+  {
+   "statement": "Next lemma 3: if κ is extendible and λ > κ is exacting, then some cardinal below λ is extendible in the mantle ('equivalently, in Goldberg's ground of hereditarily club-definable sets').",
+   "verdict": "plausible_open",
+   "note": "Open as far as I can tell, and harder than the note suggests. Usuba's Question 3.2 (is V a forcing extension of the mantle by a poset of size < κ?) is independent of ZFC by Goldberg, 'Usuba's extendible cardinal' (B8_grounds/goldberg_usuba.txt): by his Prop 2.2, κ is 'extendible over' a ground W iff W is a κ-ground, so the standard lifting transfer fails when the mantle is not a κ-ground. What is always true is that j↾V_α^𝕄 ∈ 𝕄 for extendibility embeddings j (Usuba's κ-mantle theorem); the missing part is j(V_α^𝕄) = V_β^𝕄, which holds under the Local Ground Axiom in the mantle (Goldberg Prop 2.4). The word 'equivalently' is unjustified: HCD is a ground containing the mantle, δ is only known to be supercompact in it (U2), and extendibility need not transfer between the two. If the lemma holds, the stated yield is right: the mantle would satisfy CONF, the Ground Axiom and V = HCD."
+  }
+ ],
+ "best_surviving_result": "Under the hypothesis of LP1 Theorem 6.6 (an I2-embedding j given by a (κ,λ)-extender with CCA in V_λ), if N is the Lücke–Poveda symmetric model and Q ∈ N is the poset of injections from ordinals below (λ⁺)^N into P(λ)^N ordered by end-extension, then Q is ordinal definable, weakly homogeneous and ≤λ-distributive in N, an N-generic H exists already in V, and N[H] is a transitive model of ZFC + 2^λ = λ⁺ in which λ is exacting, HOD = (M_ω)_{j_{0,ω}(λ)}, and λ⁺ = j_{0,ω}(μ) is extendible in HOD_x for every x ⊆ λ, which answers LP1 Question 9 positively.",
+ "overall": "Verdict: Theorem A is correct as far as I can check, and I found no earlier appearance of it. Theorem B, Lemma C, Lemma E and Obstruction D are also correct. The only gap (C4, the Merimovich route) is declared and is not used.\n\nWhat I did\n- Read the whole attempt and the relevant parts of LP1 (Thm 1.9, Defs 2.14–2.15, Props 2.16–2.18, Thm 2.19, Cor 2.20–2.21, §2.7, Thm 6.6, Thm 6.7, Prop 6.8, §7), recovering elided formulas from the HTML.\n- Re-derived every step A0–A9 independently, including the cone isomorphism in A1 and the recursion in A4.\n- Checked the 'known' steps against ABGL Thm 3.1/3.4/Def 3.5, Merimovich §5, Gitik–Merimovich §2–3, Usuba, and Goldberg's note on Usuba's question.\n- Tried to build counterexamples from the Prikry model M_ω[κ⃗], from L(V_{λ+1})[G] under I0, and from the ZFC theorems on exacting cardinals (ABL Thm 2.10, R8, U1, LP2 Prop 2.5). None conflicts.\n\nMain findings\n1. Theorem A is a short corollary of LP1's own tools. N ⊨ DC_{<λ} (Kafkoulis, as cited by LP1) gives DC_λ by Lévy's theorem because λ is singular; Q is ≤λ-closed; AC follows because N = M̄(P); exactness passes up by LP1 Prop 2.18; the HOD_x statement passes up by homogeneity. This is the same device LP1 use in Prop 6.8 and in §4. The author's A1 and A4 re-prove the Kafkoulis facts and the distributivity directly, and correctly.\n2. Strengthening the author missed: an N-generic H exists in V, so the ZFC model is a transitive set in V and no forcing or Shoenfield step is needed at the level of Thm 6.6.\n3. Next lemma 1 is false as literally stated (the coordinate function has a restricted range); a repaired form is plausible.\n4. Next lemma 3 runs into Usuba's Question 3.2, which Goldberg showed independent; it is open, not routine.\n\nWould I sign off on emailing Theorem A to the authors? Yes, as a claimed answer that still needs a human expert's check, and only after these repairs:\n1. Present the proof in the short form: Thm 6.6, then DC_λ (Kafkoulis plus Lévy) or the self-contained A1 and A4, then Q is ≤λ-closed, OD and weakly homogeneous, then AC from N = M̄(P), then Prop 2.18(1) and ABGL Thm 3.4, then HOD_x by homogeneity and CCA. Say plainly that this is their Prop 6.8 device and that they may already know it.\n2. A3: justify the choice of a set outside W_α (Solovay's α^{<λ} = α, or any y ∈ P ∖ W_α).\n3. A6: add that N ⊆ M because x⃗ = ⟨x_0⟩⌢j(x⃗) ∈ M. The footnote 12 remark is correct (κ ∈ x_1 ∩ sup(x_0) but κ ∉ x_0); phrase it as a harmless slip, with the fix x_0 ∩ α ∈ M̄.\n4. A7: cite ABGL Def 3.5 / LP1 Def 2.14 (critical point < λ), since Thm 3.4 as printed omits nontriviality; note that one ζ ∈ C^(2) suffices.\n5. A8/A9: either keep H generic over M̄[x⃗], or better, use the ω-covering argument to get H ∈ V and note that 1_Q decides all statements with parameters in N.\n6. Remove the claim that A4 'gives DC_λ in N', or replace it by the citation.\n7. Do not include C3's extrapolations, C4, or next lemma 1; make no claim about Merimovich's poset.\n8. State that the bare-I2 corollary inherits LP1's reduction (Friedman's theorem and their Lemma 2.6).\n\nWhat I could not check\n- Gitik's handbook chapter (Mathias criterion; re-derived instead).\n- Kafkoulis's paper (DC_{<λ}; not needed for the self-contained proof).\n- Friedman [Fri06, Thm 2] and the details of LP1 Lemma 2.6.\n- Merimovich's 2011 paper.\n- Jech's Axiom of Choice Thm 8.1 (quoted from memory, re-proved).\n\nHousekeeping: I wrote nothing in the repository. In the scratchpad I created /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/ref_q7_lit/abs_lp1.html (the arXiv abstract page), and briefly a temporary text file in the scratchpad root, which I deleted. Five web searches, one arXiv fetch.\n\nSources: [arXiv 2609.32338](https://arxiv.org/abs/2609.32338), [arXiv 2509.10254](https://arxiv.org/html/2509.10254v1), [arXiv 2411.11568](https://arxiv.org/abs/2411.11568), [Cummings–Friedman–Magidor–Rinot–Sinapova](https://link.springer.com/article/10.1007/s11856-018-1712-2), [Rinot's summary](https://blog.assafrinot.com/?p=4151), [Goldberg, CoverExact](https://math.berkeley.edu/~goldberg/Slides/CoverExact.pdf), [Dimonte, I0 and rank-into-rank axioms](https://arxiv.org/pdf/1707.02613)."
+}

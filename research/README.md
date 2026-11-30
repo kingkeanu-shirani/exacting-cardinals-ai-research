@@ -1,14 +1,15 @@
 # Research log: exacting cardinals above an extendible, and iterability at a supercompact
 
-Saved 2026-11-29, 06:20 UTC. Work was stopped at the user's request; the session had also hit its usage limit for the model the agents were running on.
+Saved 2026-11-30, 01:30 UTC, to continue on Tuesday. All agents were stopped at the user's request; nothing was lost except the half-finished work of the attacks listed under "Unfinished when stopped", whose progress notes are saved in `notes-in-progress/`.
 
 ## Bottom line
 
 - **Neither target was proved or refuted.**
   - Target B was a ZFC refutation of an exacting cardinal above an extendible.
   - Target A was an iterability theorem at the level of a supercompact.
-- **What survived** is a set of correct partial results, two corrections to how the targets should be stated, and one short argument that answers two open questions from a September 2026 paper (finding 1).
-- **How results were checked.** Every attack was meant to be checked by two independent referees: one redoing each proof line by line, one checking the literature and trying to build counterexamples. Results marked *unrefereed* were not checked that way.
+- **What survived:** correct partial results, two corrections to how the targets should be stated, a ZFC answer to two open questions from a September 2026 paper (finding 1, emailed to the authors), and a positive answer to a third (finding 2, written up in full).
+- **How results were checked.** Each result was checked by independent referee agents: one redoing each proof line by line, one checking the literature and trying to build counterexamples. The status line of each finding says exactly how it was checked. No human expert has checked any of it.
+- **To continue:** see "How to continue" at the end.
 
 ## Notable findings, most significant first
 
@@ -33,11 +34,15 @@ This claims to answer Lücke–Poveda (arXiv:2609.32338) Question 5 negatively, 
 
 ### 2. Lücke–Poveda Question 9, answered positively
 
-**Status:** unrefereed, and more involved than finding 1. Source: same file, Theorem A.
+**Status:** checked by two independent referee agents, each asked to break it. Both redid every step, found no error, and would sign off on sending it to the authors after expository repairs; both rated it real progress, at the low end. No human expert has checked it. Source: `results/wave2/attack_merimovich-zfc-model.json`, Theorem A; reports `referee-proof_merimovich-zfc-model.json` and `referee-lit_merimovich-zfc-model.json`. The full proof is written up in `question-9-answer.md`; a third referee agent re-derived that note line by line, found no mathematical error and corrected some citations. A follow-up email draft is in `email-draft-question-9.md`.
 
-The claim: from an I2 embedding there is a ZFC model with an exacting λ such that λ⁺ is extendible in HOD_x for every x ⊆ λ. Lücke–Poveda obtained only a model of ZF.
-- **Method:** keep their symmetric model and add a wellorder of P(λ) by an ordinal-definable, weakly homogeneous poset that adds no λ-sequences. Exactness passes up by homogeneity.
-- **Step most in need of checking:** A4 (distributivity over a choiceless model).
+- **Theorem.** Under the hypothesis of Lücke–Poveda Theorem 6.6 (an I2 embedding given by a (κ,λ)-extender, with their coding axiom in V_λ), let N be their symmetric model and Q ∈ N the poset of injections from ordinals below (λ⁺)^N into P(λ)^N, ordered by end-extension. Then Q is ordinal definable, cone homogeneous and adds no λ-sequences over N, and N[H] is a model of ZFC + 2^λ = λ⁺ in which λ is exacting and λ⁺ is extendible in HOD_x for every x ⊆ λ.
+- **Consequence.** From an I2 embedding there is a ZFC model with those properties, which is what Question 9 asks for. Lücke–Poveda had only a ZF model.
+- **Method.** Keep their symmetric model and add a wellorder of P(λ) by a homogeneous poset; exactness and the HOD_x statement pass up by homogeneity. This is the authors' own device (their Propositions 2.18 and 6.8), so they may already know it.
+- **Referee's short proof.** DC_{<λ} in N (Kafkoulis, as cited by Lücke–Poveda) gives DC_λ because λ is singular; Q is ≤λ-closed; choice holds in N[H] because N is generated over its HOD-part by P(λ).
+- **Strengthening, now proved in the note:** the theorem holds for every H generic over N, and such an H exists already in V, so the ZFC model is a transitive set in V.
+- **Not re-verified:** Kafkoulis's thesis, Friedman's GCH theorem and the details of Lücke–Poveda Lemma 2.6 (used only for the bare-I2 form), and the Mathias criterion as cited.
+- **Dropped:** the attempt's side claims about Merimovich's poset; one of them is false as stated.
 
 ### 3. A sharpening of the cover-exacting theorem
 
@@ -51,13 +56,20 @@ The claim: from an I2 embedding there is a ZFC model with an exacting λ such th
 
 ### 4. Equal-model obstruction for iteration trees
 
-**Status:** found independently by me and by one attack; unrefereed. Source: `results/wave2/attack_counterexample-normalization.json`, item (3).
+**Status:** checked by two independent referee agents; both found it correct and could not find it in print; both rated it minor. Source: `results/wave2/attack_counterexample-normalization.json`, item (3); reports `referee-proof_counterexample-normalization.json` and `referee-lit_counterexample-normalization.json`.
 
-The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldberg, arXiv:2103.13961, Thms 3.4, 3.5, 4.19).
-- **In ZFC:** if two cofinal wellfounded branches of a tree on V have the same direct limit, the two branch embeddings agree on all ordinals and on HOD, so they have equal critical points. In particular, an alternating chain on V whose branches start with different critical points cannot have two wellfounded branches with the same limit model.
-- **Above the least extendible:** distinct cofinal branches of a normal tree with strong short extenders and critical points above it never have the same limit model.
-- **Why it matters:** equal limit models are how the known examples certify two wellfounded branches.
-- **Limit:** this does not prove unique branches. A counterexample could still have different limit models that agree up to δ(T). The local version of the uniqueness argument was the next planned attack (route `goldberg-meets-trees`, stopped before it reported).
+The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldberg, arXiv:2103.13961, Thms 3.3, 3.4, 3.5, 4.18, 4.19, 5.2).
+- **Theorem (ZFC).** Let T be a normal iteration tree on V in which every extender E satisfies, in its model, "lh(E) = strength(E) is strongly inaccessible and lh(E) < i_E(crit E)". If b ≠ c are cofinal branches, the branch embeddings i_b and i_c are different.
+- **Consequence.** Two cofinal wellfounded branches of such a tree have different limit models whenever V = HOD, or the Ultrapower Axiom holds, or the Ground Axiom holds with a proper class of strongly compact cardinals, or crit(i_b) lies above the least extendible cardinal.
+- **For arbitrary trees on V (ZFC):** equal branch models force the two branch embeddings to agree on all ordinals and on HOD.
+- **Correction from the referees:** it is not true that all known examples certify two wellfounded branches through equal models. Only the Neeman–Steel stack is known to; Martin–Steel use realizability, and by this very result Woodin's normal examples have different branch models under V = HOD.
+- **Limit:** this does not prove unique branches. A counterexample could still have different limit models that agree up to δ(T). Still open in ZFC: that two wellfounded branches of such a tree differ on some ordinal.
+
+**Strongest form so far** (checked by one proof referee, who found no flawed step and rated it minor; the literature referee was stopped before reporting). Source: `results/wave2/attack_goldberg-meets-trees.json`; report `referee-proof_goldberg-meets-trees.json`.
+- **Generic-multiverse form of Woodin's theorem (ZFC).** If two extender ultrapowers of grounds of a set-generic extension have a common ground, the two ultrapower maps agree on every ordinal (and on the generic HOD). So two wellfounded branches of a tree on V that leave V with different critical points have branch models in *different generic multiverses*.
+- **Above an extendible (ZFC + an extendible).** For a normal Steel-nice tree on V whose critical points lie above the least extendible and above the size of the forcing from the mantle to V, two distinct cofinal wellfounded branches have models with no common ground, no common set-generic extension and different mantles.
+- **The known examples:** in the Neeman–Steel tree and Woodin's stack the two branch embeddings of V are literally equal, so they satisfy every uniqueness theorem trivially.
+- **Still open (the referee's next lemma):** that two distinct cofinal wellfounded branches of a normal Steel-nice tree on V move some ordinal differently. That would follow from Steel's conjecture and is not refuted.
 
 ### 5. One form of the iterability target is false
 
@@ -67,15 +79,27 @@ The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldbe
 - **The right target:** Steel's conjecture UBH-nn (at most one cofinal wellfounded branch for countable normal nice trees on V).
 - **The exact relation:** (U) ⟺ UBH-nn ∧ RW, where RW says realizable branches are wellfounded in the copied tree. Uniqueness of the copy-wellfounded branch alone is equivalent to UBH-nn. This was proved in Round 1 and repaired by the referees.
 
-### 6. Normal trees to stacks: already in Steel's 2022 book
+### 6. Normal trees to stacks: in Steel's 2022 book, with one addition
 
-**Status:** the attack claims a complete proof; unrefereed. Source: `results/wave2/attack_stacks-from-normal.json`.
+**Status:** checked by two independent referee agents; both redid every step and found the theorems correct. Source: `results/wave2/attack_stacks-from-normal.json`; reports `referee-proof_stacks-from-normal.json` and `referee-lit_stacks-from-normal.json`.
 
-- **What was found:** Steel's guess that UBH for normal nice trees implies UBH for finite stacks, with no coherence assumption, is Lemma 7.3.2 of his April 2022 book.
-- **What the attack adds:** a full proof for the 2019 notion of nice, plus explicit wellfoundedness of the normalized trees.
-- **What it isolates:** the only use of the non-measurability clause is cof^V(lh E) > ω. Woodin's two-stack example violates exactly that.
+- **Already known:** Steel's guess that UBH for normal nice trees implies UBH for finite stacks, with no coherence assumption, is Lemma 7.3.2 of his 2022 book (*A comparison process for mouse pairs*), for his revised notion of nice. The referees confirmed the citation.
+- **Apparently new, rated minor (ZFC):** for every finite stack of normal trees on V whose extenders are short, with lh(E) = strength(E) strongly inaccessible, lh(E) < i_E(crit E) and cof^V(lh E) > ω, the embedding normalization exists with *all* its models wellfounded, and is a normal tree of the same class on V with the same last model and embedding. The book takes that wellfoundedness for granted.
+- **What it isolates:** the only use of the non-measurability clause is cof^V(lh E) > ω. The Neeman–Steel and Woodin stacks violate exactly that.
+- **Small erratum to the 2019 draft:** an extender can satisfy the 2019 definition of nice while its length is measurable in its own ultrapower, so one sentence of the 2019 proof does not follow; the 2022 definition avoids this.
+- **Defect the referees found:** the corollary on iterability for finite stacks (given UBH for normal trees) omitted successor steps in later rounds; it holds with the Martin–Steel branch theorem and is essentially Steel's Lemma 7.3.5.
 
-### 7. Smaller refereed results
+### 7. What iterability can actually be proved today
+
+**Status:** checked by two independent referee agents. Source: `results/wave2/attack_weakest-sufficient-iterability.json`; reports `referee-proof_weakest-sufficient-iterability.json` and `referee-lit_weakest-sufficient-iterability.json`.
+
+The attack proved three unconditional baseline theorems for countable hulls of V. The referees found them correct but already known, and weaker than a 1993 theorem the attack had not read.
+- **Strongest unconditional result in print:** Andretta–Steel, *How to win some simple iteration games* (1993), Theorem 4.1. In ZFC, player II wins an iteration game of length ω1+1 on every countable hull of V for countable 2^ℵ0-closed non-overlapping trees, in which player I may even return below limits where II had a choice of branches, subject to a quasi-linearity condition.
+- **What the attack reproved:** iterability for internal iterations (classical); unique branches and realizable models for normal nice trees in which every extender is applied to an ancestor of the current model; and the weak game of length ω1+1 (Martin–Steel).
+- **Correction the referees made:** the Martin–Steel realizability theorem is about "plus two" trees, not about closed ones; the uses were repaired by lifting the tree to V first.
+- **What it means for the target:** nothing unconditional reaches trees with a genuinely ambiguous limit followed by an unrestricted return. That is exactly Steel's conjecture, and it is where the supercompact level would need it.
+
+### 8. Smaller refereed results
 
 **Iterability**
 - **Branch types at length ω** (both referees of `attack_closure-strengthening` checked): every wellfounded branch of a length-ω normal nice tree on V is one of two types. Either it is "ω-type" (δ(T) has cofinality ω in the branch model), or δ(T) is measurable there and infinitely many extenders on the branch hit the image of a fixed measurable.
@@ -96,16 +120,16 @@ The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldbe
 
 ## Unfinished when stopped
 
-**Attacks with no result yet (19 routes)**
-- *Exacting:* embedding-uniqueness, zf-kunen-supercompact, ketonen-counting, abl-conjecture-6-9, ground-reduction, weak-to-exact, reflection-strengthening.
-- *Iterability:* alternating-chains, length-omega-reduction, persistence-prove, persistence-refute, strategy-without-uniqueness, goldberg-meets-trees.
-- *Open questions from the papers:* hod-properties, cover-vs-ultra, extendible-above-ultraexacting, weak-cover-consistency, exacting-limits, homogeneously-berkeley.
+**All earlier attacks now have their referee checks**, except the literature check of `goldberg-meets-trees` (its proof check is done; see finding 4).
 
-**Finished attacks still without both referees**
-- *No referee:* merimovich-zfc-model (findings 1 and 2), stacks-from-normal, counterexample-normalization, weakest-sufficient-iterability.
-- *Literature referee missing:* far-side-structure, strength-of-failure, closure-strengthening.
+**Attacks stopped mid-run (16).** Their progress notes, written as they worked, are in `notes-in-progress/<route>.md`. They are unrefereed working notes, not results; a restarted attack is told to read its notes file and continue from it.
+- *Exacting cardinals:* embedding-uniqueness, zf-kunen-supercompact, abl-conjecture-6-9, ground-reduction, weak-to-exact, reflection-strengthening.
+- *Iterability:* alternating-chains, persistence-refute, strategy-without-uniqueness.
+- *Open questions from the papers:* exacting-limits, cover-vs-ultra, hod-properties, extendible-above-ultraexacting, weak-cover-consistency, homogeneously-berkeley.
 
-**To restart:** run `workflows/wave2-attacks-and-referees.js` with `args: {"routes": [...]}` for attacks, or `{"referee": [{"key": ..., "file": ...}]}` to referee a saved attempt. The script expects copies of the source papers at the scratchpad paths in its LIBRARY block. Those copies are not saved here; download them again from the URLs below.
+The longest notes are `exacting-limits.md` (a structural lemma towards Lücke–Poveda Question 2, and the observation that a full ZFC answer would refute a choiceless hypothesis that their paper uses) and `goldberg-meets-trees.md` (the work behind finding 4).
+
+**Set aside on the referees' advice:** persistence-prove (Persistence is false unless Steel's conjecture fails), ketonen-counting (vacuous as stated), length-omega-reduction (the proposed reduction does not work).
 
 ## Files
 
@@ -122,8 +146,22 @@ The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldbe
 | `agent-logs/` | Every agent's work trail: its notes and tool calls, with tool output cut to 300 characters (one file per agent, grouped by run) |
 | `sources-downloaded.md` | Every paper the agents read, with download addresses (the copies themselves are not included) |
 | `tools/` | Small helper scripts used to convert the papers to text and to track the runs |
+| `question-9-answer.md` | Full write-up of finding 2, checked line by line by a third referee agent |
+| `email-draft-question-9.md` | Draft follow-up email to the authors about finding 2 (not sent) |
+| `results/verification-question-9/` | The writer's and checker's reports on the Question 9 note |
+| `notes-in-progress/` | Progress notes of the attacks stopped mid-run |
+| `workflows/resume-run-manifest.json` | Run IDs and arguments of the resumed runs of 29–30 November |
 
 Each JSON file has the fields `main_claim`, `steps` (labelled known / proved_here / gap), `new_theorems`, `next_lemmas`, `judgement`. Referee files add `step_verdicts`, `theorem_verdicts` and `best_surviving_result`.
+
+## How to continue
+
+1. **Re-download the papers.** The agents read local text copies, which are not saved here. Download each paper in `sources-downloaded.md` into a scratchpad folder, convert it to text with `tools/html2txt.py` (HTML) or `pdftotext` (PDF), and set the paths in the LIBRARY block at the top of `workflows/wave2-attacks-and-referees.js`.
+2. **Restore the notes.** Copy `notes-in-progress/*.md` to the notes folder named in the script's `notesFor` function, so each restarted attack picks up its own notes.
+3. **Run attacks in small batches.** Use `workflows/wave2-attacks-and-referees.js` with `args: {"routes": ["exacting-limits", "goldberg-meets-trees"]}` (two routes per run). Each attack is followed automatically by two referees. To referee a saved attempt instead, use `args: {"referee": [{"key": "<route>", "file": "<path to attempt JSON>", "focus": "<optional instructions>"}]}`.
+4. **Suggested first batch:** exacting-limits, embedding-uniqueness, alternating-chains, abl-conjecture-6-9, weak-cover-consistency, zf-kunen-supercompact (the ones whose notes show the most progress), plus the literature referee for goldberg-meets-trees.
+5. **Watch the usage limit.** Agents cut off by a limit lose their in-progress work except what is in their notes files. The weekly limit on the model used here resets Dec 1, 8pm UTC.
+6. **Email:** the first email (finding 1) was sent on 29 November. If the authors reply, the follow-up about Question 9 is drafted in `email-draft-question-9.md`.
 
 ## Primary sources
 

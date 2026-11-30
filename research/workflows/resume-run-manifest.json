@@ -1,0 +1,123 @@
+{
+ "script": "/root/.claude/projects/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/workflows/scripts/set-theory-attack-wave-wf_b726ce26-c28.js",
+ "started": "2026-11-29 23:05 UTC (resume after stop; script now has ROUND 2 UPDATE + progress notes in scratchpad/notes/<route>.md)",
+ "runs": [
+  {
+   "task": "wft22p09e",
+   "run": "wf_471893d7-65c",
+   "what": "referee merimovich-zfc-model (Theorem A / Q9), both lenses"
+  },
+  {
+   "task": "wbdsvjtv5",
+   "run": "wf_0e33671b-9d0",
+   "what": "referee counterexample-normalization, both lenses"
+  },
+  {
+   "task": "whuc6e2u6",
+   "run": "wf_137d3e00-1e7",
+   "args": {
+    "routes": [
+     "goldberg-meets-trees",
+     "exacting-limits"
+    ]
+   }
+  },
+  {
+   "task": "w8k3hw94e",
+   "run": "wf_800139e0-9b5",
+   "args": {
+    "routes": [
+     "cover-vs-ultra",
+     "embedding-uniqueness"
+    ]
+   }
+  },
+  {
+   "task": "wrpbts6wa",
+   "run": "wf_9fc7be5f-055",
+   "args": {
+    "routes": [
+     "ground-reduction",
+     "hod-properties"
+    ]
+   }
+  },
+  {
+   "task": "w0bvesrys",
+   "run": "wf_5e716de4-726",
+   "what": "referee stacks-from-normal, both lenses"
+  },
+  {
+   "task": "wbp0icirl",
+   "run": "wf_effeabe7-f45",
+   "what": "referee weakest-sufficient-iterability, both lenses"
+  },
+  {
+   "task": "wleuxa8tg",
+   "run": "wf_27347e9f-d8b",
+   "what": "lit referee: far-side-structure, strength-of-failure, closure-strengthening"
+  },
+  {
+   "task": "wctsb4e9f",
+   "run": "wf_20e9fa0f-47c",
+   "args": {
+    "routes": [
+     "alternating-chains",
+     "homogeneously-berkeley"
+    ]
+   }
+  },
+  {
+   "task": "wrhnne6br",
+   "run": "wf_eb9bee87-009",
+   "what": "write + check research/question-9-answer.md (script write-up-question-9-wf_eb9bee87-009.js)"
+  },
+  {
+   "task": "wd3wj0olk",
+   "run": "wf_1f3d6332-b56",
+   "args": {
+    "routes": [
+     "persistence-refute",
+     "weak-cover-consistency"
+    ]
+   }
+  },
+  {
+   "task": "wk1dtizb2",
+   "run": "wf_4890d221-d4d",
+   "args": {
+    "routes": [
+     "extendible-above-ultraexacting",
+     "abl-conjecture-6-9"
+    ]
+   }
+  },
+  {
+   "task": "whkh6cf5b",
+   "run": "wf_9c947bc1-2ff",
+   "args": {
+    "routes": [
+     "zf-kunen-supercompact",
+     "weak-to-exact"
+    ]
+   }
+  },
+  {
+   "task": "wljnr6zq5",
+   "run": "wf_00fb0852-f2a",
+   "args": {
+    "routes": [
+     "reflection-strengthening",
+     "strategy-without-uniqueness"
+    ]
+   }
+  }
+ ],
+ "queued_attacks_stage2": [],
+ "queued_attacks_stage3": [],
+ "deprioritized": [
+  "persistence-prove (referee: Persistence false unless UBH-nn false)",
+  "ketonen-counting (referee: statement vacuous)",
+  "length-omega-reduction (referees: sketch does not work)"
+ ]
+}
