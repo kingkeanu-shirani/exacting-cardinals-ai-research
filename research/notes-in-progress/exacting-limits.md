@@ -78,3 +78,53 @@ Def: R = {a : cf(a)=omega and a is regular in HOD_{V_a}}. Exacting cardinals are
   (ii) if lambda is an ultraexacting limit of exacting cardinals, ABGL Prop 3.9 forcing gives lambda ultraexacting, no exacting below, V_lambda |= proper class of exacting cardinals.
   So LP1 Thm 1.4 is really about F* = {lambda exacting : E^{V_lambda} unbounded} which is strictly weaker than F; the V-level far side (C2) holds for F but fails for F*\F in (ii).
 - Osinski Lemma 5.2 (read in dl/t_2609.25291.txt lines 557-591): every X elementary in V_zeta of size lambda containing V_lambda and lambda is the domain of an exacting embedding with crit above any alpha<lambda. Proof checked.
+
+## 6. IMPORTANT CORRECTION ON NOVELTY (do not overclaim)
+LP2 (papers/2611.20299.txt) Prop 3.1 (Covering): if HOD_{Y} has a lambda-sequence of disjoint stationary subsets of delta cap cof(omega) and P_kappa(delta) carries a fine omega_1-complete
+ultrafilter then (HOD_{Y},V) has the (omega_1,kappa)-cover property at lambda. Any I3 cardinal lambda has <lambda-supercompact cardinals, so (STAR) and the local far side (C2)
+follow from LP2 Prop 3.1 for mu above the least <lambda-strongly compact cardinal -- WITHOUT exactness of lambda. Also "no exacting mu in a tail below an I3 cardinal is gamma-cover exacting (gamma<lambda)"
+is LP2 Cor 3.3. So (STAR),(C2),(C6) are "known technology"; the genuinely new parts are: the R-dichotomy with its three equivalent forms and the 0-1 law (C4/C5),
+the placement theorem (sec. 7), the non-absoluteness models (sec. 8), the target lemma (sec. 9).
+
+## 7. PLACEMENT THEOREM (proved)
+Notation: CONF = extendible below exacting; T1 = exacting limit of exacting cardinals; CONFw = exacting limit of extendible cardinals.
+(P-a) For exacting lambda: lambda in C^(3) <=> lambda is a limit of extendibles <=> the critical points of its I3-embeddings j|V_lambda are extendible.
+      [=>: V_lambda |= kappa_0 extendible (I3), "extendible" is Pi_3, V_lambda Sigma_3-elementary => kappa_n extendible in V.]
+      Similarly lambda in C^(2) <=> limit of supercompacts; then E^{V_lambda}=E cap lambda.
+(P-b) Every Sigma_3-correct exacting lambda is a limit of exacting cardinals (and of exacting limits of exacting cardinals, etc.):
+      "exists mu>alpha exacting" is Sigma_3 (exacting is Pi_2), true in V with witness lambda, so true in V_lambda; lambda in C^(2) makes V_lambda-exacting = exacting.
+      So CONFw => T1, and in fact CONFw => V_lambda |= ZFC + T1.   [ABL Cor 3.28 is the ultraexacting/extendible ancestor of this.]
+(P-c) T1 => V_lambda |= ZFC + CONF (R7).
+(P-d) Hence (ZFC |- not CONF) => (ZFC |- not T1) => (ZFC |- no exacting cardinal is a limit of extendibles = no Sigma_3-correct exacting cardinal).
+      LP1 Q2 sits strictly between Target B and "Target C: no exacting limit of extendibles".
+(P-e) Goedel obstruction: if ZFC+T1 is consistent then ZFC does not prove CONF -> T1, nor Con(ZFC+CONF) -> Con(ZFC+T1), nor "lambda in F => V_lambda |= T1";
+      similarly T1 -/-> CONFw. (Each would give T |- Con(T) for T = ZFC+T1 or ZFC+CONFw.)  So Q2 cannot be reduced to Target B by a ZFC-provable implication between the hypotheses.
+(P-f) ABL Thm 6.5 (NBG-AC + C^(3)-Reinhardt + supercompact above) gives an ultraexacting limit of extendibles, so already "Target C" refutes that choiceless hypothesis;
+      LP1 used the stronger-looking super Reinhardt for Q2.
+
+## 8. NON-ABSOLUTENESS MODELS (proved, relative consistency)
+(M1) Con(ZFC+I2) => Con(ZFC + exists lambda exacting with NO exacting cardinal below lambda but V_lambda |= "there is an inaccessible limit of exacting cardinals").
+  Construction: N |= ZFC+GCH-above+I2 at lambda, N_lambda |= V=gHOD (LP1 Lemma 2.6); D subset kappa_0 discrete, G generic for Magidor product P_D: every d in D exacting in N_lambda[G] (LP1 Lemma 3.2).
+  I2-embedding with critical point kappa_1 > |P_D| lifts to N[G]. Force with lambda^+-closed homogeneous Easton coding C of a set B subset lambda coding (V_lambda, in) (B cap nu codes V_nu for inaccessible nu)
+  into the continuum function above lambda^{+omega}: V_{lambda+1} unchanged so I2 at lambda persists (Laver's criterion LP1 Thm 2.4(2)); now B cap kappa_1 is OD.
+  Iterate the (kappa_1,lambda)-extender omega times: j_{0,omega}(B cap kappa_1) subset lambda is OD in M_omega (from j_{0omega}(lambda)) and codes V_lambda; Prikry forcing with the critical sequence c
+  (size 2^lambda) does not change the continuum function that high, so in P = M_omega[c]: V_lambda subset HOD, hence no mu<lambda is exacting (ABL 2.10), lambda is exacting (LP1 Cor 2.21(1)),
+  and V_lambda^P = N_lambda[G] |= "every d in D is exacting".
+(M2) If lambda is an ultraexacting limit of exacting cardinals, ABGL Prop 3.9 forcing gives: lambda ultraexacting, V_lambda subset HOD (no exacting below), V_lambda unchanged so E^{V_lambda} unbounded.
+  So F* = {lambda exacting: E^{V_lambda} unbounded} can properly contain F; LP1 Thm 1.4's proof refutes F* under WHC; the V-level far side holds on F and fails at the lambda of (M2).
+
+## 9. TARGET LEMMA (dual of Osinski's Lemma 5.2; proved)
+If lambda is exacting, alpha<lambda<zeta, X elementary in V_zeta, |X|=lambda, V_lambda cup {lambda} subset X, then there are X' of the same kind and an elementary j':X'->X
+with j'(lambda)=lambda, alpha<crit(j')<lambda. Proof: least zeta with a failing X; eta>=zeta+omega; exacting j:Y->V_eta with crit>alpha; zeta in Y fixed; a failing X in Y, X subset Y;
+by elementarity j(X) fails in V_eta; but j|X : X -> j(X) is elementary with the right properties and lies in V_eta. Contradiction.
+Consequence: infinite inverse chains ... -> X_2 -> X_1 -> X_0 of exacting embeddings exist. (Their Laver inverse limits J:V_lbar->V_lambda do not extend to the X-level: that would reflect exactness below the least exacting cardinal.)
+
+## 10. 0-1 LAW FOR R (proved): lambda exacting, kappa = crit of an exacting embedding (zeta in C^(2)), delta inaccessible, kappa<delta<lambda (or delta=kappa).
+Then R cap delta is bounded in delta or contains C cap cof(omega) for a club C of delta. (Use (STAR) with mu in R cap delta above max(kappa,rank a), Fodor step, diagonal intersection.)
+
+## 11. What remains / next lemmas (not proved)
+- Gap R vs E: in the least exacting limit of exacting cardinals lambda, omega-club many alpha<kappa_1 are limits of exacting cardinals, regular in HOD_{V_alpha}, NOT exacting. Proving that some such alpha is (even weakly) exacting
+  would refute T1 (and super Reinhardts). Tree arguments only handle closed OD predicates; need "branch-limit lands in atom cap club".
+- Does T1 imply lambda in C^(2)? Does T1 imply (lambda^+)^{HOD}<lambda^+ ? (Solovay at lambda^+ blocked: no simultaneous reflection at X cap lambda^+.)
+- Prikry route to Con(T1): if kappa = crit of I2-embedding, U derived measure, kappa limit of exacting cardinals that are exacting RELATIVE TO U, then Prikry forcing with U makes kappa an exacting limit of exacting cardinals
+  (ABGL Thm 5.4 + homogeneity). Unknown whether exacting mu<kappa are exacting relative to U.

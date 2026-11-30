@@ -33,13 +33,13 @@ This claims to answer Lücke–Poveda (arXiv:2609.32338) Question 5 negatively, 
 
 ### 2. Lücke–Poveda Question 9, answered positively
 
-**Status:** checked by two independent referee agents, each asked to break it. Both redid every step, found no error, and would sign off on sending it to the authors after expository repairs; both rated it real progress, at the low end. No human expert has checked it. Source: `results/wave2/attack_merimovich-zfc-model.json`, Theorem A; reports `referee-proof_merimovich-zfc-model.json` and `referee-lit_merimovich-zfc-model.json`. A clean write-up is being prepared as `question-9-answer.md`.
+**Status:** checked by two independent referee agents, each asked to break it. Both redid every step, found no error, and would sign off on sending it to the authors after expository repairs; both rated it real progress, at the low end. No human expert has checked it. Source: `results/wave2/attack_merimovich-zfc-model.json`, Theorem A; reports `referee-proof_merimovich-zfc-model.json` and `referee-lit_merimovich-zfc-model.json`. The full proof is written up in `question-9-answer.md`; a third referee agent re-derived that note line by line, found no mathematical error and corrected some citations. A follow-up email draft is in `email-draft-question-9.md`.
 
 - **Theorem.** Under the hypothesis of Lücke–Poveda Theorem 6.6 (an I2 embedding given by a (κ,λ)-extender, with their coding axiom in V_λ), let N be their symmetric model and Q ∈ N the poset of injections from ordinals below (λ⁺)^N into P(λ)^N, ordered by end-extension. Then Q is ordinal definable, cone homogeneous and adds no λ-sequences over N, and N[H] is a model of ZFC + 2^λ = λ⁺ in which λ is exacting and λ⁺ is extendible in HOD_x for every x ⊆ λ.
 - **Consequence.** From an I2 embedding there is a ZFC model with those properties, which is what Question 9 asks for. Lücke–Poveda had only a ZF model.
 - **Method.** Keep their symmetric model and add a wellorder of P(λ) by a homogeneous poset; exactness and the HOD_x statement pass up by homogeneity. This is the authors' own device (their Propositions 2.18 and 6.8), so they may already know it.
 - **Referee's short proof.** DC_{<λ} in N (Kafkoulis, as cited by Lücke–Poveda) gives DC_λ because λ is singular; Q is ≤λ-closed; choice holds in N[H] because N is generated over its HOD-part by P(λ).
-- **Referee's strengthening (sketch only):** a generic H exists already in V, so the ZFC model is a transitive set in V.
+- **Strengthening, now proved in the note:** the theorem holds for every H generic over N, and such an H exists already in V, so the ZFC model is a transitive set in V.
 - **Not re-verified:** Kafkoulis's thesis, Friedman's GCH theorem and the details of Lücke–Poveda Lemma 2.6 (used only for the bare-I2 form), and the Mathias criterion as cited.
 - **Dropped:** the attempt's side claims about Merimovich's poset; one of them is false as stated.
 
