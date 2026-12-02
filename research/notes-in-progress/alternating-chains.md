@@ -73,3 +73,22 @@ General version: B_n(T) ==> M_{n+1} |= "<E_m: m>=n+1> is a counterexample chain"
  uses P(lambda_n) cap M_{n+1} subset M_n and a hull of size lambda_n). kappa_0-minimal counterexamples satisfy:
  for every odd m, B_{m-1}(T) ==> i_{0,m}(kappa_0) <= kappa_m.
 DEAD END: a class closed under the single shift must satisfy all B_n, i.e. all steps short: empty by L2.
+
+# ===== RUN 3 (2026-12-02) : resumed from entries 1-4 above =====
+## [entry 5] Re-verification of entries 2-4 and a HOLE found in the "dead end"
+- Re-checked L1 (agreement), L2 (rho-descent), L3: correct as stated for SHORT steps (lambda_{n+1} < rho_n).
+- HOLE: "step n long" (lambda_{n+1} >= rho_n) does NOT obviously imply "E_{n+1} not in M_n". Proved here:
+  (i) lambda_{n+1} > rho_n ==> E_{n+1} not in M_n. [Else Ult(M_n,E_{n+1}) contains V_{rho_n+1}^{M_{n+1}}, which contains
+      E' := i_{E_n}^{M_{n-1}}(E_{n-1}) (a subset of V_{rho_n}); in M_n, i := i_{E_n}|V_{lambda_{n-1}} is available and
+      E_{n-1}|eta = i^{-1}(E'|i(eta)) for eta<lambda_{n-1}, so E_{n-1} in M_n: impossible (E_{n-1} not in Ult(M_{n-1},E_{n-1}),
+      which has the same V_{lambda_{n-1}+1} as M_n).]
+  (ii) BOUNDARY CASE lambda_{n+1} = rho_n = i_{E_n}(lambda_{n-1}): E_{n+1} in Ult(M_n,E_n) (subset of M_n) is NOT excluded by
+      rho-descent. If E_{n+1} in N_n := Ult(M_n,E_n) is Steel-nice in N_n with length rho_n and crit in [lambda_{n-1},lambda_n),
+      then (same V_{rho_n}, same functions) E_{n+1} in M_{n+1} and is Steel-nice in M_{n+1}; the step is INTERNAL.
+  So define: step n INTERNAL :<=> E_{n+1} in M_n. Short ==> internal ==> lambda_{n+1} <= rho_n.
+  A TOTALLY INTERNAL chain (all steps internal) would have both branches = internal linear iterations of V, M_1, hence both
+  wellfounded: a counterexample to UBH-nn. Entry 3's "totally short chains do not exist" does not exclude totally internal
+  chains with boundary steps. MUST RESOLVE: either prove they do not exist, or construct one (then hunt for the error).
+- Mitchell-rank bookkeeping (o = rank in Mitchell order on Steel-nice extenders of a fixed length; G_u := the E_n-representing
+  function of E_{n+1}): beta_n := o^{M_n}_{lambda_n}(E_n); boundary internal step gives beta_{n+1} < i_{E_n}^{M_n}(beta_{n-1})
+  (NOT the tree map i_{n-1,n+1} = i_{E_n}^{M_{n-1}}), so no immediate descent.

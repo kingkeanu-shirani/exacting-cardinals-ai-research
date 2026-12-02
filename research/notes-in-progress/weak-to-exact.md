@@ -11,3 +11,6 @@ elementary self-embedding of (V_lambda, in, Y).
 - [start] Plan: (1) read ABL Sec 2-3, Goldberg CoverExact Obs 1 / Lemma 3.3, LP1, Osinski Lemma 5.2;
   (2) attack (i) weakly exacting => exacting via tree-of-attempts / closedness analysis;
   (3) compute Levy complexity; (4) rigidity above an extendible.
+
+- [run 4, 2026-12-02] Earlier run 3 was interrupted right after its plan (nothing established).
+  Continuing from the plan. Reading primary sources first (ABL Sec 2-3, Goldberg notes, Osinski L5.2).

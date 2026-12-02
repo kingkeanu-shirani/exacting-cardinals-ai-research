@@ -41,3 +41,28 @@ Setting: lambda exacting. zeta'' < zeta' < zeta, each lower one definable from l
   * but in V[g], every d in PL_{W0} (W0-Prikry-like omega-sequences) has U_d in V (stem argument), and V[g] contains no Prikry sequence for another normal measure;
     heuristic: U cap W0 is the unique W0-normal W0-ultrafilter induced by sequences of V[g] ==> U cap W0 is OD_{W0} in V[g] ==> branch in HOD^{V[g]}. So Kunen-style model probably does NOT work (not fully proved; gap: diagonal sets in W0).
   * products of Prikry forcings for the conjugate measures add Cohen reals / generic patterns; no symmetric singularization found.
+
+## [RESUME 2026-12-02] New run picks up from here. Earlier sections 1-4 are from an interrupted run; re-verifying before use.
+
+## 5. [2026-12-02 run] Re-verification and new facts (all proofs sketched enough to redo)
+- Lemma A (a),(b),(c) RE-VERIFIED line by line. Extra: F_j is HOD-lambda-complete and HOD-normal on P^{zeta''} provided zeta'' in C^(2)
+  (then every element of HOD_lambda is definable in V_zeta'' from lambda and an ordinal < lambda via the rank-then-HOD order of type lambda).
+- OBSTRUCTION (easy, from LP1 Thm 6.2 + Cor 6.4): if lambda exacting and HOD has no I3-embedding (or lambda not Woodin in HOD, or not a limit of I3-eta in HOD),
+  then all regular kappa in some [alpha,lambda) are omega-strongly measurable in HOD, hence also in HOD^{V_lambda} (computed in V_lambda), so
+  V_lambda |= ZFC + "kappa_0 extendible" + not HOD Hypothesis. So NEGATIVE answers to Q4(2),Q4(3),Q7 (and Q8 via Thm 6.5) refute the HOD Conjecture. Only ZFC proofs can settle them.
+- No "fully exacting" k: for every mu<lambda the class {zeta : mu is NOT the critical point of any (lambda,zeta)-exacting embedding} is unbounded
+  (else least such mu is definable from lambda, fixed by an exacting j with crit(j)=mu; same proof as Osinski Prop 5.8). So critical points die out.
+- Leftmost critical sequence mu*_n (lexicographically least finite approximations of crit. sequences of (lambda,zeta')-exacting embeddings) is definable from lambda,
+  hence bounded below every critical point of (lambda,zeta)-exacting embeddings, zeta>zeta' definable. So the set of exacting critical sequences is not closed.
+- SINGLETON-OR-LARGE: if A-vector = HOD-least bad lambda-algebra (lambda not w.c. in HOD), U := {F_j cap A : j in E_zeta} then |U| >= lambda.
+  Proof: if |U| = nu < lambda take exacting j+ (bigger zeta+) with crit > nu; U subset X+, j+"U = U, splitting indices Delta fixed by j+ so Delta subset crit(j+);
+  each F in U is determined by U and F restricted to A_xi, xi<beta, which is {xi<beta: kappa_m in A_xi} in HOD; so F in HOD. Contradiction.
+- TREE OF EMBEDDINGS idea (to REFUTE w.c. in near case): E^mu = {j|HOD_alpha : crit j = mu} is a tree in HOD of height lambda with no cofinal branch in HOD
+  (a branch would be an I3 embedding of HOD_lambda in HOD: cof^HOD(lambda)=omega or Kunen in HOD). BUT levels have size lambda:
+  compositions j o j' (j' in X approximating j) are exacting, so {j'(kappa_0)} contains all kappa_n. Dead end as stated.
+- WARNING (checked): exacting does NOT give I2 for k=j|V_lambda: countable completeness of the extender only for sequences A-vector in X. ABGL: Exacting < I3wf(0) < I2 in consistency.
+- PRIKRY MODEL ANALYSIS (V[g], g Prikry for normal U on kappa, H = HOD^{V[g]} subset V):
+  (i) every cofinal omega-seq c in V[g] has c cap g infinite, or c cap Lim(A) finite for some A in U  [c(n)=h_n(g|i_n) lies strictly between consecutive g-points, canonical form].
+  (ii) hence if every club of V contains a club of H, then U cap H is the unique H-normal H-ultrafilter of the form {A in H: c subset* A}; so U cap H in H, kappa measurable in H.
+  (iii) so Kunen-style models W[b] (b branch of Suslin tree: kappa-cc) can never give a counterexample; a counterexample needs "club-alien" grounds.
+- 'j o j' trick: if (X',j') in X and X' subset X then j o j' : X' -> V_zeta' is an exacting embedding (composition of elementary maps).

@@ -1,3 +1,5 @@
+Sent on 29 November 2026. This is the text as sent; only the sender's name is omitted here.
+
 To: philipp.luecke@uni-hamburg.de, alejandro.poveda@cunef.edu
 
 Subject: A possible ZFC answer to Questions 3 and 5 of "The effects of forcing on exacting and ultraexacting cardinals"
@@ -6,7 +8,7 @@ Dear Professor Lücke and Professor Poveda,
 
 I am writing about your paper "The effects of forcing on exacting and ultraexacting cardinals" (arXiv:2609.32338).
 
-I should say up front how this came about. [I am not a set theorist.] I have been running an experiment in which AI models attack open questions from recent papers on exacting cardinals, with separate AI referees checking every claimed proof. The short argument below came out of that experiment. Two independent AI referee passes, each told to look for an error and to test the argument against known models (including Laver's Col(ω, ω₁) example), found none and suggested only the expository additions included below. No human expert has checked it yet, so I would be very grateful to know whether it holds up, or whether you already know it.
+I should say up front how this came about. I am not a set theorist. I have been running an experiment in which AI models attack open questions from recent papers on exacting cardinals, with separate AI referees checking every claimed proof. The short argument below came out of that experiment. Two independent AI referee passes, each told to look for an error and to test the argument against known models (including Laver's Col(ω, ω₁) example), found none and suggested only the expository additions included below. No human expert has checked it yet, so I would be very grateful to know whether it holds up, or whether you already know it.
 
 The observation is that small forcing cannot make a cardinal of uncountable cofinality exacting, in ZFC.
 
@@ -59,4 +61,4 @@ The full write-up, including all the AI attempts and referee reports, is at http
 Thank you very much for your time, and for the paper.
 
 Best regards,
-[Your name]
+[sender's name omitted]

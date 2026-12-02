@@ -65,3 +65,82 @@ Conjecture 6.9 (ABL): ZFC + 'lambda ultraexacting, kappa < lambda extendible' ==
   So "V = HOD_{V_{lambda+1}}" does not obstruct lambda+2; the question is lambda+3.
 - Uniqueness => internalization idea: if V = M[G], G generic for a weakly homogeneous poset in M adding no elements of V_{lambda+1}, and in V the elementary embedding of
   V_alpha^M extending k is UNIQUE, then it is in M. Uniqueness at odd->even steps is exactly what fails (GS periodicity), so this is not enough by itself.
+
+---------------------------------------------------------------------------------------------------
+## RESUMED 2026-12-02 (new run; previous run was interrupted after Section 3 above)
+
+Re-read in primary text: ABL Sec 3.1-3.6 (Lemmas 3.7-3.12, Thms 3.14, 3.17, 3.19, 3.22-3.24), Sec 6 in full; Round-1 dump (P6 = Theorem A of dump: proof re-read, OK);
+Schlutzenberg Thm 4.2 proof (Claims 5-11), Sec 7-9; Goldberg notes Sec 2, 4, 5.
+Checked: O1/O2/O3 of the earlier notes are correct. S3 of the earlier notes ("V_{lambda+3} of a relevant triple at lambda+2 is not an image of Ord x V_{lambda+1}")
+has NO recorded proof and I could not reconstruct one: treat as UNPROVED.
+
+### 4. New basic tool: total extensions along OD_{V_{lambda+1}} surjections (generalizes ABL 3.8/3.23)
+Notation: H = HOD_{V_{lambda+1}}, F: Ord x V_{lambda+1} -> H canonical OD surjection, Theta* = Theta^H (sup of OD_{V_{lambda+1}} prewellorders of V_{lambda+1}),
+"small" = surjective image of V_{lambda+1} by a map in H. (X,j) ultraexact for (lambda,zeta), zeta in C^(n) large, k = j|V_lambda in X, k^+ in X agrees with j on V_{lambda+1} cap X.
+(T1) If z in X, sigma: V_{lambda+1} -> trcl{z} surjection, sigma in X, j(sigma) in X, then j_sigma(sigma(x)) := j(sigma)(k^+(x)) is a well defined total map in X,
+     agrees with j on X cap trcl{z}, and is elementary trcl{z} -> trcl{j(z)}  (proof = ABL Lemma 3.8 + the argument of ABL Thm 3.17, done inside X).
+(T2) If z is OD (definable in V_zeta from lambda and ordinals fixed by j) and small in H, then such sigma exists: sigma = F(nu,a) with nu least for a, a in X cap V_{lambda+1};
+     then j(sigma) = F(nu, k^+(a)) in X.  And j_sigma is definable from (nu, a, k): so j_sigma in OD_{V_{lambda+1}}, j_sigma subset of H, hence j_sigma IN H.
+==> THEOREM A (internal Theta*-Berkeleyness of HOD_{V_{lambda+1}} for OD sets). lambda ultraexacting. For every OD transitive M in H with lambda in M, M small in H,
+    and every alpha<lambda, there is a nontrivial elementary i: M -> M with alpha<crit(i)<lambda and i IN H.   (ABL Thm 3.17 has HOD, |M|^HOD < Theta^{L(V_{lambda+1},E)}, embeddings NOT in HOD.)
+    H |= ZF + DC_lambda (checked: DC_lambda by reducing to DC_lambda on V_{lambda+1} with least-ordinal choice).
+    Under I0 the same statement for L(V_{lambda+1}) is just "j|L_alpha(V_{lambda+1}) in L(V_{lambda+1}) for alpha<Theta". So Theorem A = "level-by-level I0 for HOD_{V_{lambda+1}}".
+(T3) Limitation (O2): non-OD small M need not be self-embedded (M = trcl{V_{lambda+1},k'}); so "OD" cannot be dropped.
+
+### 5. Reduction of Conj 6.9 to a fixed-point statement
+If T is transitive, T |= ZF, lambda in T, T OD and small in H, and for the ultraexact pairs (X,j) with j(T)=T the map j_T (=j_sigma, independent of sigma) is AMENABLE to T
+(j_T|x in T for x in T), then T |= "lambda is rank-Berkeley" (least alpha without embedding is definable, hence fixed).  For level lambda+3 only: enough that the measure
+mu^j_T = {A in V_{lambda+2}^T : k in j_T(A)} is in T (then j_T|V_{lambda+3}^T is the ultrapower map by mu, definable in T).
+Natural OD hierarchy N_alpha (add at stage beta+1 all j_{N_alpha}: N_alpha -> N_beta, alpha <= beta): every N_gamma with j(gamma)=gamma limit has j_{N_gamma} amenable.
+PROBLEM = STABILIZATION: does P(V_{lambda+1}) cap N_alpha stop growing below Theta*?  If not, N_{Theta*} is only a ZF^- model in which V_{lambda+2} does not exist (I0-like picture L_Theta(V_{lambda+1})).
+With sharps for all subsets of V_{lambda+1}: Gamma_OD = V_{lambda+2}^H is a directed union of pointclasses P(V_{lambda+1}) cap L(V_{lambda+1},E_xi) with no top; Theta* regular in H, limit of Theta^{L(V_{lambda+1},E)}.
+So H looks like the I0-analogue of an "AD_R + Theta regular" model; the missing object is a total j_{Theta*} in X  (equivalently a total measure on Gamma_OD in X).
+
+### 6. Obstructions proved so far in this run (details to go in final report)
+(Ob1) square roots: ZF + i: V_{lambda+3} -> V_{lambda+3} elementary  ==> mu_i has a square root nu (nu(nu)=mu_i) with i_nu^+ Sigma_n-elementary on V_{lambda+3} (any fixed n).
+(Ob2) hence NO model of ZF + DC of the form L(V_{lambda+2})[mu] (mu in V_{lambda+3}) satisfies "the ultrapower map of mu is an elementary V_{lambda+3} -> V_{lambda+3}":
+      a square root nu in M gives M = L(Gamma)[nu] = Ult(M,nu) with definable ultrapower map, contradicting Suzuki. (Los for Ult(M,nu): via Sigma_1-elementarity of i_nu^+ on V_{lambda+3}.)
+(Ob3) If Theta* = (2^lambda)^+ then no ultraexact (X,j) has a total e in X on Theta* extending j|(X cap Theta*): Woodin-style argument with an OD_{V_{lambda+1}} stationary partition
+      of S^kappa_omega obtained from the OD_{V_{lambda+1}} surjections onto ordinals < kappa (Fodor).
+(Ob4) no wellorder w of V_{lambda+1} in X has j(w) in X (else ABL 3.8 + OD_w partition of S^{lambda^+}_omega contradicts Kunen/Woodin).
+
+### 7. (2026-12-02, later) Theorem A re-verified line by line. Details that matter:
+- work in V_zeta, zeta in C^(n) (n ~ 4) so that "least counterexample (M,alpha)" is definable in V_zeta from lambda; then M, alpha in X, fixed by j (X elementary in V_zeta).
+- nu := least index with F(nu,a) a surjection V_{lambda+1} -> M for some a; nu definable from M so nu in X, j(nu)=nu; pick a in X. sigma=F(nu,a), j(sigma)=F(nu,k^+(a)) in X.
+- i(sigma(x)) := j(sigma)(k^+(x)): well defined / total / = j on M cap X / elementary: all by "true for parameters in X, all parameters of the statement in X, X elementary in V_zeta".
+- crit(i)=crit(j) because lambda+1 subset of M; i is definable from (nu,a,k): i in OD_{V_{lambda+1}}, i subset of H, so i in H.
+COROLLARIES: (a) every regular kappa in (lambda,Theta*) is omega-strongly measurable in HOD (ABL 3.14 argument with the least counterexample kappa, surjection of minimal index);
+(b) lambda is HOD-Theta*-Berkeley with all witnessing embeddings in HOD_{V_{lambda+1}} (extends ABL 3.17 from Theta^{L(V_{lambda+1},E)} to Theta*);
+(c) no wellorder of V_{lambda+1} and no omega-Jonsson function for lambda is OD_{V_{lambda+1}}; V != HOD_{V_{lambda+1}} (analogue of R3);
+(d) Round-1 embedding J^: N' -> N' (N' = V_{lambda^+} cap HOD_{V_lambda}) is an element of HOD_{V_{lambda+1}}.
+NOTE: Theorem A uses NO extendible and no sharps. Under I0-type ZFC hypotheses (Woodin's beyond-I0 hierarchy) the same picture is expected, so Theorem A alone cannot give Conj 6.9.
+
+### 8. Self-embedded hull (ultraexact analogue of P6(3)), proved:
+D := elements of H_zeta = HOD_{V_{lambda+1}}^{V_zeta} definable in V_zeta from (V_{lambda+1} cap X) u {ordinals fixed by j}. Then D subset X, j[D] subset D, D elementary in H_zeta,
+D = { j(g)(k) : g in D }, so with pi: D -> Dbar the collapse, ibar = pi j pi^{-1}: Dbar -> Dbar is fully elementary, Dbar = Ult(Dbar, mubar), ibar = ultrapower map,
+V_{lambda+1}^{Dbar} = V_{lambda+1} cap X.  By Suzuki mubar is NOT in Dbar:  no m in D has m cap D = {A in D : k in j(A)}.
+=> (Ob5) the "top" extension of j to Gamma_OD is never definable in V_zeta from elements of V_{lambda+1} cap X and j-fixed ordinals; whereas (Thm A) all its restrictions to small OD pieces are.
+
+### 9. KEY OBSTRUCTION (ZF theorem, complete proof found; this is the main new obstruction)
+THEOREM O (ZF). T transitive model of ZF, i: T -> T elementary, lambda = kappa_omega(i), V_{lambda+3}^T in T, k_i = i|V_lambda, mu_i = {A in V_{lambda+2}^T : k_i in i(A)} in T.
+Then mu_i is NOT of the form i(g)(k_i) with g in T.   (So mu_i not in dcl^T(ran(i) u V_{lambda+2}^T); in particular i|V_{lambda+2} is not definable in T from k_i and i-fixed parameters;
+T |= "k_i^+ has at least two extensions to elementary V_{lambda+2} -> V_{lambda+2}" within any class definable from i-fixed parameters that contains i|V_{lambda+2}.)
+Proof sketch: f_y(k') = k'^{-1}[y], y = i(f_y)(k_i); e_nu(A) := {y : {k' : f_y(k') in A} in nu}; e_{mu_i} = i|V_{lambda+2}^T. If mu_i = i(g)(k_i), then for B in V_{lambda+3}^T,
+g_B(k') := {A : e_{g(k')}(A) in B} has i(g_B)(k_i) = B. So R := {i(h)(k_i) : h in N}, N = L(V_{lambda+3})^T, contains V_{lambda+3}^T, is closed under N-definable functions, R elementary in N
+(least ordinal index, any witness B), collapse of R is N itself, and c o i|N: N -> N is the ultrapower map by mu_i, definable over N from mu_i. Suzuki. QED.
+COROLLARY O1: if V_{lambda+2}^T subset L(V_{lambda+1},E) and i(E)=E then mu_i not in T. (In T: cof(Theta_E) > omega by uniform surjections, so by Schlutzenberg Prop 3.3(2) (Zipper)
+the Icarus measure with seed k' fixing E is unique, hence W(k') := that measure is definable from E and fixed.)  So NO model whose V_{lambda+2} is an L(V_{lambda+1},E)-pointclass can be the
+V_{lambda+3}-level witness for a self-embedding fixing E: the pointclass must be a sharp-closed limit pointclass.
+COROLLARY O2 (ZFC, ultraexact): for T OD, small in H, T |= ZF, mu^j_T in T is impossible if T contains the OD indexing WW(k',a') -> mu^{(k',a')} (or any j_T-fixed function g with j_T(g)(k) = mu^j_T).
+In particular models of the form L(Gamma, W) with W the indexed OD family of all measures are excluded twice (they even add subsets of V_{lambda+1}: "Stab fails", proved in Section 9').
+
+### 9'. "Stab fails" (proved): Gamma(xi) = P(V_{lambda+1}) cap L(V_{lambda+1},E_xi), W(xi) = indexed OD family of all measures mu^{(k,a)}. If T = V_{lambda+3}^{L(Gamma(xi),W(xi))} is small in H
+(true with sharps) then P(V_{lambda+1}) cap L(Gamma(xi),W(xi)) != Gamma(xi). (Else j_T exists, Los holds for Ult(M,mu), i_mu(W)=j(W)=W, Ult = M, Suzuki.)
+
+### 10. Other things checked
+- Theta* = (2^lambda)^+ would give an OD_{V_{lambda+1}} partition of S^{kappa}_omega (kappa=(2^lambda)^+) into kappa stationary sets (Fodor argument); then no total extension at Theta* (Ob3).
+- With sharps for subsets of V_{lambda+1}: Gamma_OD is not of the form P(V_{lambda+1}) cap L(V_{lambda+1},E); Theta* is a limit of the Theta(E), E OD; Theta* regular in H.
+- Goldberg uniqueness paper (Thm 3.5, 4.19): about embeddings V -> M; no direct transfer to j: X -> V_zeta found.
+- What the extendible adds beyond sharps: far side; for regular kappa > 2^{2^lambda} each HOD-atom of the omega-club filter is an atom for all OD_{V_{lambda+1}} sets, so H |= kappa measurable via
+  the club filter (the "atomic club filter" feature of rank-Berkeley models, Goldberg notes Thm 2.10). No way found to convert this into the top measure.
+PLAN for the rest: (1) write final report: Theorem A (+cor), Theorem O (+cor), reduction lemma, Stab-fails, Ob3/Ob5; (2) next lemmas; (3) item (iii) discussion.

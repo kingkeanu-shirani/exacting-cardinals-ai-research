@@ -194,3 +194,86 @@ NL1+NL2 => ZFC refutes T1 (apply Theorem W at the least exacting limit of exacti
 - Goedel obstruction: uses R7 (T1 => V_lambda |= ZFC+CONF) and formalised soundness.
 - CEP is only the CLOSED part of exactness (e.g. for AA = cofinal omega-sequences, cl(AA) contains the empty set); do not oversell.
 - Structured answer submitted with status partial_progress.
+
+## [RESUME 2026-12-02] New run picks up from here
+- Checked the transcript of the earlier run (wf_137d3e00-1e7, agent a51a...): it was INTERRUPTED right after writing section 15; the structured answer was NOT submitted
+  (the last line of sec. 15 is wrong). So all complete proofs must be rewritten; sections 1-15 are unrefereed claims to be re-verified line by line.
+- Plan for this run: (1) re-read primary statements used (LP1 Thm 1.3/1.4/1.6, Sec 3.2; ABGL Thm 3.4, Def 5.2, Prop 5.1, Thm 5.10; ABL Lemma 2.3, Thm 2.10);
+  (2) re-prove order-type theorem, (STAR), R-dichotomy, Theorem W in full; (3) try to push beyond (gap CEP vs exacting; Sigma_2-correctness of T1; stronger restrictions);
+  (4) submit structured answer EARLY ENOUGH; append to notes as results are re-verified.
+
+## 16. [2026-12-02 run] Re-verification results and NEW items (all proofs re-derived this run; details to go in the structured answer)
+
+### 16.1 Re-verified (complete proofs re-derived line by line)
+- (SOL), (STAR), local far side (C2), Fodor step (C3 = Round-0 R12(a) relativised to HOD_a), R-dichotomy (C5), 0-1 law for R (sec 10): all OK.
+  NOTE: (STAR)/(C2) are essentially LP2 Prop 3.1 inside V_lambda (I3 gives <lambda-supercompacts), so "known technology"; do not claim novelty for them.
+- Order-type/gap theorem: OK. Sharper form: otp(E cap lambda) < kappa_min(lambda) or = lambda (kappa_min = least crit of an exacting embedding, zeta = least C^(3) above lambda).
+  Same dichotomy for every Cantor-Bendixson derivative E^(xi), xi < kappa_min (each is OD from lambda, xi, hence j-fixed).
+- Placement (P-a..P-f) + Goedel obstruction: OK. Extra observation: the LEAST T1 cardinal has no C^(3)-cardinal below it (Sigma_3 reflection), so T1 does not imply CONF even without forcing.
+- M2 OK (needs only ABGL Prop 3.9 + ABL 2.10 + LP1 Prop 2.16). M1 NOT re-verified this run (many moving parts): do not claim as proved.
+- Target lemma (dual Osinski): OK.
+- Theorem W: OK, and SIMPLIFIED (see 16.2).
+
+### 16.2 NEW: CEP = WEP (closure-exactness is just weak exactness with parameters)
+WEP(alpha): for every OD P subset V_alpha and every r<alpha there is a nontrivial elementary i:(V_alpha,P)->(V_alpha,P) with crit(i)>r.
+Claim: CEP <=> WEP. (WEP => CEP: for OD_a family AA put Y = {(beta, x cap V_beta): x in AA}; an embedding i of (V_alpha,Y) with crit > rank a sends any x in AA to i_+(x) in cl(AA).
+CEP => WEP: AA={Y}.) So Theorem W produces WEAKLY EXACTING cardinals (with parameters); the "s"-component of the old tree is unnecessary:
+bad data at alpha = (P_alpha, r_alpha) = OD-least P subset V_alpha with no self-embedding of crit > r_alpha; on atom B_i: P_alpha = P^i cap V_alpha, r_alpha = r^i off a nonstationary set;
+tree T of attempts (p, nu_0<...<nu_n) to build i:(V_alpha, Pbar cap V_alpha)-> itself with nu_m in D, crit > max(tau, sup r^i).
+
+### 16.3 NEW: hypothesis of Theorem W weakened/cleaned: property (WF)
+(WF) for an I3-embedding k with crit kappa: k_{0,omega}(T) = union_n k_{0,n}(T) is well-founded for every well-founded tree T subset V_kappa.
+(a) I3_wf(0) => (WF) (rank function into a wellorder e of kappa; e_infty wellordered because k_{0,omega}(otp e) in W_omega).
+(b) LEMMA A' (re-derived; was Lemma A(b) of notes/hod-properties.md): if (X,j) exacting pair for (lambda,zeta), zeta' in X, lambda<zeta'<zeta, j(zeta')=zeta', Y in X cap V_zeta', j(Y)=Y,
+    then for every m there is an exacting pair for (lambda,zeta') fixing Y with critical point kappa_m.
+    Proof: psi(lambda,zeta',Y,kappa_0) := "exists exacting pair for (lambda,zeta') fixing Y with crit kappa_0" holds in V_zeta (witness (X cap V_zeta', j|...)), parameters in X; apply j repeatedly.
+    Consequence: lambda is regular in HOD_{V_lambda cup {Y}} (zeta' in C^(2)).
+(c) Hence for an ULTRAEXACT pair (X,j) (k=j|V_lambda in X): every A_infty = k_{0,omega}(A), A in V_{kappa+1}, is in X and j-fixed, lambda is regular in HOD_{V_lambda cup {A_infty}},
+    and ABGL Lemma 5.8 gives (WF) DIRECTLY (bounded branch of T_infty lies in some k_{0,n}(T)). No appeal to I1 => I2 => iterable needed.
+    More generally (WF) holds for "iteration-aware" exacting pairs: k_{0,omega}(T) in X for the relevant T.
+
+### 16.4 NEW: Theorem R (reflection inside HOD_{V_lambda}; exactness only, no far side, no iterability)
+lambda exacting, W = HOD_{V_lambda}. For every P subset V_lambda in W, every club D of lambda in W, every beta<lambda: there are alpha in D, cof(alpha)=omega, beta<alpha<lambda and a nontrivial
+elementary i:(V_alpha,P cap V_alpha)->(V_alpha,P cap V_alpha) with crit(i)>beta, critical sequence inside D, and (V_alpha,P cap V_alpha) elementary in (V_lambda,P).
+Proof: least-index trick: counterexamples definable from least ordinal index iota_0 and parameters of least rank rho_0: Y_0 subset V_{rho_0}; P* = {(a,x): x in P_a}, D* = intersection of D_a (club in W since lambda regular in W
+and V_{rho_0} wellorderable in W); P*, D* definable from lambda so j-fixed for exacting j with crit > rho_0; kappa_n in D*; tree of attempts in W has branch from k; ABGL Lemma 5.8 => bounded branch.
+Strengthens ABGL Prop 5.9 (clubs in L(V_lambda), no predicates). For T1: P = E, D = Lim(E): omega-cofinal limits alpha of exacting cardinals with E-preserving I3-embeddings and (V_alpha,E cap alpha) elementary in (V_lambda,E).
+In the least T1 cardinal these alpha are NOT exacting.
+The DIAGONAL problem (embedding preserving the OD_alpha-least bad predicate P_alpha, which depends on alpha) is exactly what atoms (far side at a REGULAR kappa) + (WF) solve in Theorem W.
+
+### 16.5 NEW: Theorem X extended (weak shadow of Q2)
+delta extendible, k I3 with (WF), crit(k)=kappa>delta. TFAE: (1) HOD Hypothesis fails; (2) some weakly exacting cardinal > delta; (3) every club of kappa contains a WEP cardinal of cof omega;
+(4) there is a WEP cardinal > delta that is a limit of WEP cardinals. So for WEAK exactness LP1 Thm 1.4 is reversible (given I2 above delta).
+
+### 16.6 NEW: forcing separation (answers old NL3 negatively)
+Preservation: if PP is OD, cone-homogeneous and adds no new subsets of V_lambda, every exacting mu <= lambda stays exacting (LP1 Prop 2.18 argument). So T1 is preserved.
+PP = NR(lambda^{++}) (add a non-reflecting stationary subset of lambda^{++} cap cof(omega)): OD, cone-homogeneous, <lambda^{++}-strategically closed.
+In V[G]: no kappa <= lambda^{++} with a fine omega_1-complete ultrafilter on P_kappa(lambda^{++}) (proved: such an ultrafilter makes every stationary subset of S^{theta}_omega reflect),
+so no omega_1-strongly compact / supercompact cardinal <= lambda^{++}, lambda not in C^(2). Cutting at the least inaccessible above lambda: Con(ZFC+T1) => Con(ZFC+T1+no supercompact cardinals).
+So T1 does NOT imply Sigma_2-correctness of lambda, nor any compactness in V below lambda; the local far side below lambda holds there without any strongly compact cardinal in V.
+
+### 16.7 Conditional Prikry transfer (PR) (proved, conditional)
+If j is I2 (given by a (kappa,lambda)-extender), U its normal measure and unboundedly many mu<kappa are exacting relative to the parameter U
+(every nonempty OD_U subset A of V_{mu+1} has x,y in A with a nontrivial elementary (V_mu,x)->(V_mu,y)), then M_omega[crit sequence] |= lambda is an exacting limit of exacting cardinals.
+Open: is an exacting mu<kappa exacting relative to U? (finite OD sets of measures do not obviously help.)
+
+### 16.8 Dead ends this run (do not retry without a new idea)
+- Removing (WF)/iterability from Theorem W for plain exacting lambda: needs the thread P^infty = union_n Pbar^{kappa_n} and the club D_infty to be j-fixed ELEMENTS OF X (or lambda regular in L(V_lambda,P^infty,D_infty));
+  equivalent to iteration-awareness. Least-counterexample tricks fail because the objects depend on the critical sequence (same obstruction as ABL remark after Lemma 2.3).
+- Atoms at lambda itself w.r.t. the HOD_{V_lambda}-club filter ((*)_lambda: HOD has no partition of S^lambda_omega into eta many HOD_{V_lambda}-stationary sets): would give exactness-only Theorem W
+  (W-club filter on lambda IS normal and lambda-complete for V_beta-indexed families in W -- checked), but (*)_lambda is not provable by Solovay's argument (sup j"lambda = lambda; cl(j"lambda) is not in W).
+  lambda weakly compact in HOD is itself open (LP1 Q4(1)).
+- "j-fixed N subset S^lambda_omega with N cap kappa_0 nonstationary => N nonstationary in W": no proof (pointwise regressive functions trivial; needs reflection at lambda in W).
+- Reflection of genuine exactness via M_omega / I1: impossible in general (least exacting cardinal can be ultraexacting, ABGL Cor 3.10); M_omega sees lambda as regular.
+- Amalgamating inner exacting embeddings i_n for mu_n -> alpha into an embedding of V_alpha: domains cannot contain V_{mu_n+2} (Kunen).
+
+## 17. [2026-12-02] FULL WRITE-UP SAVED (backup against interruption)
+The complete structured answer of this run (all steps with complete proofs, new theorems, next lemmas, judgement) is saved as JSON at
+/tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/exacting-limits/answer.json
+(built by build_answer_part1.py, part2.py, part3.py in the same directory). If this run is interrupted before submitting, a resumed run can re-check and submit that file.
+Step ids: K0 (known facts), A1 gap theorem, A2 Lemma A', B1 Solovay below lambda, B2 R-dichotomy + 0-1 law, C1 Theorem R, D1 WEP basics (WEP = CEP = closed-projective exactness),
+D2 (WF) (I3_wf(0) and ultraexact pairs), D3 Theorem W, D4 corollaries, D5 Theorem X, E1 placement + Goedel, E2 forcing separation (NR(lambda^{++})), E3 model M2,
+F1 conditional Prikry transfer, F2 target lemma, G1 gap (Q2 itself), G2 gap (Theorem W for plain exacting embeddings).
+Status to be submitted: partial_progress.
+- [2026-12-02, final] answer.json re-checked line by line (all proved_here steps) and patched (wording only). About to submit via StructuredOutput with status partial_progress.
+  If a later run finds this line but no result recorded by the workflow, the submission was interrupted: re-submit answer.json after re-checking.

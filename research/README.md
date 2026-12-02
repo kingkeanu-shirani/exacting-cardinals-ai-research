@@ -1,13 +1,13 @@
 # Research log: exacting cardinals above an extendible, and iterability at a supercompact
 
-Saved 2026-11-30, 01:30 UTC, to continue on Tuesday. All agents were stopped at the user's request; nothing was lost except the half-finished work of the attacks listed under "Unfinished when stopped", whose progress notes are saved in `notes-in-progress/`.
+Saved 2026-12-02, 03:10 UTC. A second resume on 2 December ran from about 01:20 UTC until the weekly usage limit of the model running the agents was reached at about 03:00 UTC. The remaining runs were then stopped and, at the user's request, nothing further was started. Four attacks finished (finding 9). The half-finished attacks listed under "Unfinished when stopped" keep their progress notes in `notes-in-progress/`.
 
 ## Bottom line
 
 - **Neither target was proved or refuted.**
   - Target B was a ZFC refutation of an exacting cardinal above an extendible.
   - Target A was an iterability theorem at the level of a supercompact.
-- **What survived:** correct partial results, two corrections to how the targets should be stated, a ZFC answer to two open questions from a September 2026 paper (finding 1, emailed to the authors), and a positive answer to a third (finding 2, written up in full).
+- **What survived:** correct partial results, two corrections to how the targets should be stated, a ZFC answer to two open questions from a September 2026 paper (finding 1, emailed to the authors), and a positive answer to a third (finding 2, written up in full). Finding 9 lists newer results from 2 December that have had one referee check or none.
 - **How results were checked.** Each result was checked by independent referee agents: one redoing each proof line by line, one checking the literature and trying to build counterexamples. The status line of each finding says exactly how it was checked. No human expert has checked any of it.
 - **To continue:** see "How to continue" at the end.
 
@@ -111,6 +111,18 @@ The attack proved three unconditional baseline theorems for countable hulls of V
 - **Choiceless side:** in the configuration, HOD_{V_λ} ∩ V_{λ⁺} is a model of ZF + DC + ¬AC with λ inaccessible and all levels of size λ. All exacting embeddings act on it, but only externally, so no contradiction follows. The referee refuted the proposed route from here to Aguilera–Bagaria–Lücke Conjecture 6.9 with a counter-model (I0, L(V_{λ+1})[G]).
 - **"Kunen inside HOD":** for an exacting pair (X, j) and Y fixed by j, no unbounded subset of λ in HOD_Y is contained in ran(j). The proof referee rated it correct and minor.
 
+### 9. From the 2 December run: one referee check or none
+
+These came in after the previous save. No literature referee finished on any of them, so none has been compared with the literature yet.
+
+**Checked by the proof referee only**
+- **HOD Hypothesis and weakly exacting cardinals** (`attack_exacting-limits`; Lücke–Poveda Question 2 stays open). "Theorem W" (ZFC): let k: V_λ → V_λ be an I3 embedding of the wellfounded kind I3_wf(0), for example the restriction of an I2 embedding or of an ultraexact embedding, and suppose its critical point κ is ω-strongly measurable in HOD. Then every club in κ contains an ω-cofinal α such that every ordinal-definable P ⊆ V_α admits nontrivial elementary self-embeddings of (V_α, ∈, P) with critical points cofinal in α. Consequence: over an extendible δ with an I2 embedding whose critical point is above δ, the HOD Hypothesis fails if and only if some cardinal above δ is weakly exacting. The referee rated every theorem of the attack "correct, possibly new": Theorem W real progress, the rest minor.
+- **Weak cover exactness above extendibles** (`attack_weak-cover-consistency`; Problem 5.4 of Goldberg's notes "Consistency beyond the Kunen inconsistency"). In ZF, from a C^(3)-Berkeley cardinal below a supercompact cardinal δ, Woodin's forcing at δ gives a model of ZFC with a limit λ of extendible cardinals that is not γ-cover exacting for any γ, but is exacting relative to a same-size ground-model cover of every set of ordinals of size at least γ′ that has one (γ′ = |V_γ| for a suitable γ). If certain covering facts about Woodin's iteration hold, λ is weakly γ′-cover exacting there. That would be a conditional positive answer to Goldberg's problem, from a choiceless hypothesis stronger than the one in Aguilera–Bagaria–Lücke Theorem 6.5. The agent took the covering facts from secondary descriptions and could not check them in Woodin's paper. The referee rated the main theorem "correct, possibly new, real progress", conditional on those facts; the other parts were rated minor, two of them already known.
+
+**Not refereed (both referees were stopped); these are the agents' own claims**
+- `attack_ground-reduction`: if two extendible cardinals lie below an exacting λ, the mantle is a ground of V satisfying ZFC + Ground Axiom + V = HCD, in which the upper extendible is still extendible and λ is still exacting. So a refutation of "an exacting cardinal above an extendible" under the Ground Axiom and V = HCD would already refute the two-extendible version and the choiceless hypotheses of Aguilera–Bagaria–Lücke Theorem 6.5. The attack also gives a reduction for the HOD Hypothesis.
+- `attack_zf-kunen-supercompact`: consequences, not contradictions, of a nontrivial elementary j: V → V in ZF. For example, no countably complete wellfounded ultrafilter on an ordinal is fine for [θ]^{<δ} once θ is large enough.
+
 ## Errors the referees caught (do not reuse these)
 
 - **Fiber criterion and height-independence lemmas:** false for limit heights whose cofinality is a measurable used by the tree. Correct once cf(θ) = ω.
@@ -121,14 +133,16 @@ The attack proved three unconditional baseline theorems for countable hulls of V
 
 ## Unfinished when stopped
 
-**All finished attacks now have both referee checks.**
+**Referee checks still owed.** The attempt files are in `results/wave2/`; use the referee-only mode described under "How to continue".
+- The literature referee for `attack_exacting-limits` and for `attack_weak-cover-consistency`.
+- Both referees for `attack_ground-reduction` and for `attack_zf-kunen-supercompact`.
 
-**Attacks stopped mid-run (16).** Their progress notes, written as they worked, are in `notes-in-progress/<route>.md`. They are unrefereed working notes, not results; a restarted attack is told to read its notes file and continue from it.
-- *Exacting cardinals:* embedding-uniqueness, zf-kunen-supercompact, abl-conjecture-6-9, ground-reduction, weak-to-exact, reflection-strengthening.
+**Attacks stopped mid-run (10), plus one never started.** Their progress notes, written as they worked, are in `notes-in-progress/<route>.md`. They are unrefereed working notes, not results; a restarted attack is told to read its notes file and continue from it.
+- *Exacting cardinals:* embedding-uniqueness, abl-conjecture-6-9, weak-to-exact, and reflection-strengthening (never started; it was held back until exacting-limits finished, since the two overlap).
 - *Iterability:* alternating-chains, persistence-refute, strategy-without-uniqueness.
-- *Open questions from the papers:* exacting-limits, cover-vs-ultra, hod-properties, extendible-above-ultraexacting, weak-cover-consistency, homogeneously-berkeley.
+- *Open questions from the papers:* cover-vs-ultra, hod-properties, extendible-above-ultraexacting, homogeneously-berkeley.
 
-The longest notes are `exacting-limits.md` (a structural lemma towards Lücke–Poveda Question 2, and the observation that a full ZFC answer would refute a choiceless hypothesis that their paper uses) and `goldberg-meets-trees.md` (the work behind finding 4).
+The longest notes among these are `embedding-uniqueness.md`, `abl-conjecture-6-9.md`, `strategy-without-uniqueness.md` and `extendible-above-ultraexacting.md`.
 
 **Set aside on the referees' advice:** persistence-prove (Persistence is false unless Steel's conjecture fails), ketonen-counting (vacuous as stated), length-omega-reduction (the proposed reduction does not work).
 
@@ -142,7 +156,7 @@ The longest notes are `exacting-limits.md` (a structural lemma towards Lücke–
 | `results/continuum-hypothesis/` | Research and verification for the first question in this session |
 | `workflows/` | The scripts that ran all of the above |
 | `results/verification-small-forcing/` | The two referee reports on finding 1 |
-| `email-draft-luecke-poveda.md` | Draft email to the authors about finding 1 |
+| `email-draft-luecke-poveda.md` | The email about finding 1, as sent to the authors on 29 November (sender's name omitted) |
 | `workflows/run-manifest.json` | Which run held which attack, with the arguments used |
 | `agent-logs/` | Every agent's work trail: its notes and tool calls, with tool output cut to 300 characters (one file per agent, grouped by run) |
 | `sources-downloaded.md` | Every paper the agents read, with download addresses (the copies themselves are not included) |
@@ -152,6 +166,7 @@ The longest notes are `exacting-limits.md` (a structural lemma towards Lücke–
 | `results/verification-question-9/` | The writer's and checker's reports on the Question 9 note |
 | `notes-in-progress/` | Progress notes of the attacks stopped mid-run |
 | `workflows/resume-run-manifest.json` | Run IDs and arguments of the resumed runs of 29–30 November |
+| `workflows/dec2-run-manifest.json` | Run IDs, arguments and outcome of the runs of 2 December |
 
 Each JSON file has the fields `main_claim`, `steps` (labelled known / proved_here / gap), `new_theorems`, `next_lemmas`, `judgement`. Referee files add `step_verdicts`, `theorem_verdicts` and `best_surviving_result`.
 
@@ -159,9 +174,9 @@ Each JSON file has the fields `main_claim`, `steps` (labelled known / proved_her
 
 1. **Re-download the papers.** The agents read local text copies, which are not saved here. Download each paper in `sources-downloaded.md` into a scratchpad folder, convert it to text with `tools/html2txt.py` (HTML) or `pdftotext` (PDF), and set the paths in the LIBRARY block at the top of `workflows/wave2-attacks-and-referees.js`.
 2. **Restore the notes.** Copy `notes-in-progress/*.md` to the notes folder named in the script's `notesFor` function, so each restarted attack picks up its own notes.
-3. **Run attacks in small batches.** Use `workflows/wave2-attacks-and-referees.js` with `args: {"routes": ["exacting-limits", "goldberg-meets-trees"]}` (two routes per run). Each attack is followed automatically by two referees. To referee a saved attempt instead, use `args: {"referee": [{"key": "<route>", "file": "<path to attempt JSON>", "focus": "<optional instructions>"}]}`.
-4. **Suggested first batch:** exacting-limits, embedding-uniqueness, alternating-chains, abl-conjecture-6-9, weak-cover-consistency, zf-kunen-supercompact (the ones whose notes show the most progress), plus the literature referee for goldberg-meets-trees.
-5. **Watch the usage limit.** Agents cut off by a limit lose their in-progress work except what is in their notes files. The weekly limit on the model used here resets Dec 1, 8pm UTC.
+3. **Run attacks in small batches.** Use `workflows/wave2-attacks-and-referees.js` with `args: {"routes": ["embedding-uniqueness", "abl-conjecture-6-9"]}` (two routes per run). Each attack is followed automatically by two referees. To referee a saved attempt instead, use `args: {"referee": [{"key": "<route>", "file": "<path to attempt JSON>", "lenses": ["proof", "lit"], "focus": "<optional instructions>"}]}`; use `"lenses": ["lit"]` when only the literature check is owed.
+4. **Suggested first batch:** the six referee checks listed under "Unfinished when stopped". Then embedding-uniqueness, abl-conjecture-6-9, strategy-without-uniqueness and extendible-above-ultraexacting, the unfinished attacks with the longest notes. Start reflection-strengthening only after the literature check on exacting-limits.
+5. **Watch the usage limit.** Agents cut off by a limit lose their in-progress work except what is in their notes files. The weekly limit on the model used here was reached again on 2 December at about 03:00 UTC and resets on 8 December, 8pm UTC.
 6. **Email:** the first email (finding 1) was sent on 29 November. If the authors reply, the follow-up about Question 9 is drafted in `email-draft-question-9.md`.
 
 ## Primary sources

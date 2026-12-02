@@ -66,11 +66,57 @@
      "strategy-without-uniqueness"
     ]
    }
+  },
+  {
+   "task": "wn5ecp8de",
+   "run": "wf_c8e4fa8f-247",
+   "args": {
+    "routes": [
+     "persistence-refute",
+     "weak-to-exact"
+    ]
+   }
   }
  ],
  "queued": [
-  "persistence-refute",
-  "weak-to-exact",
-  "reflection-strengthening"
- ]
+  "reflection-strengthening (hold until exacting-limits reports)"
+ ],
+ "outcome": {
+  "stopped_at_utc": "2026-12-02T03:05",
+  "reason": "The weekly usage limit of the model running the agents was reached at about 03:00 UTC (resets 2026-12-08 20:00 UTC). The remaining runs were stopped; the user asked to save progress without continuing.",
+  "attacks_finished": [
+   "exacting-limits",
+   "weak-cover-consistency",
+   "zf-kunen-supercompact",
+   "ground-reduction"
+  ],
+  "referees_finished": [
+   "referee-lit:goldberg-meets-trees",
+   "referee-proof:exacting-limits",
+   "referee-proof:weak-cover-consistency"
+  ],
+  "referees_owed": [
+   "referee-lit:exacting-limits",
+   "referee-lit:weak-cover-consistency",
+   "referee-proof:zf-kunen-supercompact",
+   "referee-lit:zf-kunen-supercompact",
+   "referee-proof:ground-reduction",
+   "referee-lit:ground-reduction"
+  ],
+  "attacks_unfinished": [
+   "embedding-uniqueness",
+   "abl-conjecture-6-9",
+   "alternating-chains",
+   "hod-properties",
+   "homogeneously-berkeley",
+   "cover-vs-ultra",
+   "extendible-above-ultraexacting",
+   "strategy-without-uniqueness",
+   "persistence-refute",
+   "weak-to-exact"
+  ],
+  "never_started": [
+   "reflection-strengthening"
+  ]
+ }
 }

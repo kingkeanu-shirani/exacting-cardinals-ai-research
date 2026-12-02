@@ -1,0 +1,148 @@
+{
+ "step_verdicts": [
+  {
+   "id": "K1",
+   "verdict": "sound",
+   "note": "Matches ABL Thm 6.6 as printed (I read ABL Section 6 in full). Clause (iv)(c), blank in the text copy, reads in the html copy: 1_ℙ ⊩ 'Ṙ is homogeneous and <λ⁺-closed'. The hypotheses match the use in S1: λ ∈ C^(3), k: V_{λ+1} → V_{λ+1} with κ_ω(k) = λ; ℙ = ℚ_λ and Ṙ do not depend on k, only p_k does. Caveat: ABL give only a proof sketch, and (iii) for extendibles is dismissed as 'similar, and easier'. Woodin's Theorem 226 itself was not accessible to me either."
+  },
+  {
+   "id": "K2",
+   "verdict": "sound",
+   "note": "All items match L5 (Def 2.6, 2.7, 3.2, 5.3, Lemma 3.3, Prop 3.4, Thm 2.8, Thm 3.6). I redid (c): the least failing β is definable in (V_α,∈,Y) from λ, so β ∈ X and e(β) = β, and e↾(X∩V_β) is λ-exacting relative to (V_β,Y). The ultraexact variant holds because e↾V_λ ∈ V_{λ+1} ⊆ V_β for β ≥ λ+2. (GB) drops Goldberg's clause β < crit(j); harmless, since the iterates j^n also preserve Y."
+  },
+  {
+   "id": "K3",
+   "verdict": "sound",
+   "note": "Verbatim Thm 7.11 of Goldberg, Choiceless cardinals and the continuum problem; also L5 Lemma 2.9 (with sketch) and Cor 2.22 / Thm 2.24 of Measurable cardinals and choiceless axioms (local copy routeB6/meas_choiceless.txt, which the author did not read). In S6 it is applied to a δ_B-indexed family with δ_B < γ. δ_B is rank Berkeley in Goldberg's sense, including the level β = δ_B (restrict an embedding of V_{δ_B+1})."
+  },
+  {
+   "id": "K4",
+   "verdict": "sound",
+   "note": "Read LP2 Sections 2–3 with proofs. Prop 3.1 gives the (ω1,κ)-cover property at λ, as used. The proof of Thm 3.2 uses exactly: a wellorder of V_{θ⁺+1} as an element of Y, |Y| < θ singular, and a fine ω1-complete ultrafilter on P_λ(θ⁺). LP2 Def 2.3 asks only X ≺ V_ζ; S1 produces Goldberg's stronger form X ≺ (V_α,Y), so there is no mismatch."
+  },
+  {
+   "id": "W",
+   "verdict": "unverifiable",
+   "note": "Not checkable from here (Woodin's paper inaccessible; 2 web searches found no copy). Support: (W3), (W4) and inaccessibility of κ_{β+1} are literal in ABL's sketch. (W2) follows from two facts printed there (ℚ_{β+1} forces <κ_{β+1}-DC; tails are closed) by the standard lemma 'κ-DC plus ≤κ-closed adds no κ-sequences', and is asserted for all stages in Goldberg's Even ordinals, proof of Thm 6.20. ℚ_β ∈ V_{κ_{β+1}} is bookkeeping (ℚ_β ⊆ V_{κ_β} or V_{γ_β+1}). The sensitive clause is (W4): S3's case split (F3) needs κ_β = γ_β⁺ exactly at non-inaccessible limits. If Woodin's κ_β were larger there, V[G]-cardinals in (γ_β, κ_β) would need an extra case in S3."
+  },
+  {
+   "id": "S0",
+   "verdict": "sound",
+   "note": "Redone. (1) The rank bound ρ + ω·(β+1) for names is correct and choice-free. (2) The atomic forcing relation for names in V_η is computed in V_{η+ω} ⊆ V_ζ; the ∃-clause uses (1). (3) Well-definedness and elementarity of Ĵ follow from (2), j(P) = P and j[H] ⊆ H. Ĵ ∈ V[H] since j is a set of V."
+  },
+  {
+   "id": "S1",
+   "verdict": "sound",
+   "note": "Redone line by line. Checked: extendibility is Π_3 and transfers by λ ∈ C^(3); j(ℚ) = ℚ, j(ℙ) = ℙ; the ℙ-part of the filter induced by j(d) is G_0; R′ = j(Ṙ)^{G_0} = Ĵ(R); V[G]_λ = W_λ (induction using that λ is a strong limit in V[G]_δ and that R adds no functions from λ into W); (M,Ȳ) ∈ W; the homogeneity step has only parameters M, Ȳ, α, Y, λ ∈ W; Ĵ fixes α, Y, λ; π and τ are the identity on V[G]_λ ∪ {λ} and V[G]_λ ⊆ Ĵ(M), so e↾V_λ = Ĵ↾V_λ ∈ X. j-fixed limit α are cofinal in δ because cf(δ) > ω. Choice enters only as ZFC in V[G]_δ and λ-DC in W. This is ABL Lemma 6.7 / LP1 Lemma 4.1 with a predicate."
+  },
+  {
+   "id": "S2",
+   "verdict": "sound",
+   "note": "Redone. The recursion for α_i is canonical (least α), so no choice is used; boundedness uses strong inaccessibility of η for functions from V_{α′} and from γ_0+1. Regularity of γ_0 puts the α*-part of dom(p) inside some α_i. q ∪ p is a condition because dom(q) ⊆ γ_0 × α*. D ∩ P_{α*} is predense, so g meets it. The map (ξ,q) ↦ ν is single-valued because q is compatible with p_0."
+  },
+  {
+   "id": "S3",
+   "verdict": "sound",
+   "note": "Correct given (W), and conditional on it in an essential way (see W: (F3) uses (W4)). (F1): g(·,b) is onto V_{1+b} of N_β by density, since conditions have size < κ_β. (F2) is the standard preservation argument using ℚ_β ∈ V_{κ_{β+1}}. Case A: S2 over N_β, then the name-hull B ∈ V with otp(B) < κ_{β+1}, so |B| ≤ κ_β. Case B: the sequence ⟨B_i : i < ρ_0⟩ is a function from ρ_0 ≤ κ_{α′} into V, hence in N_{α′+1} by (W2); the surjection from ρ_0 × ℚ_{α′+1} × θ is in V and |ℚ_{α′+1}| ≤ κ_{α′+1} < θ. Choice is used only in V[G]_δ, to pick the B_i from P(ν)^V."
+  },
+  {
+   "id": "S4",
+   "verdict": "sound",
+   "note": "Redone: in V_{ρ+ω+1} with ρ = ω·c the ordinals ρ+ω, ρ, c and the Gödel components of c are parameter-free definable (all witnessing isomorphisms lie in V_{ρ+ω}), so every self-embedding fixes ζ, δ, τ. 𝒴 = Y ∩ V_δ ∈ V_δ by strong inaccessibility, and j(𝒴) = 𝒴 by elementarity for the predicate. Not new: that rank Berkeley embeddings can be chosen to fix a prescribed ordinal is used without comment by Goldberg (Choiceless cardinals and the continuum problem, proof of Thm 6.3(2))."
+  },
+  {
+   "id": "S5",
+   "verdict": "sound",
+   "note": "(1), (2), (3), (5) follow from S1, S4, K2 as claimed. In (3), Y = union of the members of 𝒴 that are sets of ordinals of order type ≤ τ is definable in V_{ζ_0} from 𝒴 and τ, so j(Y) = Y; |Y| ≤ max(γ′, θ) = θ in V[G]; Y ∈ V_δ. (4) is conditional on (W) through S3. The model passes the checks against Goldberg Thm 3.6 and LP2 Thm 3.2: the invariant sets are ground model sets and contain no wellorder of any V[G]_{θ⁺+1}."
+  },
+  {
+   "id": "S6",
+   "verdict": "sound",
+   "note": "Redone; it is Goldberg's proof of L5 Thm 2.8 with the predicate C^(3) ∩ β. Checked: Z_ξ ≠ ∅; X ∈ V_β and i(X) = X; membership in Z_ξ and α_{y,ξ} are computed correctly in V_β for y ∈ X; λ = κ_ω(i) ∈ C^(3) by closure; λ < δ_B via the fixed cofinal ω-sequence; i(α*) = α*; i↾V_{α*} preserves Y = X ∩ V_{α*}. The sufficient condition (club Berkeley with C^(3) unbounded below) and the Π_2 remark on least (club) Berkeley cardinals are correct."
+  },
+  {
+   "id": "S7",
+   "verdict": "sound",
+   "note": "(a), (b), (c) are correct; in (b) each κ_n is strongly inaccessible, otp(D) < κ_{n+1} is j-fixed hence < κ_0, and D is fixed pointwise. (d) proves only that no wellorder of V[G]_{θ⁺+1} lies in a small invariant set; 'fails exactly at choice objects' is rhetoric, not a characterisation. Informal claim that the hypothesis is 'stronger than ABL's' is not proved."
+  },
+  {
+   "id": "S8",
+   "verdict": "sound",
+   "note": "Correct under ABL's hypothesis (the rank Berkeley property with κ_ω = λ follows by the least-counterexample argument). For the Lücke–Poveda model the hypothesis is V_λ ≺ V_δ, not λ ∈ C^(3), so K1(iv) must be used in the form of Goldberg's Thm 6.18 / LP1 Lemma 4.1(1)–(4); the proof then goes through, but the label 'Lücke–Poveda model' is slightly loose as written. A trivial corollary of S1 and S4."
+  },
+  {
+   "id": "S9",
+   "verdict": "sound",
+   "note": "Main part, (a) for E ≤* V_ξ, (b) and (c) are correct (Kunen-style: a small i-invariant set of ordinals misses sup i[μ_i]). One gap: the sentence 'refutes every principle saying such embeddings are determined by their restrictions to a fixed V_ξ' does not follow as written, because injectivity of k ↦ k↾V_ξ gives an injection of E into V_δ, not a surjection from some V_ξ′ (sup of k(ξ) may be δ). Repair, which makes the sentence true: for ξ ≥ γ apply the main part to I = {k ∈ E : k(ξ) = ξ}, which injects into V_{ξ+3}, and use S4 to choose j_0 fixing ξ as well as τ and 𝒴; then j_0 ∈ I fixes a cover Y ≤* V_{ξ+ω} of B, a contradiction. The same repair is needed for what next lemma 3 is claimed to yield."
+  },
+  {
+   "id": "S10",
+   "verdict": "misstated",
+   "note": "(Z1) and (Z2) are correct; I redid the Fodor/Solovay step and the appeal to LP2 Prop 3.1 and 2.5(2). The last sentence is false as stated: HOD_{V_λ} is not the union of the HOD_{a}, a ∈ V_λ (for example V_λ ∈ HOD_{V_λ} but V_λ is in no HOD_{a}, since λ is regular there). Repair: every set of ordinals in HOD_{V_λ} is OD from a single a ∈ V_λ and so lies in HOD_{a}; this is all (Z2) needs. The theorem is the known far-side theorem relativised to invariant parameters (Round 1 P3 as corrected by U6); (Z2) is weak, since the covers form a proper class anyway."
+  },
+  {
+   "id": "G1",
+   "verdict": "sound",
+   "note": "Accurately identified as open. Theorem 3(b) obstructs only ground model covers fixed by lifts of the countably many embeddings generated by j; invariant covers in V[G] need not be of that kind. The author offers no tool in either direction, and I found none."
+  },
+  {
+   "id": "G2",
+   "verdict": "sound",
+   "note": "Accurately identified as open. Only γ ≥ λ is known (S7(b) in ZF; Goldberg and LP2 Prop 2.5(1) in ZFC). I checked that the obvious Kunen-type and Theorem 4 arguments give nothing for covers of size λ."
+  }
+ ],
+ "main_claim_established": true,
+ "gap_diagnosis_correct": true,
+ "gap_notes": "The diagnosis is right: (W) is the only non-literature input to the consistency chain, and G1 and G2 are the real open points. Four additions.\n\n1. (W) is close to a consequence of ABL's printed sketch: (W2) follows from 'ℚ_{β+1} forces <κ_{β+1}-DC' and closure of the tails by the standard lemma. But that sketch is itself unverified against Woodin's Theorems 225/226. S3 depends on the exact value κ_β = γ_β⁺ at non-inaccessible limits; with a larger κ_β a further case (sets of size strictly between γ_β and κ_β) would be needed.\n\n2. 'Exactly one unverified ingredient' undercounts slightly: K1(iii) (extendibles survive) rests on ABL's 'similar, and easier', and K1 as a whole on a sketch. K3 is fine; I checked it in two of Goldberg's papers.\n\n3. The hypothesis 'C^(3)-Berkeley below a supercompact' is not calibrated against the Bagaria–Koellner–Woodin hierarchy. A sufficient condition that does work with S6: a club Berkeley δ* with V_{δ*} ⊨ ZF below which the club Berkeley cardinals are stationary. 'Unavoidable' is too strong: the forcing only needs V_λ ≺_{Σ_3} V_δ (as in Goldberg's Thm 6.18 and LP1 Lemma 4.1), though the least Berkeley cardinal still fails that.\n\n4. Small defects outside the main chain: one unsupported sentence in S9(a) (repair supplied, and the sentence is true), a false equality in S10 (harmless), rhetoric in S7(d), and the Lücke–Poveda variant in S8.\n\nNot checked: Woodin, Suitable extender models I; the Bagaria–Koellner–Woodin theorems quoted from memory; novelty beyond one web search, which showed no prior answer to Problem 5.4.",
+ "theorem_verdicts": [
+  {
+   "claim": "Theorem 1 (ZF; last clause also uses (W)): δ supercompact, λ < γ < δ, λ ∈ C^(3), (GB)_{λ,γ}; after Woodin's ℚ, in V[G]_δ ⊨ ZFC λ is a limit of extendibles, every ground model set lies in a set of size ≤ γ′ = |V_γ^V| relative to which λ is exacting, every set of ordinals of size ≥ γ′ with a ground cover of the same size has an invariant cover of the same size, under (W) λ is weakly γ′-cover exacting, and λ is not γ″-cover exacting for any γ″.",
+   "verdict": "correct_possibly_new",
+   "significance": "real_progress",
+   "note": "I verified S0–S5 line by line. Clauses (a), (b), (c), (e) hold relative to ABL's statement of Woodin's theorem; (d) is conditional on (W), which I could not check in the primary source. It is the answer Goldberg predicted for his Problem 5.4 ('seems likely from choiceless large cardinals'), so experts may regard the argument as expected. The non-routine parts are the choiceless covering lemma for Woodin's iteration and the cover taken as the union of the small-order-type members of an invariant cloud. One web search found no prior answer."
+  },
+  {
+   "claim": "Theorem 2 and Corollary (ZF): a C^(3)-Berkeley δ_B and a rank reflecting γ > δ_B give (GB)_{λ,γ} for some λ ∈ C^(3) ∩ δ_B; hence Con(ZF + (W) + a C^(3)-Berkeley cardinal below a supercompact) implies Con(ZFC + a weakly γ-cover exacting limit of extendibles).",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Theorem 2 is Goldberg's proof of L5 Thm 2.8 with one extra predicate; verified. The Corollary inherits Theorem 1's weight and its dependence on (W). The consistency of the hypothesis relative to standard choiceless axioms is not established (next lemma 2)."
+  },
+  {
+   "claim": "Theorem 3 (ZF): for δ a strongly inaccessible limit of strongly inaccessibles and a set I ≤* V_ξ (ξ < δ) of self-embeddings of V_ζ moving something below δ and fixing δ, some set of ordinals B ≤* V_ξ has no cover Y ≤* V_ξ fixed by a member of I; so (GB)_{λ,γ} with γ < δ implies the embeddings of V_ζ with κ_ω = λ fixing δ are not a surjective image of any V_ξ.",
+   "verdict": "correct_possibly_new",
+   "significance": "minor",
+   "note": "Verified. A short Kunen-style argument (an i-invariant small set of ordinals cannot contain sup i[μ] for the least moved inaccessible μ above ξ). With the repair in S9 it also gives: under (GB), such embeddings are not determined by their restrictions to any V_ξ, ξ < δ. It obstructs one method for the ABL model and gives a necessary condition for coarse Berkeleyness; it separates nothing yet."
+  },
+  {
+   "claim": "Theorem 4 (ZFC): above an ω1-strongly compact cardinal, for every Y relative to which an exacting λ is exacting and every regular ρ > λ, the cof-ω ordinals below ρ singular in HOD_{Y} are nonstationary; hence no set of invariant parameters supplies all same-size covers.",
+   "verdict": "correct_and_known",
+   "significance": "minor",
+   "note": "Correct. It is LP2 (Lücke–Poveda, On cover exacting cardinals) Prop 2.5(2) and Prop 3.1 plus the standard Fodor/Solovay step, i.e. Woodin's far-side argument relativised to an invariant parameter, the same as Round 1 P3 as corrected by U6. The second half is a two-line corollary and weak, since the family of covers is a proper class regardless. One supporting sentence in S10 is false as written but repairable."
+  },
+  {
+   "claim": "Proposition 5 and remarks (ZF): in the ABL and Lücke–Poveda models λ is exacting relative to every ground set that is OD in the ground model; (GB)_{λ,γ} fails for γ < λ; any finitely many ordinals are fixed by suitable rank Berkeley embeddings (height trick).",
+   "verdict": "correct_and_known",
+   "significance": "minor",
+   "note": "All correct. The height trick is folklore: Goldberg uses rank Berkeley embeddings fixing a prescribed ordinal without comment (Choiceless cardinals and the continuum problem, proof of Thm 6.3(2)). (GB) failing for γ < λ is the choiceless twin of Goldberg's remark after Def 3.1 and LP2 Prop 2.5(1). Part (i) is an immediate corollary of the lifting lemma and may be unstated in print; for the Lücke–Poveda model it needs Woodin's theorem in the V_λ ≺ V_δ form."
+  }
+ ],
+ "next_lemma_verdicts": [
+  {
+   "statement": "(ZF) Woodin's iteration of Suitable extender models I, Thm 226, satisfies (W1)–(W4).",
+   "verdict": "plausible_open",
+   "note": "Not open in the research sense: it is a check against Woodin's text that nobody in this project has done. (W3), (W4) are literal in ABL's sketch; (W2) follows from facts printed there and is asserted by Goldberg (Even ordinals, proof of Thm 6.20); ℚ_β ∈ V_{κ_{β+1}} is bookkeeping. I see no reason to doubt it. The clause to read carefully is the value of κ_β at non-inaccessible limits: S3 needs κ_β = γ_β⁺, and otherwise needs one more case."
+  },
+  {
+   "statement": "(ZF) If δ* is a limit club Berkeley cardinal, then in V_{δ*} there are δ_B < δ with δ_B club Berkeley, V_{δ_B} ≺_{Σ_3} V_{δ*}, V_{δ_B} ⊨ ZF, and δ supercompact.",
+   "verdict": "plausible_open",
+   "note": "A Σ_3-correct club Berkeley δ_B must be a limit of club Berkeley cardinals, while 'limit club Berkeley' (as I recall it: club Berkeley and a limit of Berkeley cardinals) does not obviously give any club Berkeley cardinal below δ*. The quoted Bagaria–Koellner–Woodin theorem yields a correct Berkeley, super Reinhardt cardinal, but its embeddings need not have κ_ω in C^(3); I tried the natural reflection arguments and they stall on fixing a counterexample. Safe replacement hypothesis: a club Berkeley δ* with V_{δ*} ⊨ ZF below which club Berkeley cardinals are stationary; then S6 applies inside V_{δ*}. BKW statements were not checked in the source."
+  },
+  {
+   "statement": "(ZF) It is consistent with the ABL or Lücke–Poveda hypothesis that for some ζ > δ and ξ < δ every elementary k: V_ζ → V_ζ with κ_ω(k) = λ and k(δ) = δ is determined by k↾V_ξ.",
+   "verdict": "plausible_open",
+   "note": "Plausible for a minimal model but out of reach: there is no inner model theory at this level, and Goldberg calls the related Problem 5.5 probably beyond current techniques. As stated it does not feed Theorem 3(a) directly (injectivity of restriction is not E ≤* V_ξ′); with the repair in S9 (restrict to the embeddings fixing ξ and use the height trick to fix ξ) it does yield failure of (GB)_{λ,γ} for all γ < δ. No ZF theorem I know refutes it from rank Berkeleyness alone."
+  }
+ ],
+ "best_surviving_result": "(ZF) If δ is supercompact, λ < γ < δ, λ ∈ C^(3) and λ is V_γ-coarsely Berkeley via embeddings with κ_ω = λ (which holds for some such λ, γ below a C^(3)-Berkeley cardinal under a supercompact), then in V[G]_δ for Woodin's forcing ℚ_δ, a model of ZFC, λ is a limit of extendible cardinals, is not γ″-cover exacting for any γ″, and is exacting relative to a ground model cover of the same size of every set of ordinals of size ≥ |V_γ^V| that has a ground model cover of that size; granted the covering facts (W) about Woodin's iteration, which are unverified in the primary source, λ is therefore weakly |V_γ^V|-cover exacting above an extendible.",
+ "overall": "The attempt is honest and its main chain is correct: I redid S0–S10 and found no error in the proofs of Theorems 1–3. The claim is conditional by its own wording, and that is the sense in which I mark it established: clause (d) of Theorem 1 and the Corollary (the answer to Goldberg's Problem 5.4) hold only granted (W), which nobody here has checked against Woodin's paper.\n\nWhat rests on what:\n- Theorem 1 (a), (b), (c), (e): proved from ABL's printed statement of Woodin's theorem (ABL Thm 6.6), which I confirmed against the text, including the clause missing from the text copy.\n- Theorem 1 (d) and the Corollary: additionally need (W). S3 is correct given (W) and uses the exact form κ_β = γ_β⁺ at non-inaccessible limits.\n- Theorem 2: Goldberg's proof of L5 Thm 2.8 with one more predicate; correct.\n- Theorem 3: correct; a short Kunen-style lemma.\n- Theorem 4: correct but known (LP2 Prop 2.5 and 3.1 relativised; same as Round 1 P3).\n- Proposition 5 and the height trick: correct; folklore or immediate.\n\nDefects found, none in the main chain:\n- S9(a): the sentence about embeddings 'determined by their restrictions to V_ξ' does not follow as written; it becomes true by restricting to embeddings that fix ξ and using the height trick.\n- S10: 'HOD_{V_λ} = union of the HOD_{a}' is false as stated; true for sets of ordinals, which suffices.\n- S7(d): 'fails exactly at choice objects' is not proved as a characterisation.\n- S8: the Lücke–Poveda model needs Woodin's theorem in the V_λ ≺ V_δ form.\n\nSanity: this is a consistency result, so the constraints on refutations of CONF do not apply. The model is compatible with Goldberg Thm 3.6, LP2 Thm 3.2 and Theorem 4: invariant sets are ground model sets and contain no wellorder of the extension, and the covers vary with the set covered. Theorem 4 forces the ground model to have no ladder system on a V[G]-stationary set of cof-ω ordinals, which fits the atomic club filters above a rank Berkeley cardinal.\n\nOpen after this round: (W) against Woodin's text; whether the hypothesis follows from a standard choiceless axiom; the ABL model itself (G1); the least γ (G2).\n\nNot checked: Woodin, Suitable extender models I (Thms 225, 226); Bagaria–Koellner–Woodin beyond the definitions quoted in Osinski; novelty beyond one search. Three web searches used; no downloads.\n\nFiles read (all under /tmp/claude-0/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/scratchpad/): papers/2411.11568.txt, dl/html_2411.11568.html, dl/CoverExact.txt, papers/2611.20299.txt, papers/2609.32338.txt, routeB6/even_ordinals.txt, weak-cover-consistency/choiceless_continuum.txt, routeB6/meas_choiceless.txt, dl/t_2609.25291.txt, notes/weak-cover-consistency.md."
+}
