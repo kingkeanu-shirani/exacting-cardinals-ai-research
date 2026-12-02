@@ -1,0 +1,76 @@
+{
+ "script": "/root/.claude/projects/-home-user-hi/dfbd3369-c8ab-51ec-a4a7-cb9d8d8d998c/workflows/scripts/set-theory-attack-wave-wf_b726ce26-c28.js",
+ "started": "2026-12-02 01:20 UTC (second resume; attacks continue from scratchpad/notes/<route>.md)",
+ "runs": [
+  {
+   "task": "wiarizlgj",
+   "run": "wf_937efa40-466",
+   "args": {
+    "routes": [
+     "exacting-limits",
+     "embedding-uniqueness"
+    ]
+   }
+  },
+  {
+   "task": "w0xd6y38o",
+   "run": "wf_ad848d9d-50b",
+   "args": {
+    "routes": [
+     "weak-cover-consistency",
+     "abl-conjecture-6-9"
+    ]
+   }
+  },
+  {
+   "task": "ww2ow40l3",
+   "run": "wf_7f80482d-09d",
+   "args": {
+    "routes": [
+     "alternating-chains",
+     "zf-kunen-supercompact"
+    ]
+   }
+  },
+  {
+   "task": "wllidqwfl",
+   "run": "wf_02da03c8-acd",
+   "args": {
+    "routes": [
+     "hod-properties",
+     "ground-reduction"
+    ]
+   }
+  },
+  {
+   "task": "w8x50ta7l",
+   "run": "wf_78998c7a-16a",
+   "what": "lit referee: goldberg-meets-trees"
+  },
+  {
+   "task": "wi95o0g3j",
+   "run": "wf_41ee388e-1bd",
+   "args": {
+    "routes": [
+     "homogeneously-berkeley",
+     "cover-vs-ultra"
+    ]
+   }
+  },
+  {
+   "task": "wwfksdeij",
+   "run": "wf_e468ac3c-2e9",
+   "args": {
+    "routes": [
+     "extendible-above-ultraexacting",
+     "strategy-without-uniqueness"
+    ]
+   }
+  }
+ ],
+ "queued": [
+  "persistence-refute",
+  "weak-to-exact",
+  "reflection-strengthening"
+ ]
+}
