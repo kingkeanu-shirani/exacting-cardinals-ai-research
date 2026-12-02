@@ -65,10 +65,11 @@ The input is Woodin's and Goldberg's uniqueness of elementary embeddings (Goldbe
 - **Correction from the referees:** it is not true that all known examples certify two wellfounded branches through equal models. Only the Neeman–Steel stack is known to; Martin–Steel use realizability, and by this very result Woodin's normal examples have different branch models under V = HOD.
 - **Limit:** this does not prove unique branches. A counterexample could still have different limit models that agree up to δ(T). Still open in ZFC: that two wellfounded branches of such a tree differ on some ordinal.
 
-**Strongest form so far** (checked by one proof referee, who found no flawed step and rated it minor; the literature referee was stopped before reporting). Source: `results/wave2/attack_goldberg-meets-trees.json`; report `referee-proof_goldberg-meets-trees.json`.
+**Strongest form so far** (checked by a proof referee and a literature referee; neither found a flawed step, both rated it minor). Source: `results/wave2/attack_goldberg-meets-trees.json`; reports `referee-proof_goldberg-meets-trees.json` and `referee-lit_goldberg-meets-trees.json`.
 - **Generic-multiverse form of Woodin's theorem (ZFC).** If two extender ultrapowers of grounds of a set-generic extension have a common ground, the two ultrapower maps agree on every ordinal (and on the generic HOD). So two wellfounded branches of a tree on V that leave V with different critical points have branch models in *different generic multiverses*.
 - **Above an extendible (ZFC + an extendible).** For a normal Steel-nice tree on V whose critical points lie above the least extendible and above the size of the forcing from the mantle to V, two distinct cofinal wellfounded branches have models with no common ground, no common set-generic extension and different mantles.
 - **The known examples:** in the Neeman–Steel tree and Woodin's stack the two branch embeddings of V are literally equal, so they satisfy every uniqueness theorem trivially.
+- **What the literature referee added:** the core case of the generic-multiverse statement (one ground, equal targets) is Lemma 2.2 of Goldberg's notes *Generalizations of the Ultrapower Axiom*, stated there without proof; applying Goldberg's theorem to iteration maps is done in print, in the fine-structural setting, by Goldberg–Sargsyan–Siskind (arXiv:2603.20951). The statement above an extendible was not found in print. One correction: "a common ground" is implied by, but not equivalent to, "a common set-generic extension".
 - **Still open (the referee's next lemma):** that two distinct cofinal wellfounded branches of a normal Steel-nice tree on V move some ordinal differently. That would follow from Steel's conjecture and is not refuted.
 
 ### 5. One form of the iterability target is false
@@ -120,7 +121,7 @@ The attack proved three unconditional baseline theorems for countable hulls of V
 
 ## Unfinished when stopped
 
-**All earlier attacks now have their referee checks**, except the literature check of `goldberg-meets-trees` (its proof check is done; see finding 4).
+**All finished attacks now have both referee checks.**
 
 **Attacks stopped mid-run (16).** Their progress notes, written as they worked, are in `notes-in-progress/<route>.md`. They are unrefereed working notes, not results; a restarted attack is told to read its notes file and continue from it.
 - *Exacting cardinals:* embedding-uniqueness, zf-kunen-supercompact, abl-conjecture-6-9, ground-reduction, weak-to-exact, reflection-strengthening.
